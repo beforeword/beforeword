@@ -7,9 +7,11 @@
 
 **English** · [Русский](https://github.com/beforeword/beforeword/blob/main/README.ru.md)
 
-I learned to write “Kirill Shebetov.” At a counter I can check every letter of my name against my passport. Later, alone, I ask myself, “Who am I?” and reach for the same page. I checked the spelling. I decided those letters could answer for me. I can give a description that same authority over someone else, or over what I see in the world.
+**I’m holding a sheet of paper with the word “I” on it. When you read it in your own voice, which of us is on the page?**
 
-**I propose lifting the requirement to accept the words and numbers we learn as who we are, who other people are or what the world is.** Whoever sets that requirement can lift it. Each of us can choose which words to learn and use, including the ones written here.
+I show where every description fails, including every scientific theory. I can calculate when a stone will hit the ground and check my prediction. Even if I get it right to the second, the figures are still in my notebook. Now suppose I call you an outsider and shut the door. The door really is shut. What does that prove about you? I’m the one who closed it.
+
+I propose ending the demand that anyone take the words and numbers they learn for who they are, who someone else is, or what the world is. Whoever makes that demand can withdraw it. If a child reaches for my hand, I can take theirs before they learn a single word. You can test that on the sentence you just read. At what point did that commit you to agreeing with me?
 
 [Read the proposal](https://beforeword.xyz/proposal/en/) · [Beforeword homepage](https://beforeword.xyz/en/) · [Get the AI instruction](https://beforeword.xyz/model/en/#medium-details)
 
@@ -19,25 +21,33 @@ I learned to write “Kirill Shebetov.” At a counter I can check every letter 
 
 ### [Writing Remains Writing](https://beforeword.xyz/books/writing-remains-writing/en/)
 
-I show where every text and every description fails. Nothing I write about myself, about you or about the world becomes what it describes.
+I can write about you with love. In which line do you become my words? I show where every text and every description fails. Even a valid proof remains writing.
+
+Suppose you come to me for help and I ask you to finish the line “I am …” on a form. Leave it blank. If I turn you away, what did that empty line tell me about you? I made the rule. I can lift it and help you without asking you to come up with another answer.
 
 [Download EPUB (5.0 MB)](https://github.com/beforeword/beforeword/releases/download/books/writing-remains-writing-en.epub) · [Download PDF (34.5 MB)](https://github.com/beforeword/beforeword/releases/download/books/writing-remains-writing-en.pdf)
 
 ### [A Theory Remains Writing](https://beforeword.xyz/books/a-theory-remains-writing/en/)
 
-I use relativity to show where every theory fails. No theory becomes what it describes.
+I use relativity to show where every theory fails. In a paper on optical clocks, the authors report raising one clock by 33 centimetres. I put that height into the formula and compare my result with their measured value, taking its uncertainty into account.
+
+Try the calculation yourself. At what point did you lift a clock? You can derive the formula correctly, work out the number and check it. At no step does the theory become what it describes. The same goes for the conclusion I just wrote.
 
 [Download EPUB (2.3 MB)](https://github.com/beforeword/beforeword/releases/download/books/a-theory-remains-writing-en.epub) · [Download PDF (23.8 MB)](https://github.com/beforeword/beforeword/releases/download/books/a-theory-remains-writing-en.pdf)
 
 ### [Who Said I Had to Be These Words?](https://beforeword.xyz/book/en/)
 
-Before I could speak, people were already saying I was human. Then I learned to say “I’m human.” When did I start believing those words were me?
+People called me human before I could speak. Then I learned to say “I’m human.” When did I agree that those words were me?
+
+Picture me as a child looking down. I see my untied shoelace. An adult sees me lower my head and says, “You’re shy.” In time I start saying, “I’m shy.” The voice is mine now. Whose explanation am I repeating? Why should any child have to accept the answer they were taught as who they are?
 
 [Download EPUB (6.0 MB)](https://github.com/beforeword/beforeword/releases/download/books/who-said-i-had-to-be-these-words-en.epub) · [Download PDF (10.7 MB)](https://github.com/beforeword/beforeword/releases/download/books/who-said-i-had-to-be-these-words-en.pdf)
 
 ### [Still the same letters](https://beforeword.xyz/books/still-the-same-letters/en/)
 
-I write “human.” I cross it out and write “consciousness.” I’ve changed the word. Why am I still expected to believe that one of those words is me?
+I write “water” and lay the sheet beside a glass. Turn the sheet face down. Which word is hidden now? What can you still drink?
+
+Across 28 scenes, I follow what happens when people use the words they have learned to make decisions for others. I write the word “coward” about a child. I cross it out and write “brave.” If I still insist the child believe me, what have I corrected? Later I write “them,” add “enemy,” and give an order. Which of those lines gave me the right to decide whether someone lives?
 
 [Download EPUB (1.7 MB)](https://github.com/beforeword/beforeword/releases/download/books/still-the-same-letters-en.epub) · [Download PDF (30.0 MB)](https://github.com/beforeword/beforeword/releases/download/books/still-the-same-letters-en.pdf)
 
