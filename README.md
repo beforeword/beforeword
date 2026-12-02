@@ -11,9 +11,11 @@
 
 For me, Beforeword is a point of no return. I still answer to Kirill. I can still write “I.” Now when I say it, I hear a sound I was taught to repeat. On paper I see a letter I learned to write. I can no longer take that sound, that letter, or a whole book made out of letters for who I am.
 
-“Are you scared?” I heard the word “scared” from an adult before I could say “I’m scared.” I had to learn the words “it hurts,” too. Write “pain.” Which of those four letters tells you whether I’m hurting right now? No stroke means anything by itself. To read a word in those marks, you already have to know how people read them. Write down what “pain” means. Look at what your answer is made of. “Sound,” “mark,” “meaning,” even “what happens” are all words I had to learn.
+My claim is that “pain” exists only as a word I learned. I learned to say it by repeating what I heard and to write it one letter at a time. If I add “it’s a sensation,” where did I get the word “sensation”? I had to learn that word too.
 
-I have shown where every text fails. I can read a diagnosis in my chart, a psychologist’s account of my fear or a scientific theory of the universe. In each case, I’m reading signs I had to learn. Even when a prediction comes true, no mark on the page becomes what it stands for. I wrote these lines in the same alphabet. What I say about every text applies to this one too.
+The same goes for “fear.” An adult asks me, “Are you scared?” I say, “I’m scared.” The word was already there in the question. Now I hear it in my own voice. I can explain what it “means,” but I had to learn every word of that explanation, including “sound,” “meaning” and “what happens.”
+
+I have shown where every text fails. I can read a diagnosis in my chart, a psychology paper in which the author defines the word “fear” or a scientific theory of the universe. In each case, I’m reading signs I had to learn. Even when a prediction comes true, no mark on the page becomes what it stands for. I wrote these lines in the same alphabet. What I say about every text applies to this one too.
 
 Someone registered my birth. At school my name went on the roll. I need documents for university and for work. A hospital opens a file on me. At a border I’m asked for my passport. Even to open a ChatGPT account, I enter details about myself. A court can send me to prison on the strength of a written judgment. When I die, someone will record that too. You could lay my birth and death records side by side. Who lived the years between those two dates?
 
