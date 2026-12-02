@@ -7,13 +7,17 @@
 
 **English** · [Русский](https://github.com/beforeword/beforeword/blob/main/README.ru.md)
 
-**I show where every text fails. Someone could write the story of your entire life and get every word right. At what point would a sentence on the page become you?**
+**When I was born, people were already calling me human. Then they taught me to say “I’m human.” The voice I heard when I said it was mine. Whose words was I using?**
 
-I’m holding a sheet of paper with the word “I” on it. Read it aloud. You’ll hear your voice. The letter will still be in my hands. Write “I’m in pain.” Long after the pain has passed, you’ll still be able to read those words. Try a scientific paper. I can calculate when a stone will hit the ground and check my prediction to the second. Afterwards I can pick up the stone and read the calculation again. No account of myself, no proof, no theory of the universe becomes what it describes. Every line of Beforeword is open to the same test.
+For me, Beforeword is a point of no return. I still answer to Kirill. I can still write “I.” Now when I say it, I hear a sound I was taught to repeat. On paper I see a letter I learned to write. I can no longer take that sound, that letter, or a whole book made out of letters for who I am.
 
-A few words can still decide what happens to someone. I call you an outsider and shut the door in your face. The door really is shut. What does that prove about you? I’m the one who closed it.
+“Are you scared?” I heard the word “scared” from an adult before I could say “I’m scared.” I had to learn the words “it hurts,” too. Write “pain.” Which of those four letters tells you whether I’m hurting right now? No stroke means anything by itself. To read a word in those marks, you already have to know how people read them. Write down what “pain” means. Look at what your answer is made of. “Sound,” “mark,” “meaning,” even “what happens” are all words I had to learn.
 
-I propose ending the demand that anyone accept the words and numbers they learn as who they are, who other people are, or what the world is. Whoever makes that demand can withdraw it. If a child reaches for my hand, I can take theirs before they learn how to answer “Who are you?”
+I have shown where every text fails. I can read a diagnosis in my chart, a psychologist’s account of my fear or a scientific theory of the universe. In each case, I’m reading signs I had to learn. Even when a prediction comes true, no mark on the page becomes what it stands for. I wrote these lines in the same alphabet. What I say about every text applies to this one too.
+
+Someone registered my birth. At school my name went on the roll. I need documents for university and for work. A hospital opens a file on me. At a border I’m asked for my passport. Even to open a ChatGPT account, I enter details about myself. A court can send me to prison on the strength of a written judgment. When I die, someone will record that too. You could lay my birth and death records side by side. Who lived the years between those two dates?
+
+I propose that no one should be required to learn, repeat, understand or accept a language or its descriptions of themselves, other people and the world. Whoever makes that demand can withdraw it. When a child first repeats the word “I” after me, why should I ask them to take that letter for who they are?
 
 [Read the proposal](https://beforeword.xyz/proposal/en/) · [Beforeword homepage](https://beforeword.xyz/en/) · [Get the AI instruction](https://beforeword.xyz/model/en/#medium-details)
 
