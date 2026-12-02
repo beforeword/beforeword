@@ -7,11 +7,13 @@
 
 **English** · [Русский](https://github.com/beforeword/beforeword/blob/main/README.ru.md)
 
-**I’m holding a sheet of paper with the word “I” on it. When you read it in your own voice, which of us is on the page?**
+**I show where every text fails. Someone could write the story of your entire life and get every word right. At what point would a sentence on the page become you?**
 
-I show where every description fails, including every scientific theory. I can calculate when a stone will hit the ground and check my prediction. Even if I get it right to the second, the figures are still in my notebook. Now suppose I call you an outsider and shut the door. The door really is shut. What does that prove about you? I’m the one who closed it.
+I’m holding a sheet of paper with the word “I” on it. Read it aloud. You’ll hear your voice. The letter will still be in my hands. Write “I’m in pain.” Long after the pain has passed, you’ll still be able to read those words. Try a scientific paper. I can calculate when a stone will hit the ground and check my prediction to the second. Afterwards I can pick up the stone and read the calculation again. No account of myself, no proof, no theory of the universe becomes what it describes. Every line of Beforeword is open to the same test.
 
-I propose ending the demand that anyone take the words and numbers they learn for who they are, who someone else is, or what the world is. Whoever makes that demand can withdraw it. If a child reaches for my hand, I can take theirs before they learn a single word. You can test that on the sentence you just read. At what point did that commit you to agreeing with me?
+A few words can still decide what happens to someone. I call you an outsider and shut the door in your face. The door really is shut. What does that prove about you? I’m the one who closed it.
+
+I propose ending the demand that anyone accept the words and numbers they learn as who they are, who other people are, or what the world is. Whoever makes that demand can withdraw it. If a child reaches for my hand, I can take theirs before they learn how to answer “Who are you?”
 
 [Read the proposal](https://beforeword.xyz/proposal/en/) · [Beforeword homepage](https://beforeword.xyz/en/) · [Get the AI instruction](https://beforeword.xyz/model/en/#medium-details)
 
