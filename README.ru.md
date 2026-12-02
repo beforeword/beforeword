@@ -13,15 +13,33 @@
 
 [Прочитать предложение](https://beforeword.xyz/proposal/) · [Главная Beforeword](https://beforeword.xyz/) · [Взять инструкцию для ИИ](https://beforeword.xyz/model/#medium-details)
 
-## Иллюстрированная книга
+## Книги
 
-**[Кто решил, что слово «человек» — это я?](https://beforeword.xyz/book/)**
+[Русские и английские издания на GitHub](https://github.com/beforeword/beforeword/releases/tag/books)
 
-На одном листке я написал «я человек». На другом между теми же словами поставил галочку и вписал «не». Где появились две буквы, я могу показать пальцем. Почему я должен принять за себя хоть одну из этих записей?
+### [Запись остаётся записью](https://beforeword.xyz/books/writing-remains-writing/)
 
-<a href="https://beforeword.xyz/book/"><img src="https://raw.githubusercontent.com/beforeword/beforeword/main/assets/book/beforeword-ru.jpg" width="330" alt="Две бумажные карточки. На верхней синей ручкой написано «я человек». На нижней между теми же словами над галочкой вписано «не»."></a>
+Я показываю, в чём несостоятельность любого текста и любого описания. Я могу написать о себе, о тебе, о мире. Ни одно из этих описаний не становится тем, что я описал.
 
-[Читать по-русски](https://beforeword.xyz/book/) · [Скачать русскую книгу в PDF](https://beforeword.xyz/book/beforeword-ru.pdf)
+[Скачать EPUB (4,9 МБ)](https://github.com/beforeword/beforeword/releases/download/books/writing-remains-writing-ru.epub) · [Скачать PDF (23,6 МБ)](https://github.com/beforeword/beforeword/releases/download/books/writing-remains-writing-ru.pdf)
+
+### [Теория остаётся записью](https://beforeword.xyz/books/a-theory-remains-writing/)
+
+На примере теории относительности я показываю, в чём несостоятельность всех теорий. Ни точность расчёта, ни слово «доказано» не превращают написанное в то, что им описано.
+
+[Скачать EPUB (2,3 МБ)](https://github.com/beforeword/beforeword/releases/download/books/a-theory-remains-writing-ru.epub) · [Скачать PDF (25,6 МБ)](https://github.com/beforeword/beforeword/releases/download/books/a-theory-remains-writing-ru.pdf)
+
+### [Кто решил, что слово „человек“ — это я?](https://beforeword.xyz/book/)
+
+Я ещё не умел говорить, а обо мне уже говорили «он человек». Потом меня научили говорить «я человек». Когда я успел принять эти слова за самого себя?
+
+[Скачать EPUB (6,0 МБ)](https://github.com/beforeword/beforeword/releases/download/books/who-said-i-had-to-be-these-words-ru.epub) · [Скачать PDF (10,7 МБ)](https://github.com/beforeword/beforeword/releases/download/books/who-said-i-had-to-be-these-words-ru.pdf)
+
+### [Всё теми же буквами](https://beforeword.xyz/books/still-the-same-letters/)
+
+Я пишу «человек». Зачёркиваю и пишу «сознание». Слово изменилось. Почему я всё ещё должен верить, что одно из этих слов — я?
+
+[Скачать EPUB (1,8 МБ)](https://github.com/beforeword/beforeword/releases/download/books/still-the-same-letters-ru.epub) · [Скачать PDF (33,8 МБ)](https://github.com/beforeword/beforeword/releases/download/books/still-the-same-letters-ru.pdf)
 
 ## Фильмы, музыка и исследования
 

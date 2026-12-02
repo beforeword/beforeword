@@ -13,15 +13,33 @@ I learned to write “Kirill Shebetov.” At a counter I can check every letter 
 
 [Read the proposal](https://beforeword.xyz/proposal/en/) · [Beforeword homepage](https://beforeword.xyz/en/) · [Get the AI instruction](https://beforeword.xyz/model/en/#medium-details)
 
-## Illustrated book
+## Books
 
-**[Who Said I Had to Be These Words?](https://beforeword.xyz/book/en/)**
+[English and Russian editions on GitHub](https://github.com/beforeword/beforeword/releases/tag/books)
 
-An adult copies **3400** from a scale onto a card. The baby is still on the scale. Years later I can point to the card and say, “That’s what I weighed.” What changes when I point to the same number and say, “That’s who I am”?
+### [Writing Remains Writing](https://beforeword.xyz/books/writing-remains-writing/en/)
 
-<a href="https://beforeword.xyz/book/en/"><img src="https://raw.githubusercontent.com/beforeword/beforeword/main/assets/book/beforeword-en.jpg" width="420" alt="A baby lies on a scale reading 3400. A ruler reaches 51 at the heel. An adult copies both numbers onto a card."></a>
+I show where every text and every description fails. Nothing I write about myself, about you or about the world becomes what it describes.
 
-[Read in English](https://beforeword.xyz/book/en/) · [Download the English PDF](https://beforeword.xyz/book/beforeword-en.pdf)
+[Download EPUB (5.0 MB)](https://github.com/beforeword/beforeword/releases/download/books/writing-remains-writing-en.epub) · [Download PDF (34.5 MB)](https://github.com/beforeword/beforeword/releases/download/books/writing-remains-writing-en.pdf)
+
+### [A Theory Remains Writing](https://beforeword.xyz/books/a-theory-remains-writing/en/)
+
+I use relativity to show where every theory fails. No theory becomes what it describes.
+
+[Download EPUB (2.3 MB)](https://github.com/beforeword/beforeword/releases/download/books/a-theory-remains-writing-en.epub) · [Download PDF (23.8 MB)](https://github.com/beforeword/beforeword/releases/download/books/a-theory-remains-writing-en.pdf)
+
+### [Who Said I Had to Be These Words?](https://beforeword.xyz/book/en/)
+
+Before I could speak, people were already saying I was human. Then I learned to say “I’m human.” When did I start believing those words were me?
+
+[Download EPUB (6.0 MB)](https://github.com/beforeword/beforeword/releases/download/books/who-said-i-had-to-be-these-words-en.epub) · [Download PDF (10.7 MB)](https://github.com/beforeword/beforeword/releases/download/books/who-said-i-had-to-be-these-words-en.pdf)
+
+### [Still the same letters](https://beforeword.xyz/books/still-the-same-letters/en/)
+
+I write “human.” I cross it out and write “consciousness.” I’ve changed the word. Why am I still expected to believe that one of those words is me?
+
+[Download EPUB (1.7 MB)](https://github.com/beforeword/beforeword/releases/download/books/still-the-same-letters-en.epub) · [Download PDF (30.0 MB)](https://github.com/beforeword/beforeword/releases/download/books/still-the-same-letters-en.pdf)
 
 ## Films, music and research
 
