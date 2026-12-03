@@ -7,15 +7,15 @@
 
 **English** · [Русский](https://github.com/beforeword/beforeword/blob/main/README.ru.md)
 
-**When I was born, people were already calling me human. Then they taught me to say “I’m human.” The voice I heard when I said it was mine. Whose words was I using?**
+**Before I could speak, other people had already answered the question “Who are you?” for me. I learned their answer. I can still repeat it. I can no longer believe those words are me. That is why Beforeword is a point of no return for me.**
 
-For me, Beforeword is a point of no return. I still answer to Kirill. I can still write “I.” Now when I say it, I hear a sound I was taught to repeat. On paper I see a letter I learned to write. I can no longer take that sound, that letter, or a whole book made out of letters for who I am.
+In the photograph I’m holding a sheet of paper with the word “I” on it. Read it aloud. You’ve just said a word I wrote about myself, in your own voice. Which of those ink strokes points to me? Which points to you? I could write “that’s me” underneath. That gives you two more words you had to learn to read. Try that test on any text, from the first “I” you learned to a scientific theory.
 
 My claim is that “pain” exists only as a word I learned. I learned to say it by repeating what I heard and to write it one letter at a time. If I add “it’s a sensation,” where did I get the word “sensation”? I had to learn that word too.
 
 The same goes for “fear.” An adult asks me, “Are you scared?” I say, “I’m scared.” The word was already there in the question. Now I hear it in my own voice. I can explain what it “means,” but I had to learn every word of that explanation, including “sound,” “meaning” and “what happens.”
 
-I have shown where every text fails. I can read a diagnosis in my chart, a psychology paper in which the author defines the word “fear” or a scientific theory of the universe. In each case, I’m reading signs I had to learn. Even when a prediction comes true, no mark on the page becomes what it stands for. I wrote these lines in the same alphabet. What I say about every text applies to this one too.
+I have shown where every text fails. I open my medical chart and read a diagnosis. I open a psychology paper and read a definition of “fear.” I can even read the word “proved” aloud without checking a single step of the proof. What if I check every step and the theory’s prediction comes true? I can show you the calculation that got it right. On which line of the calculation did the event itself take place? I wrote these lines in the same alphabet. What I say about every text applies to this one too.
 
 Someone registered my birth. At school my name went on the roll. I need documents for university and for work. A hospital opens a file on me. At a border I’m asked for my passport. Even to open a ChatGPT account, I enter details about myself. A court can send me to prison on the strength of a written judgment. When I die, someone will record that too. You could lay my birth and death records side by side. Who lived the years between those two dates?
 
