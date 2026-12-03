@@ -7,6 +7,8 @@
 
 **English** · [Русский](https://github.com/beforeword/beforeword/blob/main/README.ru.md)
 
+Kirill Shebetov · [ORCID 0009-0001-6500-098X](https://orcid.org/0009-0001-6500-098X)
+
 **Before I could speak, other people had already answered the question “Who are you?” for me. I learned their answer. I can still repeat it. I can no longer believe those words are me. That is why Beforeword is a point of no return for me.**
 
 In the photograph I’m holding a sheet of paper with the word “I” on it. Read it aloud. You’ve just said a word I wrote about myself, in your own voice. Which of those ink strokes points to me? Which points to you? I could write “that’s me” underneath. That gives you two more words you had to learn to read. Try that test on any text, from the first “I” you learned to a scientific theory.

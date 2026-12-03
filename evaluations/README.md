@@ -1,6 +1,6 @@
 # beforeword · independent AI evaluation workspace
 
-**Research by Kirill Shebetov · updated 22 October 2026**
+**Research by Kirill Shebetov · updated 22 October 2026** · [ORCID 0009-0001-6500-098X](https://orcid.org/0009-0001-6500-098X)
 
 > A word does not become what it names.
 
