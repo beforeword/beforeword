@@ -17,6 +17,14 @@ The same goes for “fear.” An adult asks me, “Are you scared?” I say, “
 
 I have shown where every text fails. I open my medical chart and read a diagnosis. I open a psychology paper and read a definition of “fear.” I can even read the word “proved” aloud without checking a single step of the proof. What if I check every step and the theory’s prediction comes true? I can show you the calculation that got it right. On which line of the calculation did the event itself take place? I wrote these lines in the same alphabet. What I say about every text applies to this one too.
 
+> <a name="material"></a>**You choose the material**
+>
+> I’m ready to put my attention to the test in a public exchange with anyone, including any AI model. If you’re a scientist, bring a paper whose accuracy you stand behind. If you want to test me against an AI, choose the model and let it answer for itself. A single equation will do. So will a sentence you use to describe yourself.
+>
+> Choose the example you think can overturn my claim about every text. I’ll show exactly what’s written, how we learned to read it, and what we attribute to the marks when we explain what they mean. If I add something of my own and pass it off as your claim, stop me. Show me the line. My own writing is open to the same test.
+>
+> [Send a text for discussion](mailto:mail@beforeword.xyz)
+
 Someone registered my birth. At school my name went on the roll. I need documents for university and for work. A hospital opens a file on me. At a border I’m asked for my passport. Even to open a ChatGPT account, I enter details about myself. A court can send me to prison on the strength of a written judgment. When I die, someone will record that too. You could lay my birth and death records side by side. Who lived the years between those two dates?
 
 I propose that no one should be required to learn, repeat, understand or accept a language or its descriptions of themselves, other people and the world. Whoever makes that demand can withdraw it. When a child first repeats the word “I” after me, why should I ask them to take that letter for who they are?
