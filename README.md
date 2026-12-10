@@ -7,11 +7,32 @@
 
 **English** · [Русский](https://github.com/beforeword/beforeword/blob/main/README.ru.md)
 
-Kirill Shebetov · [ORCID 0009-0001-6500-098X](https://orcid.org/0009-0001-6500-098X)
+[Essay](https://beforeword.xyz/en/#scope-en) · [Books](https://beforeword.xyz/books/en/) · [Music](https://beforeword.xyz/music/en/) · [Animated films](https://beforeword.xyz/animation/en/) · [Reading tools](https://beforeword.xyz/reader/)
 
-**Before I could speak, other people had already answered the question “Who are you?” for me. I learned their answer. I can still repeat it. I can no longer believe those words are me. That is why Beforeword is a point of no return for me.**
+# When did the letter “I” become me?
 
-In the photograph I’m holding a sheet of paper with the word “I” on it. Read it aloud. You’ve just said a word I wrote about myself, in your own voice. Which of those ink strokes points to me? Which points to you? I could write “that’s me” underneath. That gives you two more words you had to learn to read. Try that test on any text, from the first “I” you learned to a scientific theory.
+Before I could speak, other people had already answered the question “Who are you?” for me. I learned their answer. I can still repeat it. I can no longer believe those words are me.
+
+I write “I” on a sheet of paper. If you read it aloud, the word I wrote about myself comes out in your voice. Which of those ink strokes points to me? Which points to you?
+
+<img src="https://raw.githubusercontent.com/beforeword/beforeword/main/brand/handwritten-i.webp" width="260" alt="Kirill holds up a sheet of paper with a handwritten letter I.">
+
+It took me 36 years to come back to the marks I was taught to read as a child. [Read the opening essay](https://beforeword.xyz/en/#scope-en)
+
+## My proposal
+
+When a child first hears a name or a word, offer it as a convention. A child can learn what “I” means without ever agreeing that the word is who they are.
+
+My proposal is to lift the demand that anyone learn, repeat, understand or accept our language or our descriptions of them, other people and the world. Those of us who make that demand can withdraw it ourselves, without waiting for a child to explain a refusal or supply other words in its place.
+
+Keep communication, learning and help available, including to anyone who never agrees with what I’ve written here.
+
+[Read the proposal](https://beforeword.xyz/proposal/en/)
+
+<details>
+<summary>From the letter “I” to a diagnosis, a proof and a passport</summary>
+
+I could write “that’s me” underneath the letter. That gives you two more words you had to learn to read. Try that test on any text, from the first “I” you learned to a scientific theory. For me, that is the point of no return.
 
 My claim is that “pain” exists only as a word I learned. I learned to say it by repeating what I heard and to write it one letter at a time. If I add “it’s a sensation,” where did I get the word “sensation”? I had to learn that word too.
 
@@ -19,29 +40,29 @@ The same goes for “fear.” An adult asks me, “Are you scared?” I say, “
 
 I have shown where every text fails. I open my medical chart and read a diagnosis. I open a psychology paper and read a definition of “fear.” I can even read the word “proved” aloud without checking a single step of the proof. What if I check every step and the theory’s prediction comes true? I can show you the calculation that got it right. On which line of the calculation did the event itself take place? I wrote these lines in the same alphabet. What I say about every text applies to this one too.
 
-> <a name="material"></a>**You choose the material**
->
-> I’m ready to put my attention to the test in a public exchange with anyone, including any AI model. If you’re a scientist, bring a paper whose accuracy you stand behind. If you want to test me against an AI, choose the model and let it answer for itself. A single equation will do. So will a sentence you use to describe yourself.
->
-> Choose the example you think can overturn my claim about every text. I’ll show exactly what’s written, how we learned to read it, and what we attribute to the marks when we explain what they mean. If I add something of my own and pass it off as your claim, stop me. Show me the line. My own writing is open to the same test.
->
-> [Send a text for discussion](mailto:mail@beforeword.xyz)
-
 Someone registered my birth. At school my name went on the roll. I need documents for university and for work. A hospital opens a file on me. At a border I’m asked for my passport. Even to open a ChatGPT account, I enter details about myself. A court can send me to prison on the strength of a written judgment. When I die, someone will record that too. You could lay my birth and death records side by side. Who lived the years between those two dates?
 
-I propose that no one should be required to learn, repeat, understand or accept a language or its descriptions of themselves, other people and the world. Whoever makes that demand can withdraw it. When a child first repeats the word “I” after me, why should I ask them to take that letter for who they are?
+</details>
 
-[Read the proposal](https://beforeword.xyz/proposal/en/) · [Beforeword homepage](https://beforeword.xyz/en/) · [Get the AI instruction](https://beforeword.xyz/model/en/#medium-details)
+## Watch, listen and read
+
+**[Alpacas Invented “Us”. Everyone Else Became “Them”](https://beforeword.xyz/animation/us/en/)** · Animated short · 2:48
+
+A hand draws a blue line around three alpacas. Above them is the word “us”. Across the line, another animal sits under “them”. Who got to decide where the line went?
+
+[Watch on YouTube](https://www.youtube.com/watch?v=MaaK7vN16W8) · [All animated films](https://beforeword.xyz/animation/en/)
+
+- **Music.** [I am I](https://beforeword.xyz/music/i-am-i/en/) · [All music](https://beforeword.xyz/music/en/)
+- **Video.** I begin with Кирилл, the six letters of my name in Russian, and я, the word for “I”. [Learned Words](https://beforeword.xyz/video/learned-words/en/)
+- **Research.** How do written instructions connect a description of someone to a decision about them? [HUMAN](https://beforeword.xyz/research/human/en/) · [All research](https://beforeword.xyz/research/en/)
 
 ## Books
 
-[English and Russian editions on GitHub](https://github.com/beforeword/beforeword/releases/tag/books)
+[Read the books online](https://beforeword.xyz/books/en/) · [English and Russian editions on GitHub](https://github.com/beforeword/beforeword/releases/tag/books)
 
 ### [Writing Remains Writing](https://beforeword.xyz/books/writing-remains-writing/en/)
 
 I can write about you with love. In which line do you become my words? I show where every text and every description fails. Even a valid proof remains writing.
-
-Suppose you come to me for help and I ask you to finish the line “I am …” on a form. Leave it blank. If I turn you away, what did that empty line tell me about you? I made the rule. I can lift it and help you without asking you to come up with another answer.
 
 [Download EPUB (5.0 MB)](https://github.com/beforeword/beforeword/releases/download/books/writing-remains-writing-en.epub) · [Download PDF (34.5 MB)](https://github.com/beforeword/beforeword/releases/download/books/writing-remains-writing-en.pdf)
 
@@ -49,15 +70,11 @@ Suppose you come to me for help and I ask you to finish the line “I am …” 
 
 I use relativity to show where every theory fails. In a paper on optical clocks, the authors report raising one clock by 33 centimetres. I put that height into the formula and compare my result with their measured value, taking its uncertainty into account.
 
-Try the calculation yourself. At what point did you lift a clock? You can derive the formula correctly, work out the number and check it. At no step does the theory become what it describes. The same goes for the conclusion I just wrote.
-
 [Download EPUB (2.3 MB)](https://github.com/beforeword/beforeword/releases/download/books/a-theory-remains-writing-en.epub) · [Download PDF (23.8 MB)](https://github.com/beforeword/beforeword/releases/download/books/a-theory-remains-writing-en.pdf)
 
 ### [Who Said I Had to Be These Words?](https://beforeword.xyz/book/en/)
 
 People called me human before I could speak. Then I learned to say “I’m human.” When did I agree that those words were me?
-
-Picture me as a child looking down. I see my untied shoelace. An adult sees me lower my head and says, “You’re shy.” In time I start saying, “I’m shy.” The voice is mine now. Whose explanation am I repeating? Why should any child have to accept the answer they were taught as who they are?
 
 [Download EPUB (6.0 MB)](https://github.com/beforeword/beforeword/releases/download/books/who-said-i-had-to-be-these-words-en.epub) · [Download PDF (10.7 MB)](https://github.com/beforeword/beforeword/releases/download/books/who-said-i-had-to-be-these-words-en.pdf)
 
@@ -65,16 +82,38 @@ Picture me as a child looking down. I see my untied shoelace. An adult sees me l
 
 I write “water” and lay the sheet beside a glass. Turn the sheet face down. Which word is hidden now? What can you still drink?
 
-Across 28 scenes, I follow what happens when people use the words they have learned to make decisions for others. I write the word “coward” about a child. I cross it out and write “brave.” If I still insist the child believe me, what have I corrected? Later I write “them,” add “enemy,” and give an order. Which of those lines gave me the right to decide whether someone lives?
-
 [Download EPUB (1.7 MB)](https://github.com/beforeword/beforeword/releases/download/books/still-the-same-letters-en.epub) · [Download PDF (30.0 MB)](https://github.com/beforeword/beforeword/releases/download/books/still-the-same-letters-en.pdf)
 
-## Films, music and research
+<details>
+<summary>Read a passage from each book</summary>
 
-- [Watch *Learned Words*](https://beforeword.xyz/video/learned-words/en/) — I begin with Кирилл, the six letters of my name in Russian, and я, the word for “I”.
-- [Watch the animated films](https://beforeword.xyz/animation/en/) — each film has its own introduction and a choice of English or Russian.
-- [Listen to the music](https://beforeword.xyz/music/en/) — my songs, lyrics and music videos.
-- [Explore the research](https://beforeword.xyz/research/en/) — [HUMAN](https://beforeword.xyz/research/human/en/) follows how written instructions connect descriptions of people to decisions about them.
+**Writing Remains Writing**
+
+Suppose you come to me for help and I ask you to finish the line “I am …” on a form. Leave it blank. If I turn you away, what did that empty line tell me about you? I made the rule. I can lift it and help you without asking you to come up with another answer.
+
+**A Theory Remains Writing**
+
+Try the calculation yourself. At what point did you lift a clock? You can derive the formula correctly, work out the number and check it. At no step does the theory become what it describes. The same goes for the conclusion I just wrote.
+
+**Who Said I Had to Be These Words?**
+
+Picture me as a child looking down. I see my untied shoelace. An adult sees me lower my head and says, “You’re shy.” In time I start saying, “I’m shy.” The voice is mine now. Whose explanation am I repeating? Why should any child have to accept the answer they were taught as who they are?
+
+**Still the same letters**
+
+Across 28 scenes, I follow what happens when people use the words they have learned to make decisions for others. I write the word “coward” about a child. I cross it out and write “brave.” If I still insist the child believe me, what have I corrected? Later I write “them,” add “enemy,” and give an order. Which of those lines gave me the right to decide whether someone lives?
+
+</details>
+
+<a name="material"></a>
+
+## You choose the material
+
+I’m ready to put my attention to the test in a public exchange with anyone, including any AI model. If you’re a scientist, bring a paper whose accuracy you stand behind. If you want to test me against an AI, choose the model and let it answer for itself. A single equation will do. So will a sentence you use to describe yourself.
+
+Choose the example you think can overturn my claim about every text. I’ll show exactly what’s written, how we learned to read it, and what we attribute to the marks when we explain what they mean. If I add something of my own and pass it off as your claim, stop me. Show me the line. My own writing is open to the same test.
+
+[Send a text for discussion](mailto:mail@beforeword.xyz)
 
 ## Use Beforeword with AI
 
@@ -93,4 +132,4 @@ The instruction asks the model to keep the words you give it distinct from the i
 
 [Public statement](https://beforeword.xyz/statement/en/) · [Study on self-description and decisions](https://github.com/beforeword/words-and-decisions) · [Correspondence archive](https://github.com/beforeword/correspondence)
 
-[mail@beforeword.xyz](mailto:mail@beforeword.xyz)
+Kirill Shebetov · [ORCID 0009-0001-6500-098X](https://orcid.org/0009-0001-6500-098X) · [mail@beforeword.xyz](mailto:mail@beforeword.xyz)
