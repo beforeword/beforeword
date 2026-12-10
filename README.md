@@ -9,7 +9,13 @@
 
 [Essay](https://beforeword.xyz/en/#scope-en) · [Books](https://beforeword.xyz/books/en/) · [Music](https://beforeword.xyz/music/en/) · [Animated films](https://beforeword.xyz/animation/en/) · [Reading tools](https://beforeword.xyz/reader/)
 
-# When did the letter “I” become me?
+# No word becomes what it names.
+
+I could write a whole book about you. I could call you by name, say “I love you” or quote a verdict. Not one line would become you. No sign, by itself, guarantees the truth of what I write with it. That goes for these words too.
+
+I propose we offer language as a convention from birth. We can lift our demand that children accept our descriptions of who they are, of others and of the world.
+
+## When did the letter “I” become me?
 
 Before I could speak, other people had already answered the question “Who are you?” for me. I learned their answer. I can still repeat it. I can no longer believe those words are me.
 
