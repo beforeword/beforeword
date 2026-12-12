@@ -1,4 +1,4 @@
-<a href="https://beforeword.xyz/en/">
+<a href="https://beforeword.xyz/">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/beforeword/beforeword/main/brand/site-wordmark-dark.png">
     <img src="https://raw.githubusercontent.com/beforeword/beforeword/main/brand/site-wordmark-light.png" alt="Beforeword" width="218">
@@ -7,7 +7,7 @@
 
 **English** · [Русский](https://github.com/beforeword/beforeword/blob/main/README.ru.md)
 
-[Essay](https://beforeword.xyz/en/#scope-en) · [Books](https://beforeword.xyz/books/en/) · [Music](https://beforeword.xyz/music/en/) · [Animated films](https://beforeword.xyz/animation/en/) · [Reading tools](https://beforeword.xyz/reader/)
+[Essay](https://beforeword.xyz/#scope-en) · [Books](https://beforeword.xyz/books/) · [Music](https://beforeword.xyz/music/) · [Animated films](https://beforeword.xyz/animation/) · [Reading tools](https://beforeword.xyz/reader/)
 
 # No word becomes what it names.
 
@@ -23,7 +23,7 @@ I write “I” on a sheet of paper. If you read it aloud, the word I wrote abou
 
 <img src="https://raw.githubusercontent.com/beforeword/beforeword/main/brand/handwritten-i.webp" width="260" alt="Kirill holds up a sheet of paper with a handwritten letter I.">
 
-It took me 36 years to come back to the marks I was taught to read as a child. [Read the opening essay](https://beforeword.xyz/en/#scope-en)
+It took me 36 years to come back to the marks I was taught to read as a child. [Read the opening essay](https://beforeword.xyz/#scope-en)
 
 ## My proposal
 
@@ -33,7 +33,7 @@ My proposal is to lift the demand that anyone learn, repeat, understand or accep
 
 Keep communication, learning and help available, including to anyone who never agrees with what I’ve written here.
 
-[Read the proposal](https://beforeword.xyz/proposal/en/)
+[Read the proposal](https://beforeword.xyz/proposal/)
 
 <details>
 <summary>From the letter “I” to a diagnosis, a proof and a passport</summary>
@@ -52,39 +52,39 @@ Someone registered my birth. At school my name went on the roll. I need document
 
 ## Watch, listen and read
 
-**[Alpacas Invented “Us”. Everyone Else Became “Them”](https://beforeword.xyz/animation/us/en/)** · Animated short · 2:48
+**[Alpacas Invented “Us”. Everyone Else Became “Them”](https://beforeword.xyz/animation/us/)** · Animated short · 2:48
 
 A hand draws a blue line around three alpacas. Above them is the word “us”. Across the line, another animal sits under “them”. Who got to decide where the line went?
 
-[Watch on YouTube](https://www.youtube.com/watch?v=MaaK7vN16W8) · [All animated films](https://beforeword.xyz/animation/en/)
+[Watch on YouTube](https://www.youtube.com/watch?v=MaaK7vN16W8) · [All animated films](https://beforeword.xyz/animation/)
 
-- **Music.** [I am I](https://beforeword.xyz/music/i-am-i/en/) · [All music](https://beforeword.xyz/music/en/)
-- **Video.** I begin with Кирилл, the six letters of my name in Russian, and я, the word for “I”. [Learned Words](https://beforeword.xyz/video/learned-words/en/)
-- **Research.** How do written instructions connect a description of someone to a decision about them? [HUMAN](https://beforeword.xyz/research/human/en/) · [All research](https://beforeword.xyz/research/en/)
+- **Music.** [I am I](https://beforeword.xyz/music/i-am-i/) · [All music](https://beforeword.xyz/music/)
+- **Video.** I begin with Кирилл, the six letters of my name in Russian, and я, the word for “I”. [Learned Words](https://beforeword.xyz/video/learned-words/)
+- **Research.** How do written instructions connect a description of someone to a decision about them? [HUMAN](https://beforeword.xyz/research/human/) · [All research](https://beforeword.xyz/research/)
 
 ## Books
 
-[Read the books online](https://beforeword.xyz/books/en/) · [English and Russian editions on GitHub](https://github.com/beforeword/beforeword/releases/tag/books)
+[Read the books online](https://beforeword.xyz/books/) · [English and Russian editions on GitHub](https://github.com/beforeword/beforeword/releases/tag/books)
 
-### [Writing Remains Writing](https://beforeword.xyz/books/writing-remains-writing/en/)
+### [Writing Remains Writing](https://beforeword.xyz/books/writing-remains-writing/)
 
 I can write about you with love. In which line do you become my words? I show where every text and every description fails. Even a valid proof remains writing.
 
 [Download EPUB (5.0 MB)](https://github.com/beforeword/beforeword/releases/download/books/writing-remains-writing-en.epub) · [Download PDF (34.5 MB)](https://github.com/beforeword/beforeword/releases/download/books/writing-remains-writing-en.pdf)
 
-### [A Theory Remains Writing](https://beforeword.xyz/books/a-theory-remains-writing/en/)
+### [A Theory Remains Writing](https://beforeword.xyz/books/a-theory-remains-writing/)
 
 I use relativity to show where every theory fails. In a paper on optical clocks, the authors report raising one clock by 33 centimetres. I put that height into the formula and compare my result with their measured value, taking its uncertainty into account.
 
 [Download EPUB (2.3 MB)](https://github.com/beforeword/beforeword/releases/download/books/a-theory-remains-writing-en.epub) · [Download PDF (23.8 MB)](https://github.com/beforeword/beforeword/releases/download/books/a-theory-remains-writing-en.pdf)
 
-### [Who Said I Had to Be These Words?](https://beforeword.xyz/book/en/)
+### [Who Said I Had to Be These Words?](https://beforeword.xyz/book/)
 
 People called me human before I could speak. Then I learned to say “I’m human.” When did I agree that those words were me?
 
 [Download EPUB (6.0 MB)](https://github.com/beforeword/beforeword/releases/download/books/who-said-i-had-to-be-these-words-en.epub) · [Download PDF (10.7 MB)](https://github.com/beforeword/beforeword/releases/download/books/who-said-i-had-to-be-these-words-en.pdf)
 
-### [Still the same letters](https://beforeword.xyz/books/still-the-same-letters/en/)
+### [Still the same letters](https://beforeword.xyz/books/still-the-same-letters/)
 
 I write “water” and lay the sheet beside a glass. Turn the sheet face down. Which word is hidden now? What can you still drink?
 
@@ -123,11 +123,11 @@ Choose the example you think can overturn my claim about every text. I’ll show
 
 ## Use Beforeword with AI
 
-The instruction asks the model to keep the words you give it distinct from the interpretation it adds, including in its own answers. [Copy the instruction or choose an edition on the site](https://beforeword.xyz/model/en/#medium-details) · [Read the full English text on GitHub](https://github.com/beforeword/beforeword/blob/main/assets/core.en.txt).
+The instruction asks the model to keep the words you give it distinct from the interpretation it adds, including in its own answers. [Copy the instruction or choose an edition on the site](https://beforeword.xyz/model/#medium-details) · [Read the full English text on GitHub](https://github.com/beforeword/beforeword/blob/main/assets/core.en.txt).
 
 ## Reading tools and source code
 
-[Text Mode](https://beforeword.xyz/text-mode/en/) lets you compare answers to the same task from the same model, with and without the Beforeword instruction. [Beforeword Reader](https://beforeword.xyz/reader/) places the exact passage beside a proposed reading so you can see which words each contains.
+[Text Mode](https://beforeword.xyz/text-mode/) lets you compare answers to the same task from the same model, with and without the Beforeword instruction. [Beforeword Reader](https://beforeword.xyz/reader/) places the exact passage beside a proposed reading so you can see which words each contains.
 
 - [AI setup guide](https://github.com/beforeword/beforeword/blob/main/docs/ai-guide.en.md) · [Claude and OpenAI packages and directory status](https://github.com/beforeword/beforeword/blob/main/catalog/README.md)
 - [Browser extension and build instructions](https://github.com/beforeword/beforeword/blob/main/integrations/browser/README.md) · [Hugging Face connector](https://github.com/beforeword/beforeword/blob/main/integrations/huggingface/README.md)
@@ -136,6 +136,6 @@ The instruction asks the model to keep the words you give it distinct from the i
 
 ## Archive and contact
 
-[Public statement](https://beforeword.xyz/statement/en/) · [Study on self-description and decisions](https://github.com/beforeword/words-and-decisions) · [Correspondence archive](https://github.com/beforeword/correspondence)
+[Public statement](https://beforeword.xyz/statement/) · [Study on self-description and decisions](https://github.com/beforeword/words-and-decisions) · [Correspondence archive](https://github.com/beforeword/correspondence)
 
 Kirill Shebetov · [ORCID 0009-0001-6500-098X](https://orcid.org/0009-0001-6500-098X) · [mail@beforeword.xyz](mailto:mail@beforeword.xyz)
