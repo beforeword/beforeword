@@ -1,4 +1,4 @@
-<a href="https://beforeword.xyz/">
+<a href="https://beforeword.xyz/ru/">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/beforeword/beforeword/main/brand/site-wordmark-dark.png">
     <img src="https://raw.githubusercontent.com/beforeword/beforeword/main/brand/site-wordmark-light.png" alt="Beforeword" width="218">
@@ -7,7 +7,7 @@
 
 [English](https://github.com/beforeword/beforeword/blob/main/README.md) · **Русский**
 
-[Эссе](https://beforeword.xyz/#scope-ru) · [Книги](https://beforeword.xyz/books/) · [Музыка](https://beforeword.xyz/music/) · [Мультфильмы](https://beforeword.xyz/animation/) · [Инструкция для ИИ](https://beforeword.xyz/model/#medium-details)
+[Эссе](https://beforeword.xyz/ru/#scope-ru) · [Книги](https://beforeword.xyz/ru/books/) · [Музыка](https://beforeword.xyz/ru/music/) · [Мультфильмы](https://beforeword.xyz/ru/animation/) · [Инструкция для ИИ](https://beforeword.xyz/ru/model/#medium-details)
 
 # Ни одно слово не становится тем, что им называют.
 
@@ -23,7 +23,7 @@
 
 <img src="https://raw.githubusercontent.com/beforeword/beforeword/main/brand/handwritten-ya.webp" width="260" alt="Кирилл держит лист с написанной от руки буквой «Я».">
 
-Мне потребовалось 36 лет, чтобы вернуться к начертаниям, которые меня научили читать в детстве. [Прочитать «Меня научили языку»](https://beforeword.xyz/#scope-ru)
+Мне потребовалось 36 лет, чтобы вернуться к начертаниям, которые меня научили читать в детстве. [Прочитать «Меня научили языку»](https://beforeword.xyz/ru/#scope-ru)
 
 ## Моё предложение
 
@@ -33,7 +33,7 @@
 
 Оставить доступными общение, обучение и помощь. В том числе тому, кто никогда не согласится с написанным здесь.
 
-[Прочитать предложение](https://beforeword.xyz/proposal/)
+[Прочитать предложение](https://beforeword.xyz/ru/proposal/)
 
 <details>
 <summary>От буквы «я» к диагнозу, доказательству и паспорту</summary>
@@ -52,39 +52,39 @@
 
 ## Мультфильмы, музыка и исследования
 
-**[Альпаки придумали «мы». Остальные стали «они»](https://beforeword.xyz/animation/us/)** · Мультфильм · 2:48
+**[Альпаки придумали «мы». Остальные стали «они»](https://beforeword.xyz/ru/animation/us/)** · Мультфильм · 2:48
 
 Рука обводит трёх альпак синей линией. Над ними написано «мы», над зверьком по другую сторону черты — «они». Кто решил, где провести эту черту?
 
-[Смотреть на YouTube](https://www.youtube.com/watch?v=2t7-kKZdk5c) · [Все мультфильмы](https://beforeword.xyz/animation/)
+[Смотреть на YouTube](https://www.youtube.com/watch?v=2t7-kKZdk5c) · [Все мультфильмы](https://beforeword.xyz/ru/animation/)
 
-- **Музыка.** [выученные слова](https://beforeword.xyz/music/vyuchennye-slova/) · [Вся музыка](https://beforeword.xyz/music/)
-- **Видео.** Я начинаю с шести букв своего имени и буквы «я». [Выученные слова](https://beforeword.xyz/video/learned-words/)
-- **Исследования.** Как письменные инструкции связывают описание человека с решением о нём? [ЧЕЛОВЕК](https://beforeword.xyz/research/human/) · [Все исследования](https://beforeword.xyz/research/)
+- **Музыка.** [выученные слова](https://beforeword.xyz/ru/music/vyuchennye-slova/) · [Вся музыка](https://beforeword.xyz/ru/music/)
+- **Видео.** Я начинаю с шести букв своего имени и буквы «я». [Выученные слова](https://beforeword.xyz/ru/video/learned-words/)
+- **Исследования.** Как письменные инструкции связывают описание человека с решением о нём? [ЧЕЛОВЕК](https://beforeword.xyz/ru/research/human/) · [Все исследования](https://beforeword.xyz/ru/research/)
 
 ## Книги
 
-[Читать книги на сайте](https://beforeword.xyz/books/) · [Русские и английские издания на GitHub](https://github.com/beforeword/beforeword/releases/tag/books)
+[Читать книги на сайте](https://beforeword.xyz/ru/books/) · [Русские и английские издания на GitHub](https://github.com/beforeword/beforeword/releases/tag/books)
 
-### [Запись остаётся записью](https://beforeword.xyz/books/writing-remains-writing/)
+### [Запись остаётся записью](https://beforeword.xyz/ru/books/writing-remains-writing/)
 
 Я могу написать о тебе с любовью. В какой строке ты станешь моими словами? Я показываю, в чём несостоятельность любого текста и любого описания. Даже верное доказательство остаётся записью.
 
 [Скачать EPUB (4,9 МБ)](https://github.com/beforeword/beforeword/releases/download/books/writing-remains-writing-ru.epub) · [Скачать PDF (23,6 МБ)](https://github.com/beforeword/beforeword/releases/download/books/writing-remains-writing-ru.pdf)
 
-### [Теория остаётся записью](https://beforeword.xyz/books/a-theory-remains-writing/)
+### [Теория остаётся записью](https://beforeword.xyz/ru/books/a-theory-remains-writing/)
 
 На примере теории относительности я показываю, в чём несостоятельность всех теорий. В статье об оптических часах авторы сообщают, что подняли одну установку на 33 сантиметра. Я подставляю эту высоту в формулу и сравниваю свой результат с числом из статьи, учитывая указанную авторами неопределённость.
 
 [Скачать EPUB (2,3 МБ)](https://github.com/beforeword/beforeword/releases/download/books/a-theory-remains-writing-ru.epub) · [Скачать PDF (25,6 МБ)](https://github.com/beforeword/beforeword/releases/download/books/a-theory-remains-writing-ru.pdf)
 
-### [Кто решил, что слово „человек“ — это я?](https://beforeword.xyz/book/)
+### [Кто решил, что слово „человек“ — это я?](https://beforeword.xyz/ru/book/)
 
 Меня называли человеком до того, как я умел говорить. Потом я научился говорить «я человек». В какой момент я согласился, что эти слова — я?
 
 [Скачать EPUB (6,0 МБ)](https://github.com/beforeword/beforeword/releases/download/books/who-said-i-had-to-be-these-words-ru.epub) · [Скачать PDF (10,7 МБ)](https://github.com/beforeword/beforeword/releases/download/books/who-said-i-had-to-be-these-words-ru.pdf)
 
-### [Всё теми же буквами](https://beforeword.xyz/books/still-the-same-letters/)
+### [Всё теми же буквами](https://beforeword.xyz/ru/books/still-the-same-letters/)
 
 Я пишу «вода» и кладу лист рядом со стаканом. Переверни лист. Какое слово теперь скрыто? Что по-прежнему можно выпить?
 
@@ -123,11 +123,11 @@
 
 ## Как использовать Beforeword с ИИ
 
-Инструкция предлагает модели различать слова, которые вы ей дали, и прочтение, которое она сама к ним добавила. Это относится и к собственным ответам модели. [Скопировать инструкцию или выбрать редакцию на сайте](https://beforeword.xyz/model/#medium-details) · [Прочитать полный русский текст на GitHub](https://github.com/beforeword/beforeword/blob/main/assets/core.ru.txt).
+Инструкция предлагает модели различать слова, которые вы ей дали, и прочтение, которое она сама к ним добавила. Это относится и к собственным ответам модели. [Скопировать инструкцию или выбрать редакцию на сайте](https://beforeword.xyz/ru/model/#medium-details) · [Прочитать полный русский текст на GitHub](https://github.com/beforeword/beforeword/blob/main/assets/core.ru.txt).
 
 ## Инструменты для чтения и исходный код
 
-В [Text Mode](https://beforeword.xyz/text-mode/) можно дать одной модели одно и то же задание и сравнить два ответа — с инструкцией Beforeword и без неё. [Beforeword Reader (на английском)](https://beforeword.xyz/reader/) показывает исходный отрывок рядом с предложенным прочтением. Их можно сравнить слово в слово.
+В [Text Mode](https://beforeword.xyz/ru/text-mode/) можно дать одной модели одно и то же задание и сравнить два ответа — с инструкцией Beforeword и без неё. [Beforeword Reader (на английском)](https://beforeword.xyz/reader/) показывает исходный отрывок рядом с предложенным прочтением. Их можно сравнить слово в слово.
 
 - [Как установить инструкцию для ИИ](https://github.com/beforeword/beforeword/blob/main/docs/ai-guide.ru.md) · [Пакеты для Claude и OpenAI и их статус в каталогах](https://github.com/beforeword/beforeword/blob/main/catalog/README.ru.md)
 - [Расширение для браузера и инструкции по сборке](https://github.com/beforeword/beforeword/blob/main/integrations/browser/README.md) · [Подключение к Hugging Face](https://github.com/beforeword/beforeword/blob/main/integrations/huggingface/README.md)
@@ -136,6 +136,6 @@
 
 ## Архив и связь
 
-[Публичное заявление](https://beforeword.xyz/statement/) · [Исследование «Слова о себе и решения по записям»](https://github.com/beforeword/words-and-decisions/blob/main/README.ru.md) · [Архив писем](https://github.com/beforeword/correspondence/blob/main/README.ru.md)
+[Публичное заявление](https://beforeword.xyz/ru/statement/) · [Исследование «Слова о себе и решения по записям»](https://github.com/beforeword/words-and-decisions/blob/main/README.ru.md) · [Архив писем](https://github.com/beforeword/correspondence/blob/main/README.ru.md)
 
 Кирилл Шебетов · [ORCID 0009-0001-6500-098X](https://orcid.org/0009-0001-6500-098X) · [mail@beforeword.xyz](mailto:mail@beforeword.xyz)
