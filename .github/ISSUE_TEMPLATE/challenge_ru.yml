@@ -1,0 +1,50 @@
+name: "Открытый вызов · Русский"
+description: "Предложи работу, ответь, возрази или исправь любой шаг. Можно оспорить и вывод beforeword."
+title: "[Challenge] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Это открытое обсуждение.** Оставь в заголовке `[Challenge]` и коротко укажи тему. Если обсуждение уже открыто, можно ответить прямо в нём.
+
+        Используй только открытые источники. Не публикуй личные данные, частную переписку, пароли или ключи доступа. Для личного письма — [mail@beforeword.xyz](mailto:mail@beforeword.xyz).
+
+        Заявки с пометкой **Предложить работу** могут войти в [исследование](https://github.com/beforeword/beforeword/blob/main/challenge/protocol.ru.md). Предмет исследования — выводы в открытых материалах. Оспорить можно любой вывод, в том числе мой. [Пример с часами](https://github.com/beforeword/beforeword/blob/main/challenge/33cm.ru.md).
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Что ты хочешь сделать?
+      options:
+        - Предложить работу
+        - Ответить
+        - Возразить
+        - Внести поправку
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: Где проверить исходную запись?
+      description: Дай открытую ссылку. Укажи страницу, рисунок, абзац, строку или точное время в записи. Если отвечаешь, добавь номер обсуждения или ссылку на разбор.
+    validations:
+      required: true
+  - type: textarea
+    id: original
+    attributes:
+      label: Точная цитата, начертание или формула
+      description: Скопируй короткий фрагмент на языке оригинала. Сохрани важные условия, знаки и единицы измерения. Перевод можно добавить в следующем поле.
+      render: text
+    validations:
+      required: true
+  - type: textarea
+    id: inference
+    attributes:
+      label: Какой вывод или шаг ты предлагаешь проверить?
+      description: Укажи один вывод и кому он принадлежит. Для возражения или поправки достаточно назвать конкретный спорный шаг. Предлагать замену не обязательно.
+    validations:
+      required: true
+  - type: textarea
+    id: grounds
+    attributes:
+      label: На чём держится этот шаг или твоё возражение? (необязательно)
+      description: Покажи правило, расчёт или наблюдение. Какие условия здесь важны? Какой шаг ещё нужно обосновать?

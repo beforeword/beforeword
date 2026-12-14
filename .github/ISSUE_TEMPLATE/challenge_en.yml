@@ -1,0 +1,50 @@
+name: "The Open Challenge · English"
+description: "Present a work, reply, object or correct a step in any argument, including beforeword’s."
+title: "[Challenge] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **This thread is public.** Keep `[Challenge]` in the title and add a short description. For an existing thread, you can comment there instead.
+
+        Use public sources only. Leave out personal details, private correspondence and credentials. To write privately, use [mail@beforeword.xyz](mailto:mail@beforeword.xyz).
+
+        Submissions marked **Submit a work** may enter the [study](https://github.com/beforeword/beforeword/blob/main/challenge/protocol.md). The study looks at claims in public documents. You can question any conclusion here, including mine. [See the 33 cm example](https://github.com/beforeword/beforeword/blob/main/challenge/33cm.md).
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What would you like to do?
+      options:
+        - Submit a work
+        - Reply
+        - Raise an objection
+        - Correct a step
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: Where can we check the original?
+      description: Give a public link and the exact page, figure, paragraph, line or time in the recording. For a reply, include the issue number or a link to the case.
+    validations:
+      required: true
+  - type: textarea
+    id: original
+    attributes:
+      label: Exact words, signs or formula
+      description: Copy a short passage in the original language. Keep relevant conditions, symbols and units intact. Put any translation in the next field.
+      render: text
+    validations:
+      required: true
+  - type: textarea
+    id: inference
+    attributes:
+      label: Which conclusion or step is at issue?
+      description: State one inference and whose it is. To object or correct a reading, identify the exact step. You need not offer a replacement.
+    validations:
+      required: true
+  - type: textarea
+    id: grounds
+    attributes:
+      label: What supports or challenges this step? (optional)
+      description: Trace the rule, calculation or observation. Which conditions matter? Which step needs further support?

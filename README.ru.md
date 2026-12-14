@@ -27,6 +27,8 @@
 
 [Попробовать со своим именем](https://beforeword.xyz/ru/#turn-ru) · [Моё предложение](https://beforeword.xyz/ru/proposal/) · [Инструкция Text Mode 1.5.0](https://github.com/beforeword/beforeword/blob/main/assets/core.ru.txt)
 
+**[Открытый вызов](https://beforeword.xyz/ru/challenge/)** · Выбери любую теорию. Начни с первого знака. [Работы и возражения](https://github.com/beforeword/beforeword/blob/main/challenge/README.ru.md)
+
 ## В какой момент эта буква стала мной?
 
 <a href="https://beforeword.xyz/ru/#scope-ru"><img src="https://raw.githubusercontent.com/beforeword/beforeword/main/brand/handwritten-ya.webp" width="260" alt="Кирилл Шебетов смотрит поверх листа с написанной от руки буквой «Я»."></a>

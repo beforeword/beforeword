@@ -27,6 +27,8 @@ I won’t mistake those words for me, for you or for the world.
 
 [Try it with your name](https://beforeword.xyz/#turn-en) · [My proposal](https://beforeword.xyz/proposal/) · [Text Mode 1.5.0 instructions](https://github.com/beforeword/beforeword/blob/main/assets/core.en.txt)
 
+**[The Open Challenge](https://beforeword.xyz/challenge/)** · Choose any theory. Start with the first mark. [Cases and objections](https://github.com/beforeword/beforeword/tree/main/challenge)
+
 ## When did that letter become me?
 
 <a href="https://beforeword.xyz/#scope-en"><img src="https://raw.githubusercontent.com/beforeword/beforeword/main/brand/handwritten-i.webp" width="260" alt="Kirill Shebetov looks over the edge of a sheet of paper bearing the handwritten letter I."></a>
