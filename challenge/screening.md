@@ -4,9 +4,9 @@
 
 [Screening log](screening.csv) · [Blank case worksheet](case.md) · [Submit a work](https://github.com/beforeword/beforeword/issues/new?template=challenge_en.yml)
 
-The log records decisions about inclusion. The worksheet records what a particular claim rests on. A header alone means no decisions have been entered.
+The log records decisions about inclusion. The worksheet records what a particular claim rests on. The first row, `start`, marks the opening of the series.
 
-1. **Record the start.** When OSF makes the new registration public, enter `start` with the public release time and DOI. The earlier registration and the clock example fall outside this series.
+1. **Check the start time.** The series began when [OSF made the plan public](https://osf.io/4bgud/). The log uses the [DataCite DOI registration time](https://api.datacite.org/dois/10.17605/osf.io/4bgud), 14 December 2026 at 19:29:32 UTC, as a public marker. The [OSF record](https://api.osf.io/v2/registrations/4bgud/) gives 19:28:15 UTC for registration. Its public log gives no separate release time. A check of open and closed GitHub issues found no submissions between those timestamps. The earlier registration and the clock example fall outside this series.
 2. **Read the form.** Check new public GitHub issues with `[Challenge]` in the title. Only **Submit a work** or **Предложить работу** opens a candidate case. Look for a public source and exact location, a short original passage or formula and one inference. Grounds are optional. Retain the first complete claim if several appear.
 3. **Order the claims.** Use the first public time at which all required material was available. Check edits and comments. For ties, use the lower issue number first. Keep later evidence with its case. Count each passage and inference pair once.
 4. **Keep the history.** Append a row for each decision, including a new row if a deferred issue becomes eligible. Link related issues to the original. Once ten distinct cases qualify, keep later submissions separate. For an interim report, give the cutoff and actual count.

@@ -11,7 +11,7 @@
 
 **Choose any theory. Start with the first mark.**
 
-[Submit a work or challenge a conclusion](https://github.com/beforeword/beforeword/issues/new?template=challenge_en.yml) · [Read the 33 cm example](33cm.md) · [Research plan](protocol.md)
+[Submit a work or challenge a conclusion](https://github.com/beforeword/beforeword/issues/new?template=challenge_en.yml) · [Read the 33 cm example](33cm.md) · [Research plan](protocol.md) · [DOI 10.17605/OSF.IO/4BGUD](https://doi.org/10.17605/OSF.IO/4BGUD)
 
 Suppose I invent a language today. I draw the signs, set the rules and write a hundred proofs. I teach you to check them. You go through every line. You find no mistakes.
 
@@ -42,7 +42,9 @@ If you have an objection, point to the step you dispute. If I left out a conditi
 | [Changes to this archive](https://github.com/beforeword/beforeword/commits/main/challenge/) | Compare earlier and later readings, including corrections to mine. |
 | [Research plan](protocol.md) | How cases enter the study, how each step is checked and how disagreements are recorded. |
 
-The 33 cm example predates the planned series. The [research plan](protocol.md) sets out how the first ten eligible claims will be selected after public registration. The challenge itself stays open. Silence counts as neither agreement nor refutation.
+**The first series is open.** I registered the [research plan](https://osf.io/4bgud/) in English and Russian on 14 December 2026 (UTC). The first ten distinct claims that meet the [criteria](screening.md) enter the series. You can check each decision in the [screening log](screening.csv). The 33 cm example predates the series.
+
+The challenge stays open after the tenth case. Silence counts as neither agreement nor refutation.
 
 [Open a public thread](https://github.com/beforeword/beforeword/issues/new?template=challenge_en.yml) and keep `[Challenge]` in the title so others can find it. For an existing case, reply in its thread. Share only public material. You can also [write to me privately](mailto:mail@beforeword.xyz) under the [earlier invitation](https://doi.org/10.17605/OSF.IO/CQXR5). Private messages stay outside this public series.
 
