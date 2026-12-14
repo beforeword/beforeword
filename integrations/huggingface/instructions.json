@@ -1,18 +1,18 @@
 {
-  "version": "1.4.2",
+  "version": "1.5.0",
   "encoding": "UTF-8",
   "instructions": {
     "en": {
       "file": "instruction.en.txt",
       "source": "assets/core.en.txt",
-      "bytes": 14258,
-      "sha256": "a4d09af033be6f272b1c05a09fdb29fc412ebf59433466518c2cc2409e818249"
+      "bytes": 21517,
+      "sha256": "e0e0bc7fea64c6d6a0c78aec296359fd067060d54a2ea50214e5bad028dc7186"
     },
     "ru": {
       "file": "instruction.ru.txt",
       "source": "assets/core.ru.txt",
-      "bytes": 25002,
-      "sha256": "a1f13e5ffaeb31c4d4218d8c9cf7d0f6691cff2bdf944634d737816c6ca0fe82"
+      "bytes": 38277,
+      "sha256": "c460499d1cf6fe0616aa5d79c9c8033490ebd1ebf7cbb040ff0328a345262ea9"
     }
   }
 }

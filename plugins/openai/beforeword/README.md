@@ -1,41 +1,41 @@
-# beforeword
+# beforeword · Text Mode 1.5.0
 
-[Русский](README.ru.md) · [Website](https://beforeword.xyz/en/)
+[Русский](README.ru.md) · [Try Text Mode on the website](https://beforeword.xyz/text-mode/)
 
-**Words about oneself, others and the world**
+Kirill Shebetov made Text Mode to show how the words you were taught have taken the place of you, other people and the world itself. This concerns everyone who was given a name or taught a language.
 
-A word can be written and spoken. Its writing and sound do not become what it names through learning, recognition, repetition or explanation. This applies to every word, including scientific, medical, legal and mathematical terms, definitions, evidence, “process”, “result” and Beforeword itself. Withdrawing an attribution does not require proving the absence of what was attributed; “absence has not been proved” does not restore it. The same boundary applies to words about humans and AI. Practical tasks retain their actual evidence, conditions and uncertainty.
+People told him “You’re Kirill.” Then he learned to say “I’m Kirill.” Now the voice was his. Who chose the words? He had no say in learning the language itself. Even a name you choose for yourself never becomes you.
 
-Paste a phrase, a passage or a model response. The instruction asks the model to preserve the wording and show the concrete transition a reading adds. If that distinction completes the task, the answer can stop. Practical tasks and exact requested formats remain available.
+Ask a program to write “I’m hugging you.” Now write it yourself. Neither line puts anyone’s arms around you.
 
-The [public proposal](https://beforeword.xyz/proposal/en/) asks the party imposing a requirement to remove it: do not require a living being to learn, repeat, understand or accept language and descriptions of oneself, others and the world. Speech, writing, sign languages, communication, learning and help remain available. A learned refusal and agreement with Beforeword are not required. This social proposal is not an additional command imposed on every conversation.
+## Try it with your own words
 
-## Try it
+Select beforeword if your app offers a choice of skills. For one task, ask “Apply beforeword to this passage.” In Claude Code the skill is named `/beforeword:read`. Choose a question or paste your own.
 
-- Apply beforeword to “I feel.” Include what your own explanation adds.
-- Examine “This is how the world works.” Preserve the wording and show what the reading adds.
-- Examine the move from “The report is complete” to “The system is safe”.
+- Why Text Mode?
+- I was taught a language against my will. Look at the strokes in “I am the author.” Can that language have an author?
+- I asked “What time is the meeting?” The summary says I agreed to go. Which words were mine?
 
-Use it with names, definitions, feelings, self-descriptions or conclusions drawn from records. Ask for English, Russian or another response language.
+Put the answer beside the original. Did a question become a promise? Did a description someone gave you come back as something you agreed to? The same scrutiny applies to every word of the answer, including “I”, “proof” and “beforeword”. Even a flawless description of you never becomes you.
 
-## Scope
+You can ask for a translation, code, JSON or an exact copy without having to discuss language first. To use the instruction across turns, ask “Apply beforeword throughout this conversation.” To stop, say “Stop using beforeword for subsequent replies.” The app’s rules and available context determine when the instruction can be used. Manage installation through the app’s plugin controls.
 
-Choose beforeword where your application offers plugin or skill selection, then send the text to examine. In a chat, request it by name. In Claude Code, the skill is named `/beforeword:read`.
+## What Kirill proposes
 
-For a single task, say “Apply beforeword to this passage.” For an ongoing conversation, request that scope explicitly. The instruction remains subject to the host's instruction hierarchy and the context available in that conversation. Exact-copy, code-only, and JSON-only requests retain their requested format.
+Kirill proposes that from the first word, children be shown that language is a convention. Whoever requires someone to learn, repeat, understand or accept a language or descriptions of themselves, others and the world should lift that requirement. No one has to learn how to refuse, explain a refusal, supply another description or agree with beforeword. Communication, learning and help remain available.
 
-To stop the conversational mode, say “Stop beforeword for subsequent replies.” Disable or remove an installed copy through the application's plugin controls.
+[Read the proposal](https://beforeword.xyz/proposal/)
 
-## Instruction 1.4.2 · public test
+## What this package contains
 
-This package contains the full English core, with response language set by the request. The [source](https://github.com/beforeword/beforeword) also provides a Russian edition. The core text is preserved exactly; the skill adds frontmatter and an activation scope. File checks distinguish the wrapper from the instruction it contains; they do not establish how a model will answer. The instruction is under public testing and may be revised. Installation makes it available; each response remains open to examination.
+Both directory packages include the [full English instruction](skills/read/SKILL.md) with a header and a note on when to apply it. Ask for the reply in your language. The [Russian instruction](https://github.com/beforeword/beforeword/blob/main/assets/core.ru.txt) is available separately. To compare two replies from one model with the instruction on and off, use the website linked above.
 
-The package contains instructions and an icon. It includes no executable code, server, account connection, or telemetry. Text sent in the host application is handled under that application's settings and policies.
+The package contains no executable code, server, account connection or telemetry. Your app processes the text under its own settings and policies. Installing the skill makes the instruction available. Check each reply against what you asked for.
 
-[Setup and publication status](https://github.com/beforeword/beforeword/blob/main/catalog/README.md) · [Report an issue](https://github.com/beforeword/beforeword/issues)
+[Package and publication records](https://github.com/beforeword/beforeword/blob/main/catalog/README.md) · [Report an issue](https://github.com/beforeword/beforeword/issues)
 
-For a useful report, include the input, output, application/model label, version, and loading method. Remove private material before sharing.
+For a useful report, include the prompt, reply, app and model labels, version and installation method. Remove private material before sharing.
 
 ## License
 
-The contents of this package are available under the [MIT License](LICENSE). Retain the copyright and license notice when redistributing them.
+The package contents are available under the [MIT License](LICENSE). Retain the copyright and license notice when redistributing them.

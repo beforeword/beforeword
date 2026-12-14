@@ -1,33 +1,33 @@
 {
   "name": "beforeword",
-  "version": "1.4.2",
+  "version": "1.5.0",
   "status": "prepared-not-created",
   "availability": "Account publication eligibility has not been checked.",
   "locales": {
     "en": {
       "title": "beforeword",
-      "description": "Examine learned words about oneself, others and the world. Preserve the wording and show what a reading adds, including the explanation itself.",
+      "description": "Who chose the words you learned to use about yourself? Try Text Mode with a sentence, a proof or a reply written in your name. See what the model adds.",
       "starters": [
-        "Apply beforeword to “I feel.” Include what your own explanation adds.",
-        "Examine “This is how the world works.” Preserve the wording and show what the reading adds.",
-        "Examine the move from “The report is complete” to “The system is safe”."
+        "Why Text Mode?",
+        "I was taught a language against my will. Look at the strokes in “I am the author.” Can that language have an author?",
+        "I asked “What time is the meeting?” The summary says I agreed to go. Which words were mine?"
       ],
       "instructionsPath": "./instructions.en.txt",
-      "instructionCharacters": 4990,
+      "instructionCharacters": 4988,
       "instructionEdition": "medium",
       "instructionSource": "assets/medium.en.txt",
       "scopeIncludedInInstructionSource": true
     },
     "ru": {
       "title": "beforeword",
-      "description": "Разбирать выученные слова о себе, других и мире: сохранять формулировки и показывать, что добавляет прочтение, включая само пояснение.",
+      "description": "Кто выбрал слова, которыми тебя научили называть себя? Дай модели фразу, доказательство или ответ от твоего имени. Что она добавит к твоим словам?",
       "starters": [
-        "Примени beforeword к фразе «Я чувствую». Покажи также, что добавляет само пояснение.",
-        "Разбери «Так устроен мир». Сохрани формулировку и покажи, что добавляет прочтение.",
-        "Разбери переход от «Отчёт завершён» к «Система безопасна»."
+        "Зачем Text Mode?",
+        "Меня с детства учили языку не по моей воле. Посмотри на штрихи в «Я — автор». Может ли у такого языка быть авторство?",
+        "Мой вопрос — «Во сколько встреча?» В пересказе я уже обещал прийти. Откуда взялось обещание?"
       ],
       "instructionsPath": "./instructions.ru.txt",
-      "instructionCharacters": 4989,
+      "instructionCharacters": 4969,
       "instructionEdition": "medium",
       "instructionSource": "assets/medium.ru.txt",
       "scopeIncludedInInstructionSource": true

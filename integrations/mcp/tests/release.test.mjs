@@ -104,4 +104,6 @@ test('remote reader invokes only mechanical validator exports and carries select
   assert.equal(FULL_CORE, canonical);
   const skill = await readFile(new URL('../../../plugins/openai/beforeword-reader/skills/read/SKILL.md', import.meta.url), 'utf8');
   assert.ok(skill.endsWith(canonical));
+  const plugin = JSON.parse(await readFile(new URL('../../../plugins/openai/beforeword-reader/plugin.json', import.meta.url), 'utf8'));
+  assert.equal(plugin.version, VERSION);
 });

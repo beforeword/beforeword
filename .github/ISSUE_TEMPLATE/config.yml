@@ -4,8 +4,8 @@ contact_links:
     url: mailto:mail@beforeword.xyz
     about: Send a report without a public GitHub issue / Отправить пример без публичного размещения на GitHub.
   - name: Updates / Обновления · English
-    url: https://beforeword.xyz/model/en/#bw-updates
+    url: https://github.com/beforeword/beforeword/blob/main/CHANGELOG.md
     about: Current version, changes, and ways to follow updates.
   - name: Обновления / Updates · Русский
-    url: https://beforeword.xyz/model/#bw-updates
+    url: https://github.com/beforeword/beforeword/blob/main/CHANGELOG.md
     about: Текущая версия, изменения и способы отслеживания.

@@ -1,6 +1,6 @@
 {
   "version": "0.5.9",
-  "instructionVersion": "1.4.2",
+  "instructionVersion": "1.5.0",
   "baselineManifest": {
     "manifest_version": 3,
     "name": "__MSG_extensionName__",

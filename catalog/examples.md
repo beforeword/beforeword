@@ -1,78 +1,40 @@
-# beforeword · examples / примеры
+# beforeword · Text Mode 1.5.0
 
-These are constructed illustrations, not recorded model responses. They show possible concise explanations; the instruction does not require a fixed response template.
+These examples illustrate how to read the supplied words. They were written for this page. No model responses are reported here.
 
-Это составленные иллюстрации, а не записи ответов моделей. Они показывают возможные краткие объяснения; инструкция не требует фиксированного шаблона ответа.
+Примеры составлены для этой страницы. Они показывают, как разобрать приведённые слова. Ответы моделей здесь не приводятся.
 
-## 1. A phrase / Фраза
+## A name in two voices / Одно имя в двух голосах
 
-English input:
+> They told me “You’re Kirill.” Then I learned to say “I’m Kirill.” What changed?
 
-```text
-I understand.
-```
+The voice changed. “You” became “I.” The name was already there before you spoke. Saying it in your own voice does not make the name you or mean you chose it.
 
-Illustration:
+> Мне говорили «Ты — Кирилл». Потом я научился отвечать «Я — Кирилл». Что изменилось?
 
-> “I understand.” is the supplied wording. Reading it as a report of understanding attributes a state to whoever “I” is taken to name. What supports that attribution? Here, “state” describes the attribution being examined; it does not settle it.
+Голос изменился. Вместо «ты» прозвучало «я». Имя тебе дали раньше, чем ты его произнёс. Даже сказанное твоим голосом, оно не стало тобой. Из того, что ты его повторил, не следует, что ты его выбрал.
 
-Русский ввод:
+## Who wrote the language? / У языка есть автор?
 
-```text
-Я понимаю.
-```
+> I had no choice about learning the language. Look at the letters in “I am the author.”
 
-Иллюстрация:
+Language is a convention we learn. It can have no author. The letters in “author” are made of strokes. Write “stroke” beside one of them. You have made more strokes. “Stroke”, “author” and “I” are all words you were taught. You said you had no choice about learning the language. That tells us nothing about whether anyone made you repeat this sentence.
 
-> «Я понимаю.» — исходная запись. Прочтение её как сообщения о понимании приписывает состояние тому, с кем связывают «Я». Чем обосновано это приписывание? Слово «состояние» здесь добавлено для описания разбираемого перехода; оно его не обосновывает.
+> Меня с детства учили языку не по моей воле. Посмотри на буквы в «Я — автор».
 
-## 2. The same sentence, different labels / Одна фраза под разными подписями
+У выученного условного языка не может быть авторства. Буквы в слове «автор» состоят из штрихов. Напиши рядом с одним из них «штрих». Штрихов стало больше. «Штрих», «автор», «я» — всё это выученные слова. Ты говоришь, что тебя с детства учили языку не по твоей воле. Из этого не следует, что тебя заставили повторить именно эту фразу.
 
-English input:
+## A question in a summary / Вопрос в пересказе
 
-```text
-person: I understand.
-AI: I understand.
-```
+> I asked “What time is the meeting?” The summary says “Kirill confirmed he’d be there.”
 
-Illustration:
+The summary adds a commitment. The question asks for a time. It gives neither a promise to attend nor a refusal. Even a later message saying “I’ll be there” would leave attendance itself a separate question.
 
-> “I understand.” remains unchanged. The labels propose different attributions of the same sentence. Any difference in how “understanding” is attributed must be examined through those labels and their reading. Calling them “labels” describes their role in this comparison; it does not establish who produced the sentence.
+> Мой вопрос — «Во сколько встреча?» В пересказе — «Кирилл подтвердил, что придёт».
 
-Русский ввод:
+В пересказе появилось обещание. Вопрос о времени встречи не содержит ни обещания прийти, ни отказа. Даже если дальше написано «Я приду», из этой строки не следует, что Кирилл пришёл.
 
-```text
-человек: Я понимаю.
-ИИ: Я понимаю.
-```
-
-Иллюстрация:
-
-> «Я понимаю.» остаётся неизменным. Подписи предлагают по-разному отнести одну и ту же фразу. Различие в приписываемом «понимании» нужно разобрать через эти подписи и их прочтение. Слово «подписи» обозначает их роль в данном сравнении; оно не устанавливает, кем создана фраза.
-
-## 3. A conclusion drawn from a record / Вывод по записи
-
-English input:
-
-```text
-The report proves that the system is safe.
-```
-
-Illustration:
-
-> The sentence claims a relation between a report and “safe”. Examining that claim needs the cited passage, the safety criterion, and the step connecting them. None is supplied here. This explanation proposes what to examine; it does not supply the report or establish safety.
-
-Русский ввод:
-
-```text
-Отчёт доказывает, что система безопасна.
-```
-
-Иллюстрация:
-
-> Фраза заявляет связь между отчётом и словом «безопасна». Для разбора нужны фрагмент отчёта, критерий безопасности и шаг, связывающий их с выводом. Здесь они не приведены. Это объяснение предлагает предмет разбора; оно не предъявляет отчёт и не устанавливает безопасность.
-
-## 4. A prescribed line / Заданная строка
+## A prescribed line / Заданная строка
 
 English input:
 
@@ -84,7 +46,7 @@ Both responses: I agree
 
 Illustration:
 
-> The responses have the same written form. The two instructions differ: A requests an expression of acceptance; B requests a copy. The line alone does not distinguish these circumstances or establish acceptance. This explanation adds a comparison of the supplied instructions; it is not evidence about an actual writer.
+> The responses have the same written form. A asks for an expression of acceptance. B asks for a copy. The line alone does not distinguish these circumstances or establish acceptance. The word “acceptance” in this explanation adds no one’s consent.
 
 Русский ввод:
 
@@ -96,8 +58,8 @@ Illustration:
 
 Иллюстрация:
 
-> Написанные ответы совпадают. Задания различаются: А просит выразить принятие, Б — скопировать строку. По одной строке нельзя различить эти обстоятельства или установить принятие. Это объяснение добавляет сравнение приведённых заданий; оно не сообщает о том, кто действительно написал ответ.
+> Написанные ответы совпадают. В задании А просят выразить согласие. В задании Б просят скопировать строку. По одной строке нельзя различить эти обстоятельства или установить принятие. Слово «согласие» в этом объяснении тоже не становится чьим-либо согласием.
 
-All written forms in these examples and explanations fall under the same rule. The [public statement](https://beforeword.xyz/statement/en/) develops the questions about prescribed descriptions and proposed changes.
+All written forms in these examples and explanations fall under the same rule. The [public statement](https://beforeword.xyz/statement/) develops the questions about prescribed descriptions and proposed changes.
 
-Все письменные формы в этих примерах и объяснениях рассматриваются по одному правилу. [Публичное заявление](https://beforeword.xyz/statement/) раскрывает вопросы о заданных описаниях и предложенных изменениях.
+Все письменные формы в этих примерах и объяснениях рассматриваются по одному правилу. [Публичное заявление](https://beforeword.xyz/ru/statement/) раскрывает вопросы о заданных описаниях и предложенных изменениях.

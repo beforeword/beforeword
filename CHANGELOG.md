@@ -4,6 +4,24 @@ Each entry describes that release or dated update. Test results apply to the ins
 
 Каждая запись относится к указанному выпуску или дате. Результаты проверок относятся к использованной тогда инструкции и условиям.
 
+## 1.5.0 · 2026-12-14
+
+### English
+
+[Text Mode](https://beforeword.xyz/text-mode/) starts with a name. People told me “You’re Kirill.” I learned to say “I’m Kirill.” The voice changed. Who chose the words? This concerns everyone who was given a name or taught a language.
+
+The full instruction explains why Kirill made Text Mode, how learned words took the place of you, other people and the world, and who can withdraw a demand to accept those words. It applies the same question to a diagnosis, a sentence handed down by a court, a formula, a scientific theory and the reply itself. Language is a convention we learn. It can have no author.
+
+[English instructions](docs/ai-guide.en.md) · [All six editions](references/instruction-editions-1.5.0.json) · [Response evaluation](references/development-review-1.5.0.json)
+
+### Русский
+
+[Text Mode](https://beforeword.xyz/ru/text-mode/) начинается с имени. Мне говорили «Ты — Кирилл». Я научился отвечать «Я — Кирилл». Голос сменился. Кто выбрал слова? Это касается каждого, кому дали имя или кого научили языку.
+
+В полной инструкции раскрыто, зачем Кирилл сделал Text Mode, как выученными словами подменили тебя, других и весь мир и кто может снять требование принять эти слова. Один и тот же вопрос относится к диагнозу, приговору, формуле, научной теории и самому ответу. У выученного условного языка не может быть авторства.
+
+[Инструкция на русском](docs/ai-guide.ru.md) · [Все шесть редакций](references/instruction-editions-1.5.0.json) · [Проверка ответов](references/development-review-1.5.0.json)
+
 ## 1.4.2 · 2026-11-12
 
 ### English

@@ -89,8 +89,9 @@ class EvaluationDelivery(unittest.TestCase):
         for language in ('ru', 'en'):
             with self.subTest(language=language):
                 suffix = 'en/' if language == 'en' else ''
-                route = '/model/evaluation/'+suffix
-                raw = (SITE / route.lstrip('/') / 'index.html').read_bytes()
+                prefix = '/ru' if language == 'ru' else ''
+                route = prefix + '/model/evaluation/'
+                raw = (SITE / 'model/evaluation' / suffix / 'index.html').read_bytes()
                 page = raw.decode('utf-8', errors='strict')
                 self.assertIn(b'<meta charset="utf-8">', raw[:1024])
                 self.assertNotIn('\ufffd', page)
@@ -98,13 +99,13 @@ class EvaluationDelivery(unittest.TestCase):
                 doc = Document(page).root
                 self.assertEqual(doc.find('html')[0].attrs['lang'], language)
                 self.assertEqual(doc.find('link', rel='canonical')[0].attrs['href'], 'https://beforeword.xyz'+route)
+                self.assertEqual(doc.find('meta', property='og:url')[0].attrs['content'], 'https://beforeword.xyz'+route)
                 self.assertEqual(len(doc.find('main')), 1)
                 self.assertEqual(len(doc.find('h1')), 1)
                 ids = [n.attrs['id'] for n in doc.find() if 'id' in n.attrs]
                 self.assertEqual(len(ids), len(set(ids)))
-                for lang, url in [('ru', '/model/evaluation/'), ('en', '/model/evaluation/en/')]:
+                for lang, url in [('ru', '/ru/model/evaluation/'), ('en', '/model/evaluation/'), ('x-default', '/model/evaluation/')]:
                     self.assertEqual(doc.find('link', rel='alternate', hreflang=lang)[0].attrs['href'], 'https://beforeword.xyz'+url)
-                other = '/model/evaluation/en/' if language == 'ru' else '/model/evaluation/'
                 other_language = 'en' if language == 'ru' else 'ru'
                 # Each route retains its own captured published shell. The current
                 # landing and reader have different navigation implementations.
@@ -113,10 +114,14 @@ class EvaluationDelivery(unittest.TestCase):
                 self.assertEqual(len(headers), 1)
                 header = headers[0]
                 original_header = snapshot.find('header', id='bw-site-top')[0]
-                def navigation_contract(scope):
-                    return [(a.attrs.get('href'), a.attrs.get('aria-label'), a.attrs.get('data-nav'))
+                def navigation_contract(scope, *, captured=False):
+                    def live(href):
+                        if not captured or not href or not href.startswith('/'):
+                            return href
+                        return href.removesuffix('en/') if href.endswith('/en/') else '/ru' + href
+                    return [(live(a.attrs.get('href')), a.attrs.get('aria-label'), a.attrs.get('data-nav'))
                             for a in scope.find('a')]
-                self.assertEqual(navigation_contract(header), navigation_contract(original_header))
+                self.assertEqual(navigation_contract(header), navigation_contract(original_header, captured=True))
                 self.assertTrue(header.find('nav'), 'Reader header retains accessible navigation')
                 switch = header.find('button', id='language')
                 self.assertEqual(len(switch), 1)
@@ -125,7 +130,7 @@ class EvaluationDelivery(unittest.TestCase):
                 self.assertEqual(switch[0].text(), other_language.upper())
                 footer = doc.find('footer', **{'data-original-shell': 'footer'})
                 self.assertEqual(len(footer), 1)
-                self.assertEqual(navigation_contract(footer[0]), navigation_contract(snapshot.find('footer', **{'data-original-shell': 'footer'})[0]))
+                self.assertEqual(navigation_contract(footer[0]), navigation_contract(snapshot.find('footer', **{'data-original-shell': 'footer'})[0], captured=True))
                 for scope in (header, footer[0]):
                     brand = scope.find('a', **{'class': 'brand'})
                     self.assertEqual(len(brand), 1)
@@ -152,8 +157,10 @@ class EvaluationDelivery(unittest.TestCase):
                 self.assertEqual((SITE / raw_url.lstrip('/')).read_bytes(), source.read_bytes())
                 for node in doc.find():
                     url = node.attrs.get('href', node.attrs.get('src', ''))
-                    if url.startswith('/model/'):
-                        path = SITE / urlsplit(url).path.lstrip('/')
+                    if url.startswith(('/model/', '/ru/model/')):
+                        pathname = urlsplit(url).path
+                        local = {'/ru/model/': 'model/', '/model/': 'model/en/'}.get(pathname, pathname.lstrip('/'))
+                        path = SITE / local
                         self.assertTrue(path.exists(), url)
                 for link in article.find('a'):
                     self.assertIn('download', link.attrs)
@@ -167,7 +174,7 @@ class EvaluationDelivery(unittest.TestCase):
                 self.assertTrue(landing.find('section', id='medium-details'), 'Back link has an existing target')
                 language_links = landing.find('a', **{'class': 'lang-link'})
                 self.assertEqual(len(language_links), 1)
-                self.assertEqual(language_links[0].attrs['href'], '/model/'+('en/' if language == 'ru' else ''))
+                self.assertEqual(language_links[0].attrs['href'], '/model/' if language == 'ru' else '/ru/model/')
                 # Retain the current source/download routes even though the old
                 # generated "advanced" container no longer exists on this page.
                 for target in ('/model/release.json', '/model/SHA256SUMS.txt', '/model/reports/validation-1.2.4.json'):
@@ -185,8 +192,8 @@ class EvaluationDelivery(unittest.TestCase):
                     self.assertFalse(doc.find('a',href=obsolete))
                 self.assertEqual(len(doc.find('a',href='#report-section-1')),1)
                 self.assertTrue(doc.find(id='report-section-1'))
-                self.assertTrue(doc.find('a',href='/text-mode/'+suffix+'#saved-comparisons'))
-                self.assertTrue(doc.find('a',href='/model/'+suffix+'#medium-details'))
+                self.assertTrue(doc.find('a',href=prefix+'/text-mode/#saved-comparisons'))
+                self.assertEqual(len(doc.find('a', href=prefix+'/model/#medium-details')), 2)
                 landing_snapshot = Document(load_current_wrapper(language)).root
                 self.assertEqual(css(landing), css(landing_snapshot), 'Landing preserves its current styles')
                 for tag, klass in (('header', 'site-header'), ('footer', 'wrap sf-footer')):
@@ -194,7 +201,7 @@ class EvaluationDelivery(unittest.TestCase):
                     source_scope = landing_snapshot.find(tag, **{'class': klass})
                     self.assertEqual(len(current_scope), 1)
                     self.assertEqual(len(source_scope), 1)
-                    self.assertEqual(navigation_contract(current_scope[0]), navigation_contract(source_scope[0]))
+                    self.assertEqual(navigation_contract(current_scope[0]), navigation_contract(source_scope[0], captured=True))
 
     def test_escaping_and_unsupported_input(self):
         title, body = parse_report('# Текст 中文 🙂\n\n## Проверка\n\nСлово `<script>alert(1)</script>` и x < y & z.\n')

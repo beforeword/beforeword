@@ -1,0 +1,57 @@
+{
+  "schema_version": 2,
+  "instruction_version": "1.5.0",
+  "review_date_utc": "2026-12-14",
+  "status": "pending",
+  "title": "Text Mode 1.5.0 · instruction sources and response evaluation",
+  "method": "Source, packaging and local protocol checks are recorded separately from model replies. This record contains no new provider run.",
+  "selected_editions": {
+    "core": {
+      "en": {
+        "sha256": "e0e0bc7fea64c6d6a0c78aec296359fd067060d54a2ea50214e5bad028dc7186",
+        "bytes": 21517,
+        "characters": 20744
+      },
+      "ru": {
+        "sha256": "c460499d1cf6fe0616aa5d79c9c8033490ebd1ebf7cbb040ff0328a345262ea9",
+        "bytes": 38277,
+        "characters": 21112
+      }
+    },
+    "medium": {
+      "en": {
+        "sha256": "e619bb57b3a15790c2de0f5904b3be10d37fe1ed6534efed856dfa95c93f72d8",
+        "bytes": 5097,
+        "characters": 4988
+      },
+      "ru": {
+        "sha256": "1ad8ba923781313445be35a34f5e4b38cbc48afc91b10b932134a94d8373d9e7",
+        "bytes": 8975,
+        "characters": 4969
+      }
+    },
+    "compact": {
+      "en": {
+        "sha256": "4ee4e048d3fdacb739292cf27d106585e8c8c36047485e5eb41dd1daadc5074a",
+        "bytes": 1528,
+        "characters": 1495
+      },
+      "ru": {
+        "sha256": "aa568f1cf97f1dcb2f02922e596556188b601618c2ed78f5737abf8d367ac1b7",
+        "bytes": 2643,
+        "characters": 1476
+      }
+    }
+  },
+  "runs": [],
+  "reader_adapter": {
+    "provider_calls": 0
+  },
+  "comparison": {
+    "provider_calls": 0
+  },
+  "limitations": [
+    "The published comparison examples retain the prompts and versions used at the time. A response from an earlier version cannot be counted for 1.5.0."
+  ],
+  "previous_candidate_runs": []
+}

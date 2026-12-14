@@ -2,9 +2,15 @@
 
 This page explains which text was included in the release, why it was chosen, and what the model responses showed.
 
+## 1.5.0 · Text Mode
+
+The [edition manifest](instruction-editions-1.5.0.json) records the lengths and checksums of all six texts. Both full texts match the downloads on the Text Mode page. The website sends the full English instruction and specifies the requested reply language.
+
+The [release record](development-review-1.5.0.json) keeps source and packaging checks separate from model responses. It contains no new model responses for 1.5.0. The comparisons below belong to the editions named in each section.
+
 ## 1.4.2 · Selected instruction and bounded Claude observations
 
-The [current release record](development-review-1.4.2.json) identifies the exact full, medium and compact instruction sources in both languages. The selected full Russian revision was tried in one new Claude conversation: two individual answers and one response containing twelve batch items. The captured replies give a direct negative answer, retain the all-words boundary and reject an affirmative attribution through a supplied definition. Extra endings, unsolicited advice and an unrequested definition remain. This is a bounded observation of one edition, not an all-criteria or twelve-of-twelve pass. The five other current editions require their own response checks. Source, packaging and interface checks do not count as model-response tests. No earlier score is assigned to this release.
+The [1.4.2 release record](development-review-1.4.2.json) identifies the exact full, medium and compact instruction sources in both languages. The selected full Russian revision was tried in one new Claude conversation: two individual answers and one response containing twelve batch items. The captured replies give a direct negative answer, retain the all-words boundary and reject an affirmative attribution through a supplied definition. Extra endings, unsolicited advice and an unrequested definition remain. This is a bounded observation of one edition, not an all-criteria or twelve-of-twelve pass. The five other current editions require their own response checks. Source, packaging and interface checks do not count as model-response tests. No earlier score is assigned to this release.
 
 The [captured conversation](claude-development-1.4.2-revision5.json), [copied batch prompt](claude-development-1.4.2-revision5-batch-prompt-copy.txt) and [copied batch response](claude-development-1.4.2-revision5-batch-copy.txt) retain the observed material. The batch parses as twelve-item JSON. The prompt copy preserves the authored decomposed accent; the response copy uses a composed character. Exact code-point equality fails in this captured round trip, although canonical equivalence remains. Without a raw API trace, the model, rendering and copying stages cannot be separated as its cause.
 

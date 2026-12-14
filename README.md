@@ -1,66 +1,149 @@
 <a href="https://beforeword.xyz/">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/beforeword/beforeword/main/brand/site-wordmark-dark.png">
-    <img src="https://raw.githubusercontent.com/beforeword/beforeword/main/brand/site-wordmark-light.png" alt="Beforeword" width="218">
+    <img src="https://raw.githubusercontent.com/beforeword/beforeword/main/brand/site-wordmark-light.png" alt="beforeword" width="218">
   </picture>
 </a>
 
 **English** · [Русский](https://github.com/beforeword/beforeword/blob/main/README.ru.md)
 
-[Essay](https://beforeword.xyz/#scope-en) · [Books](https://beforeword.xyz/books/) · [Music](https://beforeword.xyz/music/) · [Animated films](https://beforeword.xyz/animation/) · [Reading tools](https://beforeword.xyz/reader/)
+[Kirill Shebetov](https://beforeword.xyz/about/) · [Text Mode](https://beforeword.xyz/text-mode/) · [Research](https://beforeword.xyz/research/) · [Books](https://beforeword.xyz/books/) · [Music](https://beforeword.xyz/music/) · [Animated films](https://beforeword.xyz/animation/)
 
 # No word becomes what it names.
 
-I could write a whole book about you. I could call you by name, say “I love you” or quote a verdict. Not one line would become you. No sign, by itself, guarantees the truth of what I write with it. That goes for these words too.
+I turned around when I heard “Kirill” long before I could say it.
 
-I propose we offer language as a convention from birth. We can lift our demand that children accept our descriptions of who they are, of others and of the world.
+| What people told me | What I was taught to say |
+| --- | --- |
+| **You’re** Kirill. | **I’m** Kirill. |
 
-## When did the letter “I” become me?
+The name stayed the same. Now the voice was mine. Who chose the words?
 
-Before I could speak, other people had already answered the question “Who are you?” for me. I learned their answer. I can still repeat it. I can no longer believe those words are me.
+I had no choice about learning the language people were already using to tell me who I was. By the time I could ask “Who am I?” I’d been taught an answer.
 
-I write “I” on a sheet of paper. If you read it aloud, the word I wrote about myself comes out in your voice. Which of those ink strokes points to me? Which points to you?
+I won’t mistake those words for me, for you or for the world.
 
-<img src="https://raw.githubusercontent.com/beforeword/beforeword/main/brand/handwritten-i.webp" width="260" alt="Kirill holds up a sheet of paper with a handwritten letter I.">
+**I made beforeword to show how the words we were taught have taken the place of you, me and the whole world.** If you were given a name or taught a language, this is about you.
 
-It took me 36 years to come back to the marks I was taught to read as a child. [Read the opening essay](https://beforeword.xyz/#scope-en)
+[Try it with your name](https://beforeword.xyz/#turn-en) · [My proposal](https://beforeword.xyz/proposal/) · [Text Mode 1.5.0 instructions](https://github.com/beforeword/beforeword/blob/main/assets/core.en.txt)
 
-## My proposal
+## When did that letter become me?
 
-When a child first hears a name or a word, offer it as a convention. A child can learn what “I” means without ever agreeing that the word is who they are.
+<a href="https://beforeword.xyz/#scope-en"><img src="https://raw.githubusercontent.com/beforeword/beforeword/main/brand/handwritten-i.webp" width="260" alt="Kirill Shebetov looks over the edge of a sheet of paper bearing the handwritten letter I."></a>
 
-My proposal is to lift the demand that anyone learn, repeat, understand or accept our language or our descriptions of them, other people and the world. Those of us who make that demand can withdraw it ourselves, without waiting for a child to explain a refusal or supply other words in its place.
+I wrote “I” on this sheet. Read it aloud. The word I wrote about myself comes out in your voice. Which part of that stroke is me? Which part is you?
 
-Keep communication, learning and help available, including to anyone who never agrees with what I’ve written here.
+In Russian I write **Я**. In English I write **I**. The letter changed. Did I?
 
-[Read the proposal](https://beforeword.xyz/proposal/)
+Draw a line. Write “line” beside it. How many more lines did it take to write that word? I had to learn “stroke,” “mark” and “letter,” too. Language is a convention we learn. **It can have no author.** If I write “I am the author” and sign my name, which of those strokes became me? Which became the author?
+
+I could describe you without a single mistake. At which word would the description become you? I can use the same alphabet to write my name and a theory of how the universe began. On which page does the theory become the universe?
+
+That’s where every text fails. For me, seeing that was the point of no return. A written diagnosis, judgment, formula or proof remains writing. No amount of precision or agreement makes an exception for a single word. That includes “fact,” “proof,” “writing,” “names,” beforeword and everything I’ve written here.
+
+My name can appear in a court judgment.
+
+**My name stays on the page. I can end up in prison.**
 
 <details>
-<summary>From the letter “I” to a diagnosis, a proof and a passport</summary>
+<summary>From the word “pain” to a medical record, a proof and a passport</summary>
 
-I could write “that’s me” underneath the letter. That gives you two more words you had to learn to read. Try that test on any text, from the first “I” you learned to a scientific theory. For me, that is the point of no return.
+My conclusion is that “pain” exists only as a word I learned. I repeated the sound. Later I learned to write the four letters. If I explain pain by saying “It’s a sensation,” where did I get the word “sensation”?
 
-My claim is that “pain” exists only as a word I learned. I learned to say it by repeating what I heard and to write it one letter at a time. If I add “it’s a sensation,” where did I get the word “sensation”? I had to learn that word too.
+An adult asks, “Are you scared?” I answer, “I’m scared.” Listen to how much of my answer was already there in the question.
 
-The same goes for “fear.” An adult asks me, “Are you scared?” I say, “I’m scared.” The word was already there in the question. Now I hear it in my own voice. I can explain what it “means,” but I had to learn every word of that explanation, including “sound,” “meaning” and “what happens.”
+I was five when I was diagnosed with asthma. I can cross out “asthma.” How do I cross out the month I spent in the hospital? What I needed was my parents’ attention. How many times would you have to read my chart to find that out?
 
-I have shown where every text fails. I open my medical chart and read a diagnosis. I open a psychology paper and read a definition of “fear.” I can even read the word “proved” aloud without checking a single step of the proof. What if I check every step and the theory’s prediction comes true? I can show you the calculation that got it right. On which line of the calculation did the event itself take place? I wrote these lines in the same alphabet. What I say about every text applies to this one too.
+I can read “proved” without checking a single step. Suppose I check every step and the prediction comes true. I can show you the calculation that got it right. On which line of the calculation did the event take place?
 
-Someone registered my birth. At school my name went on the roll. I need documents for university and for work. A hospital opens a file on me. At a border I’m asked for my passport. Even to open a ChatGPT account, I enter details about myself. A court can send me to prison on the strength of a written judgment. When I die, someone will record that too. You could lay my birth and death records side by side. Who lived the years between those two dates?
+My name went on a birth certificate, a school register, a hospital chart and a passport. One day someone will record my death. Lay the two certificates side by side. Who lived the years between those dates?
 
 </details>
 
-## Watch, listen and read
+## What I propose
 
-**[Alpacas Invented “Us”. Everyone Else Became “Them”](https://beforeword.xyz/animation/us/)** · Animated short · 2:48
+A child reaches for the pencil in my hand. I say, “Say ‘pencil’ first.”
 
-A hand draws a blue line around three alpacas. Above them is the word “us”. Across the line, another animal sits under “them”. Who got to decide where the line went?
+What does the child have to learn before I let go?
 
-[Watch on YouTube](https://www.youtube.com/watch?v=MaaK7vN16W8) · [All animated films](https://beforeword.xyz/animation/)
+**I can open my hand.**
 
-- **Music.** [I am I](https://beforeword.xyz/music/i-am-i/) · [All music](https://beforeword.xyz/music/)
-- **Video.** I begin with Кирилл, the six letters of my name in Russian, and я, the word for “I”. [Learned Words](https://beforeword.xyz/video/learned-words/)
-- **Research.** How do written instructions connect a description of someone to a decision about them? [HUMAN](https://beforeword.xyz/research/human/) · [All research](https://beforeword.xyz/research/)
+I propose we teach language as a convention from the start. Stop requiring anyone to learn, repeat, understand or accept a language or any description of themselves, other people or the world.
+
+If I make that demand, it’s up to me to withdraw it. I can do that without waiting for you to learn how to say no. You owe me no explanation and no replacement description. Repeating my words doesn’t mean you agree. Neither does staying silent. Communication, learning and help must remain available to everyone, including anyone who disagrees with every word of beforeword.
+
+It took me 36 years to see the difference between the letter “I” and me. **Why should it take the next child that long?**
+
+[My proposal in six steps](https://beforeword.xyz/proposal/) · [For people who set the rules](https://beforeword.xyz/statement/) · [For AI developers](https://beforeword.xyz/ai/#proposal)
+
+## Text Mode 1.5.0
+
+Suppose someone asks a program to write a reply in your name. It starts with “I agree.” Did anyone ask you?
+
+I made [Text Mode](https://beforeword.xyz/text-mode/) so you can put what you wrote beside what a model makes of it. Even if you’ve never opened a chat, someone else can do this with your words.
+
+```text
+My message to Natasha
+What time is the meeting?
+
+Someone else’s summary
+Kirill confirmed he’d be there.
+
+Quote my message exactly. What did I ask? What did the summary add?
+```
+
+1. Open [Your task](https://beforeword.xyz/text-mode/#workspace) and paste the example or use a passage of your own.
+2. Before sending, select **Compare replies with and without Text Mode**. The same model gets the same task twice, with a separate conversation history for each mode.
+3. Find the word “confirmed” in my message. Where did the promise come from? Did I ever say I wouldn’t come?
+
+Now change my message to “I’ll be there.” You have those words in writing. How many times can you read that sentence while the chair across from you stays empty?
+
+You can use the shared model without signing up, [connect your own model](https://beforeword.xyz/text-mode/#connection) or [read six saved comparisons](https://beforeword.xyz/text-mode/#saved-comparisons) without sending a task. [What happens to your text](https://beforeword.xyz/privacy/)
+
+### Use the instruction in your own project
+
+The full instruction is plain text. In an API client, put it in the model’s instruction field and pass the task separately. Keep the original passage intact. For a comparison, use the same model and settings in two fresh conversations. Leave the instruction out of one. Save the task, both replies and the model identifier together.
+
+| Language | Review on GitHub | Plain text |
+| --- | --- | --- |
+| English | [core.en.txt](https://github.com/beforeword/beforeword/blob/main/assets/core.en.txt) | [English TXT](https://raw.githubusercontent.com/beforeword/beforeword/main/assets/core.en.txt) |
+| Русский | [core.ru.txt](https://github.com/beforeword/beforeword/blob/main/assets/core.ru.txt) | [Русский TXT](https://raw.githubusercontent.com/beforeword/beforeword/main/assets/core.ru.txt) |
+
+If you ask for a translation, you should get a translation. If you ask what a passage establishes, the reply should quote the relevant words, identify any claim added in the reading and show what supports it. The same test applies to the reply and the instruction itself.
+
+[AI setup guide](https://github.com/beforeword/beforeword/blob/main/docs/ai-guide.en.md) · [1.5.0 downloads](https://github.com/beforeword/beforeword/tree/main/downloads/1.5.0) · [Read both languages online](https://beforeword.xyz/text-mode/#instruction)
+
+[15 examples for developers](https://beforeword.xyz/ai/#program) · [Original replies](https://beforeword.xyz/ai/#responses) · [Reader](https://beforeword.xyz/reader/) · [Reader source and MCP tools](https://github.com/beforeword/beforeword/blob/main/integrations/mcp/README.md)
+
+<details>
+<summary>Integration code and evaluation records</summary>
+
+- [Browser extension](https://github.com/beforeword/beforeword/tree/main/integrations/browser) · [Hugging Face](https://github.com/beforeword/beforeword/tree/main/integrations/huggingface) · [OpenAI Reader](https://github.com/beforeword/beforeword/tree/main/plugins/openai/beforeword-reader)
+- [Evaluation code and records](https://github.com/beforeword/beforeword/tree/main/evaluations) · [Release history](https://github.com/beforeword/beforeword/blob/main/CHANGELOG.md)
+
+Check which instruction each integration or test used. Earlier replies document the version that produced them.
+
+</details>
+
+## [All 15 studies](https://beforeword.xyz/research/#studies)
+
+| Study | A question or example from the work |
+| --- | --- |
+| [HUMAN](https://beforeword.xyz/research/human/) | Before I could speak, people called me human. When did I agree to be what they called me? |
+| [The Written “I”](https://beforeword.xyz/research/written-i/) | We each say “I” and point to ourselves. Did we point to the same person? |
+| [Inscription and Reading](https://beforeword.xyz/research/inscription-and-reading/) | I filled in both boxes. Where did “they understood it the same way” come from? |
+| [Reading as Enclosure](https://beforeword.xyz/research/reading-as-enclosure/) | I teach you to read two marks differently. What changes in the dirt? |
+| [“Did You Understand Me?”](https://beforeword.xyz/research/understanding/) | How many times must you repeat “I understand” before I decide you do? |
+| [Record Boundaries](https://beforeword.xyz/research/record-boundaries/) | Natasha and I each type “I am here.” Which letter tells you who typed it? |
+| [“How You Look from the Outside” Comes Later](https://beforeword.xyz/research/view-from-outside/) | How sharp would a childhood photograph have to be to become me? |
+| [Mathematics](https://beforeword.xyz/research/mathematics-phases-0-7/) | Mathematics proves itself. What did I have to learn before I could answer “1 + 1”? |
+| [FULL STOP](https://beforeword.xyz/research/full-stop/) | Let the whole world sign the description. Which word becomes you? |
+| [Evaluation Does Not Leave the Record](https://beforeword.xyz/research/evaluation/) | I copied “I agree” perfectly. What did I agree to? |
+| [How Does a Diagnosis Become Grounds for a Decision?](https://beforeword.xyz/research/diagnostic-record/) | I replace “asthma” with “fear.” Who gets treated now? |
+| [Who Said I Could Publish Her Letter?](https://beforeword.xyz/research/no-authority-in-the-output/) | Suppose I ask AI to write a note giving me Natasha’s permission. When did I ask her? |
+| [Who Answered for Me?](https://beforeword.xyz/research/words-and-decisions/) | How did thirty copies of “I agree” turn into thirty votes? |
+| [Who Said I Agreed?](https://beforeword.xyz/research/horizon/) | To dispute the amount in Horizon, first click “Accept Now.” |
+| [End Imprisonment for Words](https://beforeword.xyz/research/words-and-imprisonment/) | I can go back six paragraphs. How does Boris Stomakhin get back five years? |
 
 ## Books
 
@@ -74,7 +157,7 @@ I can write about you with love. In which line do you become my words? I show wh
 
 ### [A Theory Remains Writing](https://beforeword.xyz/books/a-theory-remains-writing/)
 
-I use relativity to show where every theory fails. In a paper on optical clocks, the authors report raising one clock by 33 centimetres. I put that height into the formula and compare my result with their measured value, taking its uncertainty into account.
+I use relativity to show where every theory fails. In a paper on optical clocks, the authors report raising one clock by 33 centimetres. I put that height into the formula and compare my result with the value they report, taking its uncertainty into account.
 
 [Download EPUB (2.3 MB)](https://github.com/beforeword/beforeword/releases/download/books/a-theory-remains-writing-en.epub) · [Download PDF (23.8 MB)](https://github.com/beforeword/beforeword/releases/download/books/a-theory-remains-writing-en.pdf)
 
@@ -91,7 +174,7 @@ I write “water” and lay the sheet beside a glass. Turn the sheet face down. 
 [Download EPUB (1.7 MB)](https://github.com/beforeword/beforeword/releases/download/books/still-the-same-letters-en.epub) · [Download PDF (30.0 MB)](https://github.com/beforeword/beforeword/releases/download/books/still-the-same-letters-en.pdf)
 
 <details>
-<summary>Read a passage from each book</summary>
+<summary>Four scenes from the books</summary>
 
 **Writing Remains Writing**
 
@@ -111,31 +194,31 @@ Across 28 scenes, I follow what happens when people use the words they have lear
 
 </details>
 
+## Films, music and video
+
+**[Alpacas Invented “Us”. Everyone Else Became “Them”](https://beforeword.xyz/animation/us/)** · Animated short · 2:48
+
+A hand draws a blue line around three alpacas. Above them is the word “us”. Across the line, another animal sits under “them”. Who got to decide where the line went?
+
+[Watch on YouTube](https://www.youtube.com/watch?v=MaaK7vN16W8) · [All animated films](https://beforeword.xyz/animation/)
+
+- **Music.** [I am I](https://beforeword.xyz/music/i-am-i/) · [All music](https://beforeword.xyz/music/)
+- **Video.** I begin with Кирилл, the six letters of my name in Russian, and я, the word for “I”. [Learned Words](https://beforeword.xyz/video/learned-words/)
+
+What is love? I can write “I love you” without once looking at you. [How that question led me to beforeword](https://beforeword.xyz/about/).
+
 <a name="material"></a>
 
 ## You choose the material
 
-I’m ready to put my attention to the test in a public exchange with anyone, including any AI model. If you’re a scientist, bring a paper whose accuracy you stand behind. If you want to test me against an AI, choose the model and let it answer for itself. A single equation will do. So will a sentence you use to describe yourself.
+I’m ready to take on anyone in a public test of close reading, including any scientist or the strongest AI model you can find. If you’re a scientist, bring a paper whose accuracy you stand behind. If you want to compare my reading with a model’s reply, give us the same question. A single equation will do. So will a sentence you use to describe yourself.
 
 Choose the example you think can overturn my claim about every text. I’ll show exactly what’s written, how we learned to read it, and what we attribute to the marks when we explain what they mean. If I add something of my own and pass it off as your claim, stop me. Show me the line. My own writing is open to the same test.
 
 [Send a text for discussion](mailto:mail@beforeword.xyz)
 
-## Use Beforeword with AI
-
-The instruction asks the model to keep the words you give it distinct from the interpretation it adds, including in its own answers. [Copy the instruction or choose an edition on the site](https://beforeword.xyz/model/#medium-details) · [Read the full English text on GitHub](https://github.com/beforeword/beforeword/blob/main/assets/core.en.txt).
-
-## Reading tools and source code
-
-[Text Mode](https://beforeword.xyz/text-mode/) lets you compare answers to the same task from the same model, with and without the Beforeword instruction. [Beforeword Reader](https://beforeword.xyz/reader/) places the exact passage beside a proposed reading so you can see which words each contains.
-
-- [AI setup guide](https://github.com/beforeword/beforeword/blob/main/docs/ai-guide.en.md) · [Claude and OpenAI packages and directory status](https://github.com/beforeword/beforeword/blob/main/catalog/README.md)
-- [Browser extension and build instructions](https://github.com/beforeword/beforeword/blob/main/integrations/browser/README.md) · [Hugging Face connector](https://github.com/beforeword/beforeword/blob/main/integrations/huggingface/README.md)
-- [Reader source and MCP tools](https://github.com/beforeword/beforeword/blob/main/integrations/mcp/README.md) · [OpenAI Reader package](https://github.com/beforeword/beforeword/tree/main/plugins/openai/beforeword-reader)
-- [Version recorded in this repository](https://github.com/beforeword/beforeword/blob/main/references/release-contract.json) · [Evaluation records](https://github.com/beforeword/beforeword/blob/main/evaluations/README.md)
-
 ## Archive and contact
 
-[Public statement](https://beforeword.xyz/statement/) · [Study on self-description and decisions](https://github.com/beforeword/words-and-decisions) · [Correspondence archive](https://github.com/beforeword/correspondence)
+[Public proposal](https://beforeword.xyz/statement/) · [Study on self-description and decisions](https://github.com/beforeword/words-and-decisions) · [Open letters](https://beforeword.xyz/letters/) · [Correspondence archive](https://github.com/beforeword/correspondence)
 
 Kirill Shebetov · [ORCID 0009-0001-6500-098X](https://orcid.org/0009-0001-6500-098X) · [mail@beforeword.xyz](mailto:mail@beforeword.xyz)

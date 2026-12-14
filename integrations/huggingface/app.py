@@ -109,15 +109,15 @@ with gr.Blocks(title="beforeword · MCP", analytics_enabled=False) as demo:
     gr.Markdown(
         f"""### MCP connector · коннектор MCP
 
-Words about oneself, others and the world remain writing. Beforeword examines the transition from learned words to what they name, including the explanation itself.
+Kirill Shebetov made Text Mode to show how the words you were taught have taken the place of you, other people and the world itself. This concerns everyone who was given a name or taught a language.
 
-Слова о себе, других и мире остаются записями. Beforeword разбирает переход от выученных слов к называемому, включая само пояснение.
+Кирилл Шебетов сделал Text Mode, чтобы показать, как выученными словами подменили тебя, других и весь мир. Это касается каждого, кому дали имя или кого научили языку.
 
-**Here: retrieve the complete instruction or a dictionary entry with its source. No model is run.**
+**Get the full instructions or a dictionary entry with its source. This connector runs no model.**
 
-**Здесь: получить полную инструкцию или словарную запись с источником. Модель не запускается.**
+**Здесь можно получить полную инструкцию или словарную статью с источником. Коннектор не запускает модель.**
 
-**{MANIFEST['version']} · public testing / публичный тест**
+**Text Mode · {MANIFEST['version']}**
 """
     )
     with gr.Accordion("Beforeword · public proposal / общественное предложение", open=False):

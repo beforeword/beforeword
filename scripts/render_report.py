@@ -12,6 +12,10 @@ from release_evidence import current_evidence_files
 
 REPORT_ASSETS = frozenset({
     f'development-review-{VERSION}.json',
+    'development-review-1.4.2.json',
+    'claude-development-1.4.2-revision5.json',
+    'claude-development-1.4.2-revision5-batch-prompt-copy.txt',
+    'claude-development-1.4.2-revision5-batch-copy.txt',
     'development-review-1.4.1.json',
     'development-review-1.3.5.json',
     'development-review-1.3.4.json',

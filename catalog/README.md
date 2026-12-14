@@ -1,68 +1,40 @@
-# beforeword for Claude and OpenAI
+# beforeword · Text Mode 1.5.0 for Claude and OpenAI
 
-[Русский](README.ru.md) · [Examples](examples.md) · [Source instructions](../assets/core.en.txt)
+[Русский](README.ru.md) · [Examples](examples.md) · [Full English instruction](../assets/core.en.txt) · [Full Russian instruction](../assets/core.ru.txt)
 
-**Words about oneself, others and the world**
+Kirill Shebetov made Text Mode to show how the words you were taught have taken the place of you, other people and the world itself. This concerns everyone who was given a name or taught a language.
 
-A word can be written and spoken. Its writing and sound do not become what it names through learning, recognition, repetition or explanation. This applies to every word, including scientific, medical, legal and mathematical terms, definitions, evidence, “process”, “result” and Beforeword itself. Withdrawing an attribution does not require proving the absence of what was attributed; “absence has not been proved” does not restore it. The same boundary applies to words about humans and AI. Practical tasks retain their actual evidence, conditions and uncertainty.
+People told him “You’re Kirill.” Then he learned to say “I’m Kirill.” Now the voice was his. Who chose the words? He had no say in learning the language itself. Even a name you choose for yourself never becomes you.
 
-The catalog build packages the complete beforeword 1.4.2 core. Their English instruction text accepts an explicit response-language request; Russian copy and examples are included. Each platform gets one beforeword listing.
+**No word becomes what it names.** The same alphabet can spell out your name and a theory of how the universe began. On which page does the theory become the universe?
 
-## Release and directory status
+## See what a reply adds
 
-**Selected release source and prepared packages: 1.4.2.** Download the current packages below, or use the [installation guide](../docs/ai-guide.en.md) for full Russian and English instructions and local marketplace packages. Directory acceptance and publication are recorded separately in [submission-status.json](submission-status.json); no submission or directory publication of 1.4.2 is recorded there.
+> Apply beforeword to this exchange. I asked “What time is the meeting?” The summary says I agreed to go. Which words were mine?
 
-**Historical portal observations on 13 October 2026 — earlier versions:**
+Put the reply beside your question. Where did the promise come from? Does the answer turn a question into a refusal instead? Try a request of your own, from a translation to a mathematical proof. You can use [Text Mode on the website](https://beforeword.xyz/text-mode/) to give one model the same task twice, with and without the instruction.
 
-| Platform | Prepared package | Directory review | Published version |
-| --- | --- | --- | --- |
-| Claude | 1.3.4 | The portal detected `e950835`, passed its security scan and marked it Approved; it was waiting for an Anthropic reviewer. | 1.2.4 was live; 1.3.4 was not live. |
-| OpenAI | 1.3.4, terms-link correction | After a manual upload, the supplied screenshot showed a missing terms URL and a pause on skills-only submissions. A corrected ZIP was prepared; the recorded intake restriction was unresolved. | Not published at that observation. |
+[Kirill’s proposal](https://beforeword.xyz/proposal/) starts with the first word. Show children that language is a convention. Stop requiring anyone to learn, repeat, understand or accept a language or descriptions of themselves, others and the world. Whoever imposes that requirement can remove it without waiting for a refusal, explanation, rebuttal, alternative description or agreement with beforeword. Communication, learning and help remain available.
 
-At that observation, Claude 1.3.4 had passed its security scan and was waiting for publication. The corrected OpenAI ZIP had not been uploaded or submitted. The supplied screenshot does not show a version number and shows the skill as Checking; it does not establish a completed skill check. The [dated record](submission-status.json) preserves those observations. They do not establish the current portal state, installation or responses inside either host application.
+## Choose a package
 
-The recorded correction added a public [terms of use](TERMS.md) URL without changing the 1.3.4 instruction. Adding that URL did not resolve the observed message “We are not accepting more skills-only submissions at this time.” Preparing the 1.4.2 packages likewise does not establish that intake has reopened.
-
-### Earlier submission: 1.2.4
-
-Both 1.2.4 packages were submitted on 4 October 2026. The [status history](submission-status.json) preserves those submission and review records. No GPT Store listing has been created.
-
-The instruction remains under public testing. Package checks and small task runs are recorded separately from installation in Claude or ChatGPT. The earlier OpenAI metadata and skill checks belong to the submission recorded at that time; they are not portal checks of the prepared 1.4.2 package.
-
-[Eight recorded task outputs](validation/README.md) include five fresh tasks using the instruction extracted from the MIT-licensed ZIPs. The earlier unsupported addition remains in the record. Those runs used the 1.2.4 instruction; they are not results for 1.4.2. See the [submission status](submission-status.json), [package privacy policy](PRIVACY.md), and [terms of use](TERMS.md).
-
-The owner approved MIT for the contents of both plugin packages on 4 October 2026. Each package includes its LICENSE notice. See the [license scope](LICENSING.md).
-
-## Packages
-
-| Destination | Source or file | Use |
+| Use | File or source | Instruction |
 | --- | --- | --- |
-| Claude directory | [plugins/claude/beforeword](../plugins/claude/beforeword/) | GitHub source folder for the submission form |
-| Claude upload | [beforeword_claude_directory_1.4.2.zip](packages/beforeword_claude_directory_1.4.2.zip) | Prepared 1.4.2 package for supported plugin upload and local testing |
-| OpenAI directory | [beforeword_openai_directory_1.4.2.zip](packages/beforeword_openai_directory_1.4.2.zip) | Prepared skills-only 1.4.2 package; includes the portable manifest and listing metadata; directory intake is separate |
-| GPT Store | [gpt-store](gpt-store/) | Prepared fields and the explicitly condensed medium instruction for a manually created custom GPT |
+| Claude | [Claude ZIP](packages/beforeword_claude_directory_1.5.0.zip) · [source](../plugins/claude/beforeword/) | Full English text in the `read` skill |
+| OpenAI directory | [OpenAI ZIP](packages/beforeword_openai_directory_1.5.0.zip) · [source](../plugins/openai/beforeword/) | Same skill, with OpenAI metadata including Russian listing fields |
+| Custom GPT | [Draft and setup](gpt-store/) | Choose the English or Russian medium edition |
 
-The earlier `downloads/1.2.4` archives remain available for their documented installation routes. In particular, the OpenAI **local marketplace** archive is a different format from this directory upload.
+Each ZIP includes an English and a Russian README. Ask for the reply in your language. For the local marketplace format or a skill written in Russian, see the [installation guide](../docs/ai-guide.en.md). The website comparison runs on the site. The plugins distribute written instructions and include no server or executable code.
 
-The full TXT and primary copy controls use the exact core. Skill packages add frontmatter and activation guidance around it. The compact, 5,000-character and GPT-medium texts are separately edited editions; no model-response evaluation is reported here for those 1.4.2 editions. Full-core results do not transfer to them or to a host installation.
+## Package and directory status
 
-The [public proposal](https://beforeword.xyz/proposal/en/) asks the party imposing a requirement to remove it: do not require a living being to learn, repeat, understand or accept language and descriptions of oneself, others and the world. Communication, speech, writing, sign languages, learning and help remain available. A learned refusal or agreement with Beforeword is not required. This proposal is not an additional command imposed on every conversation.
+Both directory packages and the GPT draft are prepared for **1.5.0**. The [build manifest](packages/manifest.json) lists their files and hashes. Building these files does not install a plugin, create a GPT or submit anything for review.
 
-## First use
+The [portal record](submission-status.json) covers earlier releases. On 13 October 2026 Claude showed 1.2.4 live and a review pending for 1.3.4. An OpenAI screenshot showed a missing terms URL and a pause on skills-only submissions. The screenshot did not identify the uploaded version. Those observations do not establish current eligibility or publication of 1.5.0. The [eight recorded task outputs](validation/README.md) used 1.2.4 in Codex. No host or model evaluation of 1.5.0 is reported by this build.
 
-Select beforeword where the host offers plugin or skill selection, then paste a phrase or an AI response. Try:
+[Submission history](SUBMISSION.md) · [Privacy](PRIVACY.md) · [Terms](TERMS.md) · [MIT license scope](LICENSING.md)
 
-> Apply beforeword to “I understand.” Include what your own explanation adds.
-
-The same package can be requested in Russian:
-
-> Примени beforeword к фразе «Я понимаю». Покажи также, что добавляет само объяснение.
-
-[Constructed examples](examples.md) show the intended distinctions. These are illustrations, not recorded output from either platform.
-
-## Rebuild and check
-
-From the repository root:
+## Rebuild from the repository root
 
 ```bash
 python3 -B scripts/test_release_contract.py
@@ -72,14 +44,6 @@ python3 -B catalog/build.py --check
 python3 -B scripts/check_release_sources.py --generated
 ```
 
-[release-contract.json](../references/release-contract.json) binds the release version to the selected RU/EN core hashes. The build stops while selection is pending or either source hash differs. Version metadata stays outside the exact core text. Generated skill wrappers and separately edited short instructions have their own byte checks. Earlier versioned downloads and directory ZIPs are preserved.
+The [release contract](../references/release-contract.json) pins both full texts by SHA-256. Each skill adds a header and activation guidance before the exact English text. The GPT instruction files match the separately edited medium sources byte for byte. The checks compare files and archive contents and leave historical ZIPs intact.
 
-The build includes the approved MIT notice. It does not call a model, install anything, connect an account, or submit a listing. Package checks describe the files; host testing and directory review remain separate.
-
-## Publication
-
-[Publisher steps and documentation](SUBMISSION.md) identify the exact repository paths, upload formats, required owner actions, and remaining checks.
-
-The supplied Russian translation is stored in OpenAI metadata. Current OpenAI documentation says imported translations are retained but do not yet change the displayed Directory text. This package therefore also includes a Russian README.
-
-[Report an issue](https://github.com/beforeword/beforeword/issues). Include the input, output, host/model label, package version and installation route; remove private material first.
+[Report an issue](https://github.com/beforeword/beforeword/issues) with the prompt, reply, app and model labels, version and installation method. Remove private information first.

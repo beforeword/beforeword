@@ -1,6 +1,6 @@
 # Terms of use — beforeword instruction packages
 
-Updated: 13 October 2026. Applies to the beforeword 1.3.4 instruction packages for OpenAI and Claude maintained in this repository, including corrections to their listing metadata.
+Updated: 13 October 2026. Applies to the beforeword 1.3.4 instruction packages for OpenAI and Claude maintained in this repository, including corrections to their listing metadata. The same terms apply to the Text Mode 1.5.0 packages for these two platforms.
 
 ## What is provided
 
@@ -24,7 +24,7 @@ The [package privacy policy](https://github.com/beforeword/beforeword/blob/main/
 
 ## Русский — условия использования
 
-Обновлено: 13 октября 2026 года. Относится к пакетам инструкции beforeword 1.3.4 для OpenAI и Claude в этом репозитории, включая исправления метаданных карточки.
+Обновлено: 13 октября 2026 года. Относится к пакетам инструкции beforeword 1.3.4 для OpenAI и Claude в этом репозитории, включая исправления метаданных карточки. Эти же условия действуют для пакетов Text Mode 1.5.0 для обеих платформ.
 
 ### Что предоставляется
 

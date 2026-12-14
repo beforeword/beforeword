@@ -130,6 +130,11 @@ def build(output):
     selected_review_text = read(selected_review_path)
     selected_runs = [review_summary(selected_review_path, selected_review, version=VERSION,
                                    raw=selected_review_text.encode('utf-8'))]
+    if VERSION != '1.4.2':
+        previous_release_path = 'references/development-review-1.4.2.json'
+        previous_raw = (ROOT / previous_release_path).read_bytes()
+        selected_runs.append(review_summary(previous_release_path, json.loads(previous_raw),
+                                            version=VERSION, raw=previous_raw))
     if VERSION != '1.4.1':
         previous_review_path = 'references/development-review-1.4.1.json'
         previous_review_text = read(previous_review_path)

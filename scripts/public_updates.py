@@ -228,7 +228,7 @@ def render(language: str) -> str:
     email_url = links['email'] + '?' + urlencode({'subject': f'beforeword {version}'}, quote_via=quote)
     prompt = text['prompt'].format(url=FEED_URL, version=version)
     feed_url = BASE_URL + f'updates-{language}.atom'
-    instruction_url = '/model/' + ('en/' if language == 'en' else '') + '#medium-details'
+    instruction_url = data['urls'][language].removeprefix('https://beforeword.xyz')
     guide_url = links['repository'].rstrip('/') + '/blob/main/docs/ai-guide.' + language + '.md'
     changes = ''.join(f'<li>{escape(change)}</li>' for change in release['changes'])
     return f'''<aside class="bw-update-shell" aria-label="{escape(text['scope'], quote=True)}">

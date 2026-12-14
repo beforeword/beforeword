@@ -18,7 +18,7 @@ from urllib.parse import urlparse
 
 import build_guide
 from package_plugins import build_bundles, skill_text
-from render_report import parse_report
+from render_report import REPORT_ASSETS, parse_report
 from release_evidence import current_evidence_files
 import public_updates
 import site_wrapper
@@ -264,6 +264,43 @@ def character_count(value: str, language: str) -> str:
             'знака' if count % 10 in (2, 3, 4) else 'знаков')
     return number + ' ' + noun
 
+def current_instruction_labels(page: str, language: str) -> str:
+    """Refresh only the snapshot's current-edition labels, never past checks."""
+    once = current_model_wrapper.once
+    if language == 'ru':
+        page = once(page, r'<p>Text Mode позволяет попробовать инструкцию 1\.4\.1 ',
+                    f'<p>Text Mode позволяет попробовать инструкцию {build_guide.VERSION} ', 'Russian Text Mode version')
+        return once(page, r'<p>Здесь сохранена выпущенная инструкция 1\.4\.1\.[^<]*?(?=Добавление инструкции)',
+                    '<p>Ниже приведён полный русский текст инструкции из Text Mode. На сайте модель получает '
+                    'английский текст и указание, на каком языке ответить. ', 'Russian instruction note')
+    page = once(page, r'<summary>Released instruction 1\.4\.1</summary>',
+                '<summary>Read the full instruction</summary>', 'English disclosure label')
+    return once(page, r'<p>This section preserves the released 1\.4\.1 instruction\.[^<]*?(?=Adding the instruction)',
+                '<p>This is the full English instruction used in Text Mode. The site sends it to the model '
+                'along with your choice of reply language. ', 'English instruction note')
+
+
+def public_routes(page: str) -> str:
+    """Translate the captured shell's /page/en/ routes after snapshot checks.
+
+    Keep local output paths, shared assets, historical pages and copied text
+    intact. Only page links, canonical metadata and JSON-LD use live routes.
+    """
+    def route(match):
+        key, origin, path, fragment = match.groups()
+        if path.startswith('/model/history/') or (origin and path == '/' and fragment):
+            return match.group()
+        path = path[:-3] if path.endswith('/en/') else '/ru' + path
+        return key + origin + path + fragment + '"'
+
+    def update(match):
+        return re.sub(r'((?:\bhref=|\bcontent=|"(?:@id|url)":)")(https://beforeword\.xyz|)'
+                      r'(/(?:[a-z0-9-]+/)*)(#[\w-]+|)"', route, match.group())
+
+    return re.sub(r'<(?:a|link|meta)\b[^>]*>|<script\b[^>]*id="beforeword-seo-graph"[^>]*>.*?</script>',
+                  update, page, flags=re.S)
+
+
 def render(language: str, bundles: dict, connectors: list[dict], repo_url: str | None, *, evaluation: bool = False) -> str:
     t = dict(COPY[language])
     route = '/model/evaluation/' if evaluation else '/model/'
@@ -338,7 +375,10 @@ def render(language: str, bundles: dict, connectors: list[dict], repo_url: str |
     result = re.sub(r'__([A-Z][A-Z0-9_]+)__',lambda m:values[m.group(1)],template)
     if re.search(r'__[A-Z][A-Z0-9_]+__',result):
         raise ValueError('unresolved public template placeholder')
-    return current_model_wrapper.apply(result, language, evaluation=evaluation, core=full, version=build_guide.VERSION, date=build_guide.DATE, description=t['description'])
+    wrapped = current_model_wrapper.apply(result, language, evaluation=evaluation, core=full, version=build_guide.VERSION, date=build_guide.DATE, description=t['description'])
+    if not evaluation:
+        wrapped = current_instruction_labels(wrapped, language)
+    return public_routes(wrapped)
 
 def copy_release_guide(source: Path, destination: Path) -> Path:
     """Copy only the standalone guide outputs, after checking the supplied release."""
@@ -401,7 +441,7 @@ def build(output: Path, repo_url: str | None = None, home_source: Path | None = 
         report_directory = model/'evaluation'/('en' if language == 'en' else '')
         report_directory.mkdir(parents=True,exist_ok=True)
         (report_directory/'index.html').write_text(render(language,bundles,connectors,repo_url,evaluation=True),encoding='utf-8')
-    for name in dict.fromkeys((f'development-review-{build_guide.VERSION}.json','development-review-1.4.1.json','development-review-1.3.5.json','development-review-1.3.4.json','comparison-1.3.3.json','evaluation-results.json','validation-2026-10-02.json','validation-1.2.4.json','development-smoke-1.3.0.json','development-smoke-1.3.1.json','eval-cases.jsonl','examples.md')):
+    for name in sorted(REPORT_ASSETS):
         shutil.copyfile(ROOT/'references'/name,model/'reports'/name)
     for relative in current_evidence_files(ROOT):
         destination = model/'reports'/Path(relative).relative_to('references')
@@ -424,7 +464,7 @@ def build(output: Path, repo_url: str | None = None, home_source: Path | None = 
         sync(home_source, site)
     shutil.copytree(ROOT/'assets'/'site-shell',model/'assets'/'site-shell'/shell_revision(),dirs_exist_ok=True)
     shutil.copytree(ROOT/'assets'/'history',model/'history',dirs_exist_ok=True)
-    manifest={'version':build_guide.VERSION,'date_utc':build_guide.DATE,'public_paths':['/model/','/model/en/','/model/evaluation/','/model/evaluation/en/'],
+    manifest={'version':build_guide.VERSION,'date_utc':build_guide.DATE,'public_paths':['/model/','/ru/model/','/model/evaluation/','/ru/model/evaluation/'],
         'github_url':repo_url,'aliases':aliases,'micro_alias_note':'Legacy micro URLs serve the current compact instruction, not a separate edition.',
         'external_site_assets':current_model_wrapper.external_assets(),
         'site_wrapper_snapshot':'assets/site-wrapper/published-20261112/manifest.json',

@@ -1,6 +1,8 @@
-# beforeword MCP · 1.4.2
+# beforeword MCP · 1.5.0
 
 An MCP tool and embedded view keep exact writing beside a short reading. A written word does not become what it names; “names” is also written. Literal citation checks do not certify a reading's truth or semantic quality. Practical requests remain practical requests.
+
+This source package includes the full English instructions for Text Mode 1.5.0. Check the server version and instructions returned by MCP initialization to verify a deployed instance.
 
 The current chat's model proposes the reading. This server never calls an upstream model, loads a model key, reads browser history, or opens the existing beforeword API database.
 
@@ -15,7 +17,7 @@ npm test
 npm start
 ```
 
-The view is bundled locally with the pinned official MCP Apps SDK into `dist/app.html`; there are no CDN imports or view network requests. `public/preview.html` is an explicitly synthetic development host and is excluded from production. `lib/analysis-core.cjs` is a byte-for-byte copy of the browser validator; provenance and tests detect drift. The production bundle is self-contained, without a sibling browser directory.
+The view is bundled locally with the pinned official MCP Apps SDK into `dist/app.html`; there are no CDN imports or view network requests. `public/preview.html` is an explicitly synthetic development host and is excluded from production. `lib/analysis-core.cjs` is a byte-for-byte copy of the [pinned historical browser validator](VALIDATOR-SOURCE.md). The tests compare it with the preserved fixture. The production bundle is self-contained, without a sibling browser directory.
 
 The server listens only on `127.0.0.1:8788`. `POST /mcp` serves current MCP and stateless 2025 clients. `GET /health` returns version/readiness only. No session, subscription or GET event stream is maintained.
 

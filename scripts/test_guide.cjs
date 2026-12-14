@@ -73,7 +73,7 @@ function boot(hash,expectedLanguage){
  assert.equal(nodes[expectedLanguage+'-btn'].attrs['aria-pressed'],'true');
  assert.equal(nodes.prompt.textContent,data.compact[expectedLanguage],'Entry language must also select the copied instruction');
  assert.equal(document.title,expectedLanguage==='en'?'beforeword — advanced guide':'beforeword — расширенное руководство');
- assert.equal(nodes['guide-home'].href,'https://beforeword.xyz/model/'+(expectedLanguage==='en'?'en/':''),'Guide return link must preserve the entry language');
+ assert.equal(nodes['guide-home'].href,'https://beforeword.xyz'+(expectedLanguage==='ru'?'/ru':'')+'/model/#medium-details','Guide return link must preserve the entry language');
  assert.equal(nodes['evaluation-ru'].hidden,expectedLanguage!=='ru');
  assert.equal(nodes['evaluation-en'].hidden,expectedLanguage!=='en');
  assert.equal(nodes['release-label'].textContent,expectedLanguage==='ru'?'Расширенное руководство':'Advanced guide','Guide hero needs a readable label without release metadata');
@@ -140,11 +140,11 @@ async function main(){
  }
  context.window.location.hash='#ru';context.window.listeners.hashchange();
  assert.equal(document.documentElement.lang,'ru','History/hash navigation must restore Russian');
- assert.equal(nodes['guide-home'].href,'https://beforeword.xyz/model/');
+ assert.equal(nodes['guide-home'].href,'https://beforeword.xyz/ru/model/#medium-details');
  assert.equal(nodes.prompt.textContent,data.core.ru);
  context.window.location.hash='#en';context.window.listeners.hashchange();
  assert.equal(document.documentElement.lang,'en','History/hash navigation must restore English');
- assert.equal(nodes['guide-home'].href,'https://beforeword.xyz/model/en/');
+ assert.equal(nodes['guide-home'].href,'https://beforeword.xyz/model/#medium-details');
  assert.equal(nodes.prompt.textContent,data.core.en);
  for(const route of ['settings','skill','api']){run(`setRoute('${route}')`);for(const other of ['settings','skill','api']){assert.equal(nodes[other+'-section'].hidden,other!==route);assert.equal(nodes[other+'-route-btn'].attrs['aria-pressed'],String(other===route))}}
  validInput();setProvider('openai');

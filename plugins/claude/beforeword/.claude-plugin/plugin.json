@@ -1,12 +1,12 @@
 {
   "name": "beforeword",
-  "version": "1.4.2",
-  "description": "Examine learned words about oneself, others and the world. Preserve the wording and show what a reading adds, including the explanation itself.",
+  "version": "1.5.0",
+  "description": "Who chose the words you learned to use about yourself? Try Text Mode with a sentence, a proof or a reply written in your name. See what the model adds.",
   "author": {
     "name": "beforeword",
     "url": "https://beforeword.xyz"
   },
-  "homepage": "https://beforeword.xyz/en/",
+  "homepage": "https://beforeword.xyz/",
   "repository": "https://github.com/beforeword/beforeword",
   "keywords": [
     "beforeword",

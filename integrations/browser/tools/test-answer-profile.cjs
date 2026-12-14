@@ -17,8 +17,8 @@ const envelope = content => new Response(JSON.stringify({ choices: [{ finish_rea
   { headers: { 'Content-Type': 'application/json' } });
 
 test('stable RU/EN prompts contain the selected full core with pinned request bytes', () => {
-  const hashes = { en: '07906a64e706c8b8b1caf6729126512ebbc2335dd65d67d27deaa4de54bba496',
-    ru: 'b80f6aea0d439bd8ead8caea23211b42beec3904cff49e2c186201d66ea3a93b' };
+  const hashes = { en: '6d482ad7da32a88686237154822f9fd689ae390fad65f5c7f8751d8f19171054',
+    ru: '47b2e03312c903d7b4af8be83c2ec4ced06eac7b5cfa39b9b235bcf34724834b' };
   for (const language of ['en', 'ru']) {
     const a = buildAnswerRequest(input(language), configuration);
     const b = buildAnswerRequest(input(language), { ...configuration, answerProfile: 'stable' });

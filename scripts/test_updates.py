@@ -134,9 +134,9 @@ class UpdatesDelivery(unittest.TestCase):
                 self.assertEqual(len(component.find('button')), 2)
                 instruction_link = component.find('a', **{'class': 'bw-update-instructions'})
                 self.assertEqual(len(instruction_link), 1)
-                target = '/model/' + ('en/' if language == 'en' else '') + '#medium-details'
+                target = ('/ru' if language == 'ru' else '') + '/model/#medium-details'
                 self.assertEqual(instruction_link[0].attrs['href'], target)
-                target_page = SITE / target.split('#')[0].lstrip('/') / 'index.html'
+                target_page = SITE / 'model' / ('en' if language == 'en' else '') / 'index.html'
                 self.assertEqual(len(Document(target_page.read_text(encoding='utf-8')).root.find(id='medium-details')), 1)
                 self.assertFalse(component.find('form'), 'The component does not submit a task or user data')
                 for field_id in ('bw-update-prompt', 'bw-update-feed-url'):
@@ -204,7 +204,7 @@ class UpdatesDelivery(unittest.TestCase):
                 self.assertEqual(links['self']['href'], f'https://beforeword.xyz/model/updates-{language}.atom')
                 self.assertEqual(links['self']['type'], 'application/atom+xml')
                 self.assertEqual(links['alternate']['href'], self.data['urls'][language])
-                expected_route = 'https://beforeword.xyz/model/' + ('en/' if language == 'en' else '') + '#medium-details'
+                expected_route = 'https://beforeword.xyz' + ('/ru' if language == 'ru' else '') + '/model/#medium-details'
                 self.assertEqual(self.data['urls'][language], expected_route)
                 landing = SITE / 'model' / ('en' if language == 'en' else '') / 'index.html'
                 self.assertEqual(len(Document(landing.read_text(encoding='utf-8')).root.find(id='medium-details')), 1)

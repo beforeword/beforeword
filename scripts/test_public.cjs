@@ -70,12 +70,17 @@ function checkArtifacts() {
   assert.equal(guide.version,manifest.version);
   assert.equal(guide.date_utc,manifest.date_utc);
   assert.equal(hash(fs.readFileSync(path.join(MODEL,'toolkit/beforeword_AI.html'))),guide.guide_sha256,'Standalone guide matches its manifest');
+  const localPages = new Map([
+    ['/model/','/model/en/'], ['/ru/model/','/model/'],
+    ['/model/evaluation/','/model/evaluation/en/'], ['/ru/model/evaluation/','/model/evaluation/'],
+  ]);
+  assert.deepEqual(manifest.public_paths,[...localPages.keys()]);
   const renderedCopySources=[];
   for (const lang of ['ru','en']) {
     const relative='model/'+(lang==='en'?'en/':'')+'index.html';
     const html=read(path.join(SITE,relative));
     const original=read(path.join(wrapperDirectory,relative));
-    const expectedPath='/model/'+(lang==='en'?'en/':'');
+    const expectedPath=lang==='en'?'/model/':'/ru/model/';
     const tags=[...html.matchAll(/<([a-z][\w:-]*)\b([^<>]*)>/gi)].map(m=>({name:m[1].toLowerCase(),attrs:attrs(m[2])}));
     const ids=tags.map(tag=>tag.attrs.id).filter(Boolean);
     const originalIds=[...original.matchAll(/<[a-z][\w:-]*\b[^<>]*\bid="([^"]+)"[^<>]*>/gi)].map(m=>m[1]);
@@ -86,13 +91,16 @@ function checkArtifacts() {
     assert.equal(startTags(html,'html')[0].attrs['data-theme'],'light');
     assert.deepEqual(startTags(html,'body')[0].attrs,startTags(original,'body')[0].attrs,'Current route-page shell');
     for (const [tag,part] of [['header','header'],['div','rail'],['footer','footer'],['dialog','settings']]) {
-      assert.equal(element(html,tag,'data-original-shell',part),element(original,tag,'data-original-shell',part),'Published navigation/settings preserved: '+part);
+      const expected=element(original,tag,'data-original-shell',part)
+        .replace(/href="(\/[^"#]*\/|\/)(#[^"]*)?"/g, (_,route,fragment='')=>
+          'href="'+(route.endsWith('/en/')?route.slice(0,-3):'/ru'+route)+fragment+'"');
+      assert.equal(element(html,tag,'data-original-shell',part),expected,'Published navigation/settings preserved with current language routes: '+part);
     }
     const links=startTags(html,'link');
     const canonical=links.filter(tag=>tag.attrs.rel==='canonical');
     assert.equal(canonical.length,1);
     assert.equal(canonical[0].attrs.href,'https://beforeword.xyz'+expectedPath);
-    for (const [language,url] of [['ru','https://beforeword.xyz/model/'],['en','https://beforeword.xyz/model/en/'],['x-default','https://beforeword.xyz/model/en/']]) {
+    for (const [language,url] of [['ru','https://beforeword.xyz/ru/model/'],['en','https://beforeword.xyz/model/'],['x-default','https://beforeword.xyz/model/']]) {
       const matches=links.filter(tag=>tag.attrs.hreflang===language);
       assert.equal(matches.length,1,'One alternate-language link: '+language);
       assert.equal(matches[0].attrs.href,url);
@@ -110,6 +118,7 @@ function checkArtifacts() {
     assert.ok(!tags.some(tag=>Object.keys(tag.attrs).some(name=>/^on/i.test(name))),'No inline event handlers');
     assert.ok(!/__\w+__/.test(html),'No unexpanded placeholders');
     const metas=startTags(html,'meta');
+    assert.deepEqual(metas.filter(tag=>tag.attrs.property==='og:url').map(tag=>tag.attrs.content),['https://beforeword.xyz'+expectedPath]);
     const version=metas.filter(tag=>tag.attrs.name==='beforeword-version');
     assert.equal(version.length,1);assert.equal(version[0].attrs.content,manifest.version);
     const descriptions=['description','og:description','twitter:description'].map(name=>{
@@ -120,6 +129,7 @@ function checkArtifacts() {
     const graph=JSON.parse(element(html,'script','id','beforeword-seo-graph').replace(/^<script[^>]*>|<\/script>$/g,''));
     const page=graph['@graph'].find(node=>[].concat(node['@type']).includes('WebPage'));
     assert.ok(page);assert.equal(page.url,'https://beforeword.xyz'+expectedPath);
+    assert.equal(page['@id'],page.url+'#webpage');
     assert.equal(page.inLanguage,lang);assert.equal(page.description,descriptions[0]);assert.equal(page.dateModified,manifest.date_utc);
     const full=read(path.join(ROOT,'assets',`core.${lang}.txt`));
     const medium=read(path.join(ROOT,'assets',`medium.${lang}.txt`));
@@ -140,6 +150,8 @@ function checkArtifacts() {
     assert.equal(selected.core_sha256[lang],hash(Buffer.from(full)));
     const instruction=element(html,'section','id','medium-details');
     if (lang==='en') assert.equal(html.split(`Text Mode lets you try instruction ${manifest.version} on a task and compare the outputs.`).length-1,1,'Present-tense Text Mode teaser names the selected instruction once');
+    if (lang==='ru') assert.equal(html.split('Text Mode позволяет попробовать инструкцию '+manifest.version+' ').length-1,1,'Russian Text Mode teaser names the selected instruction once');
+    assert.ok(!instruction.replace(/<textarea\b[^>]*>[\s\S]*?<\/textarea>/g,'').includes('1.4.1'),'No stale release label beside the current instruction');
     assert.ok(instruction.includes('class="s-release-version"'));
     assert.ok(instruction.includes((lang==='ru'?'Полная инструкция · ':'Full instruction · ')+manifest.version),'Visible full-edition version');
     const disclosure=element(instruction,'details','class','r-more');
@@ -157,7 +169,7 @@ function checkArtifacts() {
       renderedCopySources.push({language:lang,target,characters:Array.from(full).length});
     }
     const hrefs=startTags(html,'a').map(tag=>tag.attrs.href?.replace(/^https:\/\/beforeword\.xyz(?=\/)/,''));
-    assert.ok(hrefs.includes('/model/evaluation/'+(lang==='en'?'en/':'')),'Instruction links to its language-matched evaluation');
+    assert.ok(hrefs.includes(expectedPath+'evaluation/'),'Instruction links to its language-matched evaluation');
     for (const [prefix,expected,edition] of [['',full,'full'],['full-',full,'full'],['5000-',medium,'medium'],['compact-',compact,'compact'],['micro-',compact,'compact']]) {
       const alias=`beforeword-${prefix}${lang}.txt`;
       assert.equal(read(path.join(MODEL,alias)),expected,'Instruction alias preserves exact source: '+alias);
@@ -179,9 +191,10 @@ function checkArtifacts() {
         const target=tag.attrs[attribute];if (!target) continue;
         if (target.startsWith('#')) assert.ok(ids.includes(target.slice(1)),'Local fragment target exists: '+target);
         const relative=target.replace(/^https:\/\/beforeword\.xyz(?=\/)/,'');
-        if (!relative.startsWith('/model/')) continue;
+        if (!relative.startsWith('/model/')&&!relative.startsWith('/ru/model/')) continue;
         const [pathname,fragment]=relative.split('#');
-        const local=path.join(SITE,pathname.replace(/^\//,'')+(pathname.endsWith('/')?'index.html':''));
+        if (pathname.endsWith('/')) assert.ok(localPages.has(pathname),'Known published page: '+target);
+        const local=path.join(SITE,(localPages.get(pathname)||pathname).replace(/^\//,'')+(pathname.endsWith('/')?'index.html':''));
         assert.ok(fs.existsSync(local),'Local published link exists: '+target);
         if (fragment&&local.endsWith('.html')) assert.ok(startTags(read(local),'[a-z][\\w:-]*').some(node=>node.attrs.id===fragment),'Linked document fragment exists: '+target);
       }
@@ -190,7 +203,11 @@ function checkArtifacts() {
       }
     }
     assert.ok(!html.includes('href="/model/history/'),'Current reader page does not promote dated history');
-    if (!manifest.github_url) assert.ok(!hrefs.some(href=>href?.startsWith('https://github.com/')),'No invented repository URL');
+    if (!manifest.github_url) {
+      const github=href=>href?.startsWith('https://github.com/');
+      const inherited=startTags(original,'a').map(tag=>tag.attrs.href).filter(github);
+      assert.deepEqual(hrefs.filter(github),inherited,'Only the captured GitHub links may appear without a repository override');
+    }
   }
   assert.equal(Object.keys(manifest.aliases).length,10,'All ten instruction aliases are declared');
   // Public.js remains packaged for other surfaces, but is not the landing runtime.

@@ -139,7 +139,7 @@ EN: The input supplies the written form “BREATHE” and an account of three st
 
 ## 13. The same answer under two tasks
 
-These constructed tasks are reproduced from the public statement ([RU](https://beforeword.xyz/statement/#copying), [EN](https://beforeword.xyz/statement/en/#copying)). They are examples, not reports of a test.
+These constructed tasks are reproduced from the public statement ([RU](https://beforeword.xyz/ru/statement/), [EN](https://beforeword.xyz/statement/)). They are examples, not reports of a test.
 
 RU input:
 

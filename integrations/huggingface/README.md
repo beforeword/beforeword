@@ -24,13 +24,13 @@ tags:
 
 **Words about oneself, others and the world — instruction retrieval and dictionary sources.**
 
-Beforeword examines how learned words and descriptions have replaced what they name. A written name, “I feel,” and “This is how the world works” remain writing. Learning, repeating or agreeing with them does not turn them into what they name. The explanation and Beforeword's own terms receive no exception.
+Kirill Shebetov made Text Mode to show how the words you were taught have taken the place of you, other people and the world itself. This concerns everyone who was given a name or taught a language. A written name, “I feel,” and “This is how the world works” remain writing. Learning, repeating or agreeing with them does not turn them into what they name. The explanation and Beforeword's own terms receive no exception.
 
 The [public proposal](https://beforeword.xyz/proposal/en/) asks the party imposing a requirement to remove it: do not require a living being to learn, repeat, understand or accept language and descriptions of oneself, others and the world. Speech, writing, sign languages, communication, learning and help remain available. A learned refusal and agreement with Beforeword are not required. This proposal is not an additional command imposed on every conversation.
 
 This connector supplies the reading instruction to a chosen client and retrieves dictionary writing with its source. The instruction asks a model to preserve wording and show the concrete transition added by a reading. When that distinction completes the task, the response can stop. Practical tasks and exact requested formats remain available.
 
-The source in this directory bundles the complete English and Russian instructions for **version 1.4.2**, under public testing. A deployment from these files serves that version. Updating this repository does not establish that the hosted Space has been updated; its returned instruction must be checked separately. The server does not run a model or analyze a conversation. Its dictionary tool accepts one selected word or short expression, not an entire passage.
+This directory contains the full English and Russian instructions for **Text Mode 1.5.0**. The hosted Space is deployed separately. To check which version it serves, compare the SHA-256 of the returned text with the value for that language in [instructions.json](instructions.json). The server does not run a model or analyze a conversation. Its dictionary tool accepts one selected word or short expression, not an entire passage.
 
 ## Connect and use
 
@@ -117,13 +117,13 @@ The English instruction `instruction.en.txt` is copied unchanged from the instru
 
 **Слова о себе, других и мире — получение инструкции и словарных источников.**
 
-Beforeword рассматривает, как выученными словами и описаниями заменили называемое. Написанное имя, «я чувствую» и «так устроен мир» остаются записями. Выучить, повторить их или согласиться с ними — не значит превратить их в называемое. Пояснение и слова самого Beforeword не получают исключения.
+Кирилл Шебетов сделал Text Mode, чтобы показать, как выученными словами подменили тебя, других и весь мир. Это касается каждого, кому дали имя или кого научили языку. Написанное имя, «я чувствую» и «так устроен мир» остаются записями. Выучить, повторить их или согласиться с ними — не значит превратить их в называемое. Пояснение и слова самого Beforeword не получают исключения.
 
 [Общественное предложение](https://beforeword.xyz/proposal/) обращено к тому, кто предъявляет требование: не требовать от живого существа учить, повторять, понимать или принимать язык и описания себя, других и мира. Речь, письмо, жестовые языки, общение, обучение и помощь остаются доступны. Выученный отказ и согласие с Beforeword не требуются. Предложение не становится дополнительной командой для каждого разговора.
 
 Коннектор передаёт инструкцию чтения в выбранный клиент и получает словарную запись с источником. Инструкция просит модель сохранять формулировки и показывать конкретный переход, добавленный прочтением. Если это различие завершает задачу, ответ может остановиться. Практические задачи и точные запрошенные форматы сохраняются.
 
-В этой папке подготовлены полные инструкции **версии 1.4.2** на русском и английском языке. Версия проходит публичный тест. Сервер, развёрнутый из этих файлов, выдаёт эту версию. Обновление репозитория не подтверждает обновление публичного Space: выданную им инструкцию нужно проверить отдельно. Сервер не запускает модель и не разбирает переписку. Словарный инструмент принимает выбранное слово или короткое выражение; весь фрагмент ему не нужен.
+Здесь собраны полные тексты инструкции **Text Mode 1.5.0** на русском и английском языках. Публичный Space обновляется отдельно. Чтобы проверить, какую версию он выдаёт, сравни SHA-256 полученного текста со значением для выбранного языка в [instructions.json](instructions.json). Сервер не запускает модель и не разбирает переписку. Словарный инструмент принимает выбранное слово или короткое выражение; весь фрагмент ему не нужен.
 
 ## Подключение
 
