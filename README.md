@@ -20,7 +20,7 @@ The name stayed the same. Now the voice was mine. Who chose the words?
 
 [![Watch Alphabetic Humanity. The board reads “Natasha, come to the board.” Each of the three desks says “Natasha.”](https://raw.githubusercontent.com/beforeword/beforeword/main/films/alphabetic-humanity/art/classroom-en.webp)](https://beforeword.xyz/alphabetic-humanity/)
 
-**[Watch the film · 17:39](https://beforeword.xyz/alphabetic-humanity/)** · [YouTube](https://www.youtube.com/watch?v=LbELbCX5K7g) · [12 chapters](https://github.com/beforeword/beforeword/blob/main/films/alphabetic-humanity/README.md#chapters) · [Transcript](https://github.com/beforeword/beforeword/blob/main/films/alphabetic-humanity/transcript.en.md)
+**[Watch the film · 17:39](https://beforeword.xyz/alphabetic-humanity/)** · [YouTube](https://www.youtube.com/watch?v=LbELbCX5K7g) · [Download](https://github.com/beforeword/beforeword/releases/tag/alphabetic-humanity) · [12 chapters](https://github.com/beforeword/beforeword/blob/main/films/alphabetic-humanity/README.md#chapters) · [Transcript](https://github.com/beforeword/beforeword/blob/main/films/alphabetic-humanity/transcript.en.md)
 
 > **There were three Natashas in my class.**<br>
 > I had to wait for the teacher to say a last name.

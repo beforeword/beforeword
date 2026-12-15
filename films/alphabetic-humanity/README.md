@@ -4,8 +4,6 @@
 
 **[Watch the film · 17:39](https://beforeword.xyz/alphabetic-humanity/)** · [YouTube](https://www.youtube.com/watch?v=LbELbCX5K7g) · [Transcript](transcript.en.md) · [Download](#download)
 
-[![Watch Alphabetic Humanity. The board reads “Natasha, come to the board.” Each of the three desks says “Natasha.”](art/classroom-en.webp)](https://beforeword.xyz/alphabetic-humanity/)
-
 At home, almost everyone called her Tusya. At school, she was one of three Natashas. When she was in seventh grade, her father took a photograph of the class register.
 
 > He found the row with my name on it.<br>
@@ -59,6 +57,8 @@ If you disagree with a step in the film, quote the line or describe the shot and
 [English subtitles · SRT](subtitles/en.srt) · [WebVTT](subtitles/en.vtt) · [Chapter times](chapters.json) · [Verify the videos with SHA-256](SHA256SUMS.txt)
 
 ---
+
+[![The word “humanity” written by hand. Watch from 14:23.](art/11-en.webp)](https://beforeword.xyz/alphabetic-humanity/?t=863)
 
 [**Where in this word is any one of us?**](https://beforeword.xyz/alphabetic-humanity/?t=863)
 

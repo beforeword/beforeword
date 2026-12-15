@@ -20,7 +20,7 @@
 
 [![Смотреть «Алфавитное человечество». На доске мелом написано «Наташа, к доске». На каждой из трёх парт одно и то же имя.](https://raw.githubusercontent.com/beforeword/beforeword/main/films/alphabetic-humanity/art/classroom-ru.webp)](https://beforeword.xyz/ru/alphabetic-humanity/)
 
-**[Смотреть фильм · 17:39](https://beforeword.xyz/ru/alphabetic-humanity/)** · [YouTube](https://www.youtube.com/watch?v=Lj5iASfYnlo) · [12 глав](https://github.com/beforeword/beforeword/blob/main/films/alphabetic-humanity/README.ru.md#chapters) · [Текст фильма](https://github.com/beforeword/beforeword/blob/main/films/alphabetic-humanity/transcript.ru.md)
+**[Смотреть фильм · 17:39](https://beforeword.xyz/ru/alphabetic-humanity/)** · [YouTube](https://www.youtube.com/watch?v=Lj5iASfYnlo) · [Скачать](https://github.com/beforeword/beforeword/releases/tag/alphabetic-humanity) · [12 глав](https://github.com/beforeword/beforeword/blob/main/films/alphabetic-humanity/README.ru.md#chapters) · [Текст фильма](https://github.com/beforeword/beforeword/blob/main/films/alphabetic-humanity/transcript.ru.md)
 
 > **В нашем классе было три Наташи.**<br>
 > Приходилось ждать, пока учитель назовёт ещё и фамилию.

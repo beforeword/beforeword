@@ -4,8 +4,6 @@
 
 **[Смотреть фильм · 17:39](https://beforeword.xyz/ru/alphabetic-humanity/)** · [YouTube](https://www.youtube.com/watch?v=Lj5iASfYnlo) · [Текст фильма](transcript.ru.md) · [Скачать](#download)
 
-[![Смотреть «Алфавитное человечество». На доске мелом написано «Наташа, к доске». На каждой из трёх парт одно и то же имя.](art/classroom-ru.webp)](https://beforeword.xyz/ru/alphabetic-humanity/)
-
 Дома Наташу почти все звали Тусей. В классе было три Наташи. Когда Наташа училась в седьмом классе, папа сфотографировал классный журнал.
 
 > Строку с моим именем он нашёл.<br>
@@ -59,6 +57,8 @@
 [Русские субтитры · SRT](subtitles/ru.srt) · [WebVTT](subtitles/ru.vtt) · [Время начала глав](chapters.json) · [Контрольные суммы видео SHA-256](SHA256SUMS.txt)
 
 ---
+
+[![Слово «человечество», написанное от руки. Смотреть с 14:23.](art/11-ru.webp)](https://beforeword.xyz/ru/alphabetic-humanity/?t=863)
 
 [**Где в этом слове хоть один из нас?**](https://beforeword.xyz/ru/alphabetic-humanity/?t=863)
 
