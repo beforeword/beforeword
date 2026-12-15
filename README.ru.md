@@ -7,17 +7,25 @@
 
 [English](https://github.com/beforeword/beforeword/blob/main/README.md) · **Русский**
 
-[Кирилл Шебетов](https://beforeword.xyz/ru/about/) · [Text Mode](https://beforeword.xyz/ru/text-mode/) · [Исследования](https://beforeword.xyz/ru/research/) · [Книги](https://beforeword.xyz/ru/books/) · [Музыка](https://beforeword.xyz/ru/music/) · [Мультфильмы](https://beforeword.xyz/ru/animation/)
-
 # Ни одно слово не становится тем, что называет.
 
 Я ещё не мог произнести «Кирилл», но уже оборачивался, когда меня звали.
 
-| Мне говорили | Меня учили отвечать |
-| --- | --- |
-| **Ты** — Кирилл. | **Я** — Кирилл. |
+Мне говорили **«Ты — Кирилл»**.<br>
+Меня учили отвечать **«Я — Кирилл»**.
 
 Имя осталось тем же. Голос теперь мой. А кто выбрал слова?
+
+## [Алфавитное человечество](https://github.com/beforeword/beforeword/blob/main/films/alphabetic-humanity/README.ru.md)
+
+[![Смотреть «Алфавитное человечество». На доске мелом написано «Наташа, к доске». На каждой из трёх парт одно и то же имя.](https://raw.githubusercontent.com/beforeword/beforeword/main/films/alphabetic-humanity/art/classroom-ru.webp)](https://beforeword.xyz/ru/alphabetic-humanity/)
+
+**[Смотреть фильм · 17:39](https://beforeword.xyz/ru/alphabetic-humanity/)** · [YouTube](https://www.youtube.com/watch?v=Lj5iASfYnlo) · [12 глав](https://github.com/beforeword/beforeword/blob/main/films/alphabetic-humanity/README.ru.md#chapters) · [Текст фильма](https://github.com/beforeword/beforeword/blob/main/films/alphabetic-humanity/transcript.ru.md)
+
+> **В нашем классе было три Наташи.**<br>
+> Приходилось ждать, пока учитель назовёт ещё и фамилию.
+>
+> [Наталия Смирнова · 02:44](https://beforeword.xyz/ru/alphabetic-humanity/?t=164)
 
 Мне с детства объясняли, кто я. Сам язык, на котором мне это объясняли, я учил не по своей воле. К тому времени, когда я смог спросить «Кто я?», меня уже научили отвечать.
 
@@ -28,6 +36,8 @@
 [Попробовать со своим именем](https://beforeword.xyz/ru/#turn-ru) · [Моё предложение](https://beforeword.xyz/ru/proposal/) · [Инструкция Text Mode 1.5.0](https://github.com/beforeword/beforeword/blob/main/assets/core.ru.txt)
 
 **[Открытый вызов](https://beforeword.xyz/ru/challenge/)** · Выбери любую теорию. Начни с первого знака. [Работы и возражения](https://github.com/beforeword/beforeword/blob/main/challenge/README.ru.md)
+
+[Кирилл Шебетов](https://beforeword.xyz/ru/about/) · [Фильмы](https://beforeword.xyz/ru/films/) · [Text Mode](https://beforeword.xyz/ru/text-mode/) · [Исследования](https://beforeword.xyz/ru/research/) · [Книги](https://beforeword.xyz/ru/books/) · [Музыка](https://beforeword.xyz/ru/music/) · [Мультфильмы](https://beforeword.xyz/ru/animation/)
 
 ## В какой момент эта буква стала мной?
 
@@ -80,7 +90,7 @@
 
 ## Text Mode 1.5.0
 
-Представь, что кто-то попросил программу ответить от твоего имени. На экране уже написано «Я согласен». А тебя спросили?
+Представь, что кто-то попросил программу ответить от твоего имени. На экране уже написано «Я согласен». [А тебя спросили?](https://beforeword.xyz/ru/alphabetic-humanity/?t=624)
 
 Я сделал [Text Mode](https://beforeword.xyz/ru/text-mode/), чтобы ты мог поставить рядом свою строку и то, что из неё сделала программа. Можно за всю жизнь ни разу не открыть чат. С твоими словами это может сделать кто-то другой.
 
@@ -196,7 +206,11 @@
 
 </details>
 
-## Мультфильмы, музыка и видео
+## Другие фильмы, мультфильмы и музыка
+
+**[beforeword](https://www.youtube.com/watch?v=fIpuW8v1UUI)** · 4:11 · В какой момент буква «Я» стала мной?
+
+[Все фильмы](https://beforeword.xyz/ru/films/) · [Скачать «Алфавитное человечество»](https://github.com/beforeword/beforeword/releases/tag/alphabetic-humanity)
 
 **[Альпаки придумали «мы». Остальные стали «они»](https://beforeword.xyz/ru/animation/us/)** · Мультфильм · 2:48
 

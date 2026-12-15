@@ -7,17 +7,25 @@
 
 **English** · [Русский](https://github.com/beforeword/beforeword/blob/main/README.ru.md)
 
-[Kirill Shebetov](https://beforeword.xyz/about/) · [Text Mode](https://beforeword.xyz/text-mode/) · [Research](https://beforeword.xyz/research/) · [Books](https://beforeword.xyz/books/) · [Music](https://beforeword.xyz/music/) · [Animated films](https://beforeword.xyz/animation/)
-
 # No word becomes what it names.
 
 I turned around when I heard “Kirill” long before I could say it.
 
-| What people told me | What I was taught to say |
-| --- | --- |
-| **You’re** Kirill. | **I’m** Kirill. |
+They told me, **“You’re Kirill.”**<br>
+They taught me to say, **“I’m Kirill.”**
 
 The name stayed the same. Now the voice was mine. Who chose the words?
+
+## [Alphabetic Humanity](https://github.com/beforeword/beforeword/blob/main/films/alphabetic-humanity/README.md)
+
+[![Watch Alphabetic Humanity. The board reads “Natasha, come to the board.” Each of the three desks says “Natasha.”](https://raw.githubusercontent.com/beforeword/beforeword/main/films/alphabetic-humanity/art/classroom-en.webp)](https://beforeword.xyz/alphabetic-humanity/)
+
+**[Watch the film · 17:39](https://beforeword.xyz/alphabetic-humanity/)** · [YouTube](https://www.youtube.com/watch?v=LbELbCX5K7g) · [12 chapters](https://github.com/beforeword/beforeword/blob/main/films/alphabetic-humanity/README.md#chapters) · [Transcript](https://github.com/beforeword/beforeword/blob/main/films/alphabetic-humanity/transcript.en.md)
+
+> **There were three Natashas in my class.**<br>
+> I had to wait for the teacher to say a last name.
+>
+> [Nataliia Smirnova · 02:44](https://beforeword.xyz/alphabetic-humanity/?t=164)
 
 I had no choice about learning the language people were already using to tell me who I was. By the time I could ask “Who am I?” I’d been taught an answer.
 
@@ -28,6 +36,8 @@ I won’t mistake those words for me, for you or for the world.
 [Try it with your name](https://beforeword.xyz/#turn-en) · [My proposal](https://beforeword.xyz/proposal/) · [Text Mode 1.5.0 instructions](https://github.com/beforeword/beforeword/blob/main/assets/core.en.txt)
 
 **[The Open Challenge](https://beforeword.xyz/challenge/)** · Choose any theory. Start with the first mark. [Cases and objections](https://github.com/beforeword/beforeword/tree/main/challenge)
+
+[Kirill Shebetov](https://beforeword.xyz/about/) · [Films](https://beforeword.xyz/films/) · [Text Mode](https://beforeword.xyz/text-mode/) · [Research](https://beforeword.xyz/research/) · [Books](https://beforeword.xyz/books/) · [Music](https://beforeword.xyz/music/) · [Animated films](https://beforeword.xyz/animation/)
 
 ## When did that letter become me?
 
@@ -80,7 +90,7 @@ It took me 36 years to see the difference between the letter “I” and me. **W
 
 ## Text Mode 1.5.0
 
-Suppose someone asks a program to write a reply in your name. It starts with “I agree.” Did anyone ask you?
+Suppose someone asks a program to write a reply in your name. It starts with “I agree.” [Did anyone ask you?](https://beforeword.xyz/alphabetic-humanity/?t=624)
 
 I made [Text Mode](https://beforeword.xyz/text-mode/) so you can put what you wrote beside what a model makes of it. Even if you’ve never opened a chat, someone else can do this with your words.
 
@@ -196,7 +206,11 @@ Across 28 scenes, I follow what happens when people use the words they have lear
 
 </details>
 
-## Films, music and video
+## More films, animation and music
+
+**[beforeword](https://www.youtube.com/watch?v=0_4LqOHbn84)** · 4:11 · When did the letter “I” become me?
+
+[All films](https://beforeword.xyz/films/) · [Download Alphabetic Humanity](https://github.com/beforeword/beforeword/releases/tag/alphabetic-humanity)
 
 **[Alpacas Invented “Us”. Everyone Else Became “Them”](https://beforeword.xyz/animation/us/)** · Animated short · 2:48
 

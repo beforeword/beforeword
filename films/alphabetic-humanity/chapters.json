@@ -1,0 +1,185 @@
+{
+  "durationSeconds": 1059,
+  "films": {
+    "en": {
+      "title": "Alphabetic Humanity",
+      "url": "https://beforeword.xyz/alphabetic-humanity/",
+      "youtube": "https://www.youtube.com/watch?v=LbELbCX5K7g"
+    },
+    "ru": {
+      "title": "Алфавитное человечество",
+      "url": "https://beforeword.xyz/ru/alphabetic-humanity/",
+      "youtube": "https://www.youtube.com/watch?v=Lj5iASfYnlo"
+    }
+  },
+  "chapters": [
+    {
+      "number": 1,
+      "startSeconds": 0,
+      "endSeconds": 120,
+      "timestamp": "00:00",
+      "en": {
+        "title": "The windows",
+        "url": "https://beforeword.xyz/alphabetic-humanity/?t=0"
+      },
+      "ru": {
+        "title": "Окна",
+        "url": "https://beforeword.xyz/ru/alphabetic-humanity/?t=0"
+      }
+    },
+    {
+      "number": 2,
+      "startSeconds": 120,
+      "endSeconds": 209,
+      "timestamp": "02:00",
+      "en": {
+        "title": "Three Natashas",
+        "url": "https://beforeword.xyz/alphabetic-humanity/?t=120"
+      },
+      "ru": {
+        "title": "Три Наташи",
+        "url": "https://beforeword.xyz/ru/alphabetic-humanity/?t=120"
+      }
+    },
+    {
+      "number": 3,
+      "startSeconds": 209,
+      "endSeconds": 285,
+      "timestamp": "03:29",
+      "en": {
+        "title": "Mom’s frog",
+        "url": "https://beforeword.xyz/alphabetic-humanity/?t=209"
+      },
+      "ru": {
+        "title": "Мамина лягушка",
+        "url": "https://beforeword.xyz/ru/alphabetic-humanity/?t=209"
+      }
+    },
+    {
+      "number": 4,
+      "startSeconds": 285,
+      "endSeconds": 445,
+      "timestamp": "04:45",
+      "en": {
+        "title": "Telling time",
+        "url": "https://beforeword.xyz/alphabetic-humanity/?t=285"
+      },
+      "ru": {
+        "title": "Сколько времени?",
+        "url": "https://beforeword.xyz/ru/alphabetic-humanity/?t=285"
+      }
+    },
+    {
+      "number": 5,
+      "startSeconds": 445,
+      "endSeconds": 518,
+      "timestamp": "07:25",
+      "en": {
+        "title": "A slip of paper",
+        "url": "https://beforeword.xyz/alphabetic-humanity/?t=445"
+      },
+      "ru": {
+        "title": "Бумажка",
+        "url": "https://beforeword.xyz/ru/alphabetic-humanity/?t=445"
+      }
+    },
+    {
+      "number": 6,
+      "startSeconds": 518,
+      "endSeconds": 577,
+      "timestamp": "08:38",
+      "en": {
+        "title": "The row with my name",
+        "url": "https://beforeword.xyz/alphabetic-humanity/?t=518"
+      },
+      "ru": {
+        "title": "Строка с моим именем",
+        "url": "https://beforeword.xyz/ru/alphabetic-humanity/?t=518"
+      }
+    },
+    {
+      "number": 7,
+      "startSeconds": 577,
+      "endSeconds": 624,
+      "timestamp": "09:37",
+      "en": {
+        "title": "A single letter",
+        "url": "https://beforeword.xyz/alphabetic-humanity/?t=577"
+      },
+      "ru": {
+        "title": "Одна буква",
+        "url": "https://beforeword.xyz/ru/alphabetic-humanity/?t=577"
+      }
+    },
+    {
+      "number": 8,
+      "startSeconds": 624,
+      "endSeconds": 692,
+      "timestamp": "10:24",
+      "en": {
+        "title": "Who said yes?",
+        "url": "https://beforeword.xyz/alphabetic-humanity/?t=624"
+      },
+      "ru": {
+        "title": "Кто сказал «да»?",
+        "url": "https://beforeword.xyz/ru/alphabetic-humanity/?t=624"
+      }
+    },
+    {
+      "number": 9,
+      "startSeconds": 692,
+      "endSeconds": 737,
+      "timestamp": "11:32",
+      "en": {
+        "title": "Reading “mom”",
+        "url": "https://beforeword.xyz/alphabetic-humanity/?t=692"
+      },
+      "ru": {
+        "title": "Читаю «мама»",
+        "url": "https://beforeword.xyz/ru/alphabetic-humanity/?t=692"
+      }
+    },
+    {
+      "number": 10,
+      "startSeconds": 737,
+      "endSeconds": 863,
+      "timestamp": "12:17",
+      "en": {
+        "title": "The wheel and the library",
+        "url": "https://beforeword.xyz/alphabetic-humanity/?t=737"
+      },
+      "ru": {
+        "title": "Колесо и библиотека",
+        "url": "https://beforeword.xyz/ru/alphabetic-humanity/?t=737"
+      }
+    },
+    {
+      "number": 11,
+      "startSeconds": 863,
+      "endSeconds": 950,
+      "timestamp": "14:23",
+      "en": {
+        "title": "Humanity",
+        "url": "https://beforeword.xyz/alphabetic-humanity/?t=863"
+      },
+      "ru": {
+        "title": "Человечество",
+        "url": "https://beforeword.xyz/ru/alphabetic-humanity/?t=863"
+      }
+    },
+    {
+      "number": 12,
+      "startSeconds": 950,
+      "endSeconds": 1059,
+      "timestamp": "15:50",
+      "en": {
+        "title": "The next child",
+        "url": "https://beforeword.xyz/alphabetic-humanity/?t=950"
+      },
+      "ru": {
+        "title": "Следующий ребёнок",
+        "url": "https://beforeword.xyz/ru/alphabetic-humanity/?t=950"
+      }
+    }
+  ]
+}
