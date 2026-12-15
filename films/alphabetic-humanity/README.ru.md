@@ -2,7 +2,7 @@
 
 # Алфавитное человечество
 
-**[Смотреть фильм · 17:39](https://beforeword.xyz/ru/alphabetic-humanity/)** · [YouTube](https://www.youtube.com/watch?v=Lj5iASfYnlo) · [Текст фильма](transcript.ru.md) · [Скачать](#download)
+**[Смотреть фильм · 17:39](https://beforeword.xyz/ru/alphabetic-humanity/)** · [YouTube](https://www.youtube.com/watch?v=Lj5iASfYnlo) · [Текст фильма](transcript.ru.md) · [Скачать](#download) · [Vimeo](https://vimeo.com/1255648169) · [Для прессы](press/README.ru.md)
 
 Дома Наташу почти все звали Тусей. В классе было три Наташи. Когда Наташа училась в седьмом классе, папа сфотографировал классный журнал.
 

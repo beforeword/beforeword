@@ -2,7 +2,7 @@
 
 # Alphabetic Humanity
 
-**[Watch the film · 17:39](https://beforeword.xyz/alphabetic-humanity/)** · [YouTube](https://www.youtube.com/watch?v=LbELbCX5K7g) · [Transcript](transcript.en.md) · [Download](#download)
+**[Watch the film · 17:39](https://beforeword.xyz/alphabetic-humanity/)** · [YouTube](https://www.youtube.com/watch?v=LbELbCX5K7g) · [Transcript](transcript.en.md) · [Download](#download) · [Vimeo](https://vimeo.com/1255648168) · [Press kit](press/README.md)
 
 At home, almost everyone called her Tusya. At school, she was one of three Natashas. When she was in seventh grade, her father took a photograph of the class register.
 
