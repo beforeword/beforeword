@@ -22,6 +22,8 @@
 
 **[Смотреть фильм · 17:39](https://beforeword.xyz/ru/alphabetic-humanity/)** · [YouTube](https://www.youtube.com/watch?v=Lj5iASfYnlo) · [Скачать](https://github.com/beforeword/beforeword/releases/tag/alphabetic-humanity) · [12 глав](https://github.com/beforeword/beforeword/blob/main/films/alphabetic-humanity/README.ru.md#chapters) · [Текст фильма](https://github.com/beforeword/beforeword/blob/main/films/alphabetic-humanity/transcript.ru.md)
 
+**[Читать книгу](https://github.com/beforeword/beforeword/blob/main/books/alphabetic-humanity/README.ru.md)** · [Фрагмент «Перепиши»](https://beforeword.xyz/ru/books/alphabetic-humanity/read/on-our-bikes/#on-our-bikes-p16) · [PDF · 383 с.](https://raw.githubusercontent.com/beforeword/beforeword/main/books/alphabetic-humanity/Alphabetic-Humanity-RU.pdf)
+
 > **В нашем классе было три Наташи.**<br>
 > Приходилось ждать, пока учитель назовёт ещё и фамилию.
 >
@@ -159,7 +161,13 @@
 
 ## Книги
 
-[Читать книги на сайте](https://beforeword.xyz/ru/books/) · [Русские и английские издания на GitHub](https://github.com/beforeword/beforeword/releases/tag/books)
+[Читать книги на сайте](https://beforeword.xyz/ru/books/) · [Архив четырёх предыдущих книг](https://github.com/beforeword/beforeword/releases/tag/books)
+
+### [Алфавитное человечество](https://github.com/beforeword/beforeword/blob/main/books/alphabetic-humanity/README.ru.md)
+
+Пушкина я переписывал целыми страницами. А чтобы переписать себя, мне хватило одной буквы.
+
+[Начать на сайте](https://beforeword.xyz/ru/books/alphabetic-humanity/read/on-our-bikes/) · [PDF · 383 с.](https://raw.githubusercontent.com/beforeword/beforeword/main/books/alphabetic-humanity/Alphabetic-Humanity-RU.pdf)
 
 ### [Запись остаётся записью](https://beforeword.xyz/ru/books/writing-remains-writing/)
 
