@@ -7,7 +7,7 @@
 [Кирилл Шебетов](https://orcid.org/0009-0001-6500-098X)  
 Рассказы о детстве — Наталия Смирнова
 
-**[Начать на сайте](https://beforeword.xyz/ru/books/alphabetic-humanity/read/on-our-bikes/)** · [PDF · 383 с.](https://raw.githubusercontent.com/beforeword/beforeword/main/books/alphabetic-humanity/Alphabetic-Humanity-RU.pdf)
+**[Начать на сайте](https://beforeword.xyz/ru/books/alphabetic-humanity/read/on-our-bikes/)** · [PDF · 383 с.](https://raw.githubusercontent.com/beforeword/beforeword/main/books/alphabetic-humanity/Alphabetic-Humanity-RU.pdf) · [EPUB](https://raw.githubusercontent.com/beforeword/beforeword/main/books/alphabetic-humanity/Alphabetic-Humanity-RU.epub)
 
 ## Перепиши
 
