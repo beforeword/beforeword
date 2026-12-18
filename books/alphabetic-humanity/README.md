@@ -53,4 +53,4 @@ Communication, learning and help are still available. None of that requires you 
 
 Shebetov, Kirill. *[Alphabetic Humanity. To Everyone Who Was Given a Name](https://beforeword.xyz/books/alphabetic-humanity/).* Childhood stories by Nataliia Smirnova. beforeword, 2026. 407 pp.
 
-[BibTeX](citation.en.bib)
+[BibTeX](citation.en.bib) · [DOI 10.17613/mp7fm-qqm34](https://doi.org/10.17613/mp7fm-qqm34) · [Knowledge Commons](https://works.hcommons.org/records/mp7fm-qqm34)

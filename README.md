@@ -167,7 +167,7 @@ Check which instruction each integration or test used. Earlier replies document 
 
 I copied out whole pages of Pushkin. To copy myself out I only needed one letter.
 
-[Start reading online](https://beforeword.xyz/books/alphabetic-humanity/read/on-our-bikes/) · [PDF · 407 pages](https://raw.githubusercontent.com/beforeword/beforeword/main/books/alphabetic-humanity/Alphabetic-Humanity-EN.pdf) · [EPUB](https://raw.githubusercontent.com/beforeword/beforeword/main/books/alphabetic-humanity/Alphabetic-Humanity-EN.epub)
+[Start reading online](https://beforeword.xyz/books/alphabetic-humanity/read/on-our-bikes/) · [PDF · 407 pages](https://raw.githubusercontent.com/beforeword/beforeword/main/books/alphabetic-humanity/Alphabetic-Humanity-EN.pdf) · [EPUB](https://raw.githubusercontent.com/beforeword/beforeword/main/books/alphabetic-humanity/Alphabetic-Humanity-EN.epub) · [DOI 10.17613/mp7fm-qqm34](https://doi.org/10.17613/mp7fm-qqm34)
 
 ### [Writing Remains Writing](https://beforeword.xyz/books/writing-remains-writing/)
 

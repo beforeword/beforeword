@@ -53,4 +53,4 @@
 
 Шебетов, Кирилл. *[Алфавитное человечество. Каждому, кому дали имя](https://beforeword.xyz/ru/books/alphabetic-humanity/).* Рассказы о детстве — Наталия Смирнова. beforeword, 2026. 383 с.
 
-[BibTeX](citation.ru.bib)
+[BibTeX](citation.ru.bib) · [DOI 10.17613/mp7fm-qqm34](https://doi.org/10.17613/mp7fm-qqm34) · [Knowledge Commons](https://works.hcommons.org/records/mp7fm-qqm34)

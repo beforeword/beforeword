@@ -167,7 +167,7 @@
 
 Пушкина я переписывал целыми страницами. А чтобы переписать себя, мне хватило одной буквы.
 
-[Начать на сайте](https://beforeword.xyz/ru/books/alphabetic-humanity/read/on-our-bikes/) · [PDF · 383 с.](https://raw.githubusercontent.com/beforeword/beforeword/main/books/alphabetic-humanity/Alphabetic-Humanity-RU.pdf)
+[Начать на сайте](https://beforeword.xyz/ru/books/alphabetic-humanity/read/on-our-bikes/) · [PDF · 383 с.](https://raw.githubusercontent.com/beforeword/beforeword/main/books/alphabetic-humanity/Alphabetic-Humanity-RU.pdf) · [DOI 10.17613/mp7fm-qqm34](https://doi.org/10.17613/mp7fm-qqm34)
 
 ### [Запись остаётся записью](https://beforeword.xyz/ru/books/writing-remains-writing/)
 
