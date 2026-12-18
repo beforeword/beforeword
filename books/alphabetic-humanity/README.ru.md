@@ -7,7 +7,7 @@
 [Кирилл Шебетов](https://orcid.org/0009-0001-6500-098X)  
 Рассказы о детстве — Наталия Смирнова
 
-**[Начать на сайте](https://beforeword.xyz/ru/books/alphabetic-humanity/read/on-our-bikes/)** · [PDF · 383 с.](https://raw.githubusercontent.com/beforeword/beforeword/main/books/alphabetic-humanity/Alphabetic-Humanity-RU.pdf) · [EPUB](https://raw.githubusercontent.com/beforeword/beforeword/main/books/alphabetic-humanity/Alphabetic-Humanity-RU.epub)
+**[Страница книги](https://beforeword.xyz/ru/books/alphabetic-humanity/)** · [Начать читать](https://beforeword.xyz/ru/books/alphabetic-humanity/read/on-our-bikes/) · [PDF · 383 с.](https://raw.githubusercontent.com/beforeword/beforeword/main/books/alphabetic-humanity/Alphabetic-Humanity-RU.pdf) · [EPUB](https://raw.githubusercontent.com/beforeword/beforeword/main/books/alphabetic-humanity/Alphabetic-Humanity-RU.epub)
 
 ## Перепиши
 
@@ -45,6 +45,8 @@
 
 <a href="https://beforeword.xyz/ru/books/alphabetic-humanity/"><img src="cover-ru.png" width="164" alt="Обложка книги «Алфавитное человечество»"></a>
 
+[На какие вопросы я ответил](https://beforeword.xyz/ru/books/alphabetic-humanity/#questions)
+
 [На велосипедах](https://beforeword.xyz/ru/books/alphabetic-humanity/read/on-our-bikes/) · [Туся](https://beforeword.xyz/ru/books/alphabetic-humanity/read/tusya/) · [Из чего состоит огонь](https://beforeword.xyz/ru/books/alphabetic-humanity/read/what-is-fire-made-of/)
 
 [Смотреть фильм · 17:39](https://beforeword.xyz/ru/alphabetic-humanity/) · [12 глав, текст и субтитры](../../films/alphabetic-humanity/README.ru.md)
@@ -53,4 +55,6 @@
 
 Шебетов, Кирилл. *[Алфавитное человечество. Каждому, кому дали имя](https://beforeword.xyz/ru/books/alphabetic-humanity/).* Рассказы о детстве — Наталия Смирнова. beforeword, 2026. 383 с.
 
-[BibTeX](citation.ru.bib) · [DOI 10.17613/mp7fm-qqm34](https://doi.org/10.17613/mp7fm-qqm34) · [Knowledge Commons](https://works.hcommons.org/records/mp7fm-qqm34)
+Knowledge Commons, версия 2 · [DOI 10.17613/jspw5-tmy41](https://doi.org/10.17613/jspw5-tmy41) · [BibTeX](citation.ru.bib)
+
+[Ссылка для цитирования](https://beforeword.xyz/ru/books/alphabetic-humanity/#citation) · [Актуальные файлы на двух языках](https://doi.org/10.17613/cwkz9-eah14) · [Версия 1](https://doi.org/10.17613/mp7fm-qqm34)

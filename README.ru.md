@@ -22,7 +22,7 @@
 
 **[Смотреть фильм · 17:39](https://beforeword.xyz/ru/alphabetic-humanity/)** · [YouTube](https://www.youtube.com/watch?v=Lj5iASfYnlo) · [Скачать](https://github.com/beforeword/beforeword/releases/tag/alphabetic-humanity) · [12 глав](https://github.com/beforeword/beforeword/blob/main/films/alphabetic-humanity/README.ru.md#chapters) · [Текст фильма](https://github.com/beforeword/beforeword/blob/main/films/alphabetic-humanity/transcript.ru.md)
 
-**[Читать книгу](https://github.com/beforeword/beforeword/blob/main/books/alphabetic-humanity/README.ru.md)** · [Фрагмент «Перепиши»](https://beforeword.xyz/ru/books/alphabetic-humanity/read/on-our-bikes/#on-our-bikes-p16) · [PDF · 383 с.](https://raw.githubusercontent.com/beforeword/beforeword/main/books/alphabetic-humanity/Alphabetic-Humanity-RU.pdf)
+**[Читать книгу](https://beforeword.xyz/ru/books/alphabetic-humanity/)** · [Фрагмент «Перепиши»](https://beforeword.xyz/ru/books/alphabetic-humanity/read/on-our-bikes/#on-our-bikes-p16) · [PDF · 383 с.](https://raw.githubusercontent.com/beforeword/beforeword/main/books/alphabetic-humanity/Alphabetic-Humanity-RU.pdf) · [EPUB](https://raw.githubusercontent.com/beforeword/beforeword/main/books/alphabetic-humanity/Alphabetic-Humanity-RU.epub)
 
 > **В нашем классе было три Наташи.**<br>
 > Приходилось ждать, пока учитель назовёт ещё и фамилию.
@@ -167,7 +167,7 @@
 
 Пушкина я переписывал целыми страницами. А чтобы переписать себя, мне хватило одной буквы.
 
-[Начать на сайте](https://beforeword.xyz/ru/books/alphabetic-humanity/read/on-our-bikes/) · [PDF · 383 с.](https://raw.githubusercontent.com/beforeword/beforeword/main/books/alphabetic-humanity/Alphabetic-Humanity-RU.pdf) · [DOI 10.17613/mp7fm-qqm34](https://doi.org/10.17613/mp7fm-qqm34)
+[Начать читать](https://beforeword.xyz/ru/books/alphabetic-humanity/read/on-our-bikes/) · [PDF · 383 с.](https://raw.githubusercontent.com/beforeword/beforeword/main/books/alphabetic-humanity/Alphabetic-Humanity-RU.pdf) · [EPUB](https://raw.githubusercontent.com/beforeword/beforeword/main/books/alphabetic-humanity/Alphabetic-Humanity-RU.epub) · [Knowledge Commons](https://doi.org/10.17613/cwkz9-eah14)
 
 ### [Запись остаётся записью](https://beforeword.xyz/ru/books/writing-remains-writing/)
 
@@ -218,7 +218,7 @@
 
 **[beforeword](https://www.youtube.com/watch?v=fIpuW8v1UUI)** · 4:11 · В какой момент буква «Я» стала мной?
 
-[Все фильмы](https://beforeword.xyz/ru/films/) · [Скачать «Алфавитное человечество»](https://github.com/beforeword/beforeword/releases/tag/alphabetic-humanity)
+[Все фильмы](https://beforeword.xyz/ru/films/) · [Скачать фильм «Алфавитное человечество»](https://github.com/beforeword/beforeword/releases/tag/alphabetic-humanity)
 
 **[Альпаки придумали «мы». Остальные стали «они»](https://beforeword.xyz/ru/animation/us/)** · Мультфильм · 2:48
 

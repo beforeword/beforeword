@@ -62,4 +62,4 @@
 
 [**Где в этом слове хоть один из нас?**](https://beforeword.xyz/ru/alphabetic-humanity/?t=863)
 
-[Попробовать со своим именем](https://beforeword.xyz/ru/#turn-ru) · [Все фильмы](https://beforeword.xyz/ru/films/)
+[Попробовать со своим именем](https://beforeword.xyz/ru/#turn-ru) · [Читать книгу](https://beforeword.xyz/ru/books/alphabetic-humanity/) · [Все фильмы](https://beforeword.xyz/ru/films/)

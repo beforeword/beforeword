@@ -22,7 +22,7 @@ The name stayed the same. Now the voice was mine. Who chose the words?
 
 **[Watch the film · 17:39](https://beforeword.xyz/alphabetic-humanity/)** · [YouTube](https://www.youtube.com/watch?v=LbELbCX5K7g) · [Download](https://github.com/beforeword/beforeword/releases/tag/alphabetic-humanity) · [12 chapters](https://github.com/beforeword/beforeword/blob/main/films/alphabetic-humanity/README.md#chapters) · [Transcript](https://github.com/beforeword/beforeword/blob/main/films/alphabetic-humanity/transcript.en.md)
 
-**[Read the book](https://github.com/beforeword/beforeword/blob/main/books/alphabetic-humanity/README.md)** · [Excerpt · Copy It Out](https://beforeword.xyz/books/alphabetic-humanity/read/on-our-bikes/#on-our-bikes-p16) · [PDF · 407 pages](https://raw.githubusercontent.com/beforeword/beforeword/main/books/alphabetic-humanity/Alphabetic-Humanity-EN.pdf) · [EPUB](https://raw.githubusercontent.com/beforeword/beforeword/main/books/alphabetic-humanity/Alphabetic-Humanity-EN.epub)
+**[Read the book](https://beforeword.xyz/books/alphabetic-humanity/)** · [Excerpt · Copy It Out](https://beforeword.xyz/books/alphabetic-humanity/read/on-our-bikes/#on-our-bikes-p16) · [PDF · 407 pages](https://raw.githubusercontent.com/beforeword/beforeword/main/books/alphabetic-humanity/Alphabetic-Humanity-EN.pdf) · [EPUB](https://raw.githubusercontent.com/beforeword/beforeword/main/books/alphabetic-humanity/Alphabetic-Humanity-EN.epub)
 
 > **There were three Natashas in my class.**<br>
 > I had to wait for the teacher to say a last name.
@@ -167,7 +167,7 @@ Check which instruction each integration or test used. Earlier replies document 
 
 I copied out whole pages of Pushkin. To copy myself out I only needed one letter.
 
-[Start reading online](https://beforeword.xyz/books/alphabetic-humanity/read/on-our-bikes/) · [PDF · 407 pages](https://raw.githubusercontent.com/beforeword/beforeword/main/books/alphabetic-humanity/Alphabetic-Humanity-EN.pdf) · [EPUB](https://raw.githubusercontent.com/beforeword/beforeword/main/books/alphabetic-humanity/Alphabetic-Humanity-EN.epub) · [DOI 10.17613/mp7fm-qqm34](https://doi.org/10.17613/mp7fm-qqm34)
+[Start reading](https://beforeword.xyz/books/alphabetic-humanity/read/on-our-bikes/) · [PDF · 407 pages](https://raw.githubusercontent.com/beforeword/beforeword/main/books/alphabetic-humanity/Alphabetic-Humanity-EN.pdf) · [EPUB](https://raw.githubusercontent.com/beforeword/beforeword/main/books/alphabetic-humanity/Alphabetic-Humanity-EN.epub) · [Knowledge Commons](https://doi.org/10.17613/cwkz9-eah14)
 
 ### [Writing Remains Writing](https://beforeword.xyz/books/writing-remains-writing/)
 
@@ -218,7 +218,7 @@ Across 28 scenes, I follow what happens when people use the words they have lear
 
 **[beforeword](https://www.youtube.com/watch?v=0_4LqOHbn84)** · 4:11 · When did the letter “I” become me?
 
-[All films](https://beforeword.xyz/films/) · [Download Alphabetic Humanity](https://github.com/beforeword/beforeword/releases/tag/alphabetic-humanity)
+[All films](https://beforeword.xyz/films/) · [Download the film *Alphabetic Humanity*](https://github.com/beforeword/beforeword/releases/tag/alphabetic-humanity)
 
 **[Alpacas Invented “Us”. Everyone Else Became “Them”](https://beforeword.xyz/animation/us/)** · Animated short · 2:48
 

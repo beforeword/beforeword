@@ -7,7 +7,7 @@
 [Kirill Shebetov](https://orcid.org/0009-0001-6500-098X)  
 Childhood stories by Nataliia Smirnova
 
-**[Start reading online](https://beforeword.xyz/books/alphabetic-humanity/read/on-our-bikes/)** · [PDF · 407 pages](https://raw.githubusercontent.com/beforeword/beforeword/main/books/alphabetic-humanity/Alphabetic-Humanity-EN.pdf) · [EPUB](https://raw.githubusercontent.com/beforeword/beforeword/main/books/alphabetic-humanity/Alphabetic-Humanity-EN.epub)
+**[Book page](https://beforeword.xyz/books/alphabetic-humanity/)** · [Start reading](https://beforeword.xyz/books/alphabetic-humanity/read/on-our-bikes/) · [PDF · 407 pages](https://raw.githubusercontent.com/beforeword/beforeword/main/books/alphabetic-humanity/Alphabetic-Humanity-EN.pdf) · [EPUB](https://raw.githubusercontent.com/beforeword/beforeword/main/books/alphabetic-humanity/Alphabetic-Humanity-EN.epub)
 
 ## Copy It Out
 
@@ -45,6 +45,8 @@ Communication, learning and help are still available. None of that requires you 
 
 <a href="https://beforeword.xyz/books/alphabetic-humanity/"><img src="cover-en.png" width="164" alt="Cover of Alphabetic Humanity"></a>
 
+[Questions answered in the book](https://beforeword.xyz/books/alphabetic-humanity/#questions)
+
 [On Our Bikes](https://beforeword.xyz/books/alphabetic-humanity/read/on-our-bikes/) · [Tusya](https://beforeword.xyz/books/alphabetic-humanity/read/tusya/) · [What Is Fire Made Of?](https://beforeword.xyz/books/alphabetic-humanity/read/what-is-fire-made-of/)
 
 [Watch the film · 17:39](https://beforeword.xyz/alphabetic-humanity/) · [12 chapters, transcript and subtitles](../../films/alphabetic-humanity/README.md)
@@ -53,4 +55,6 @@ Communication, learning and help are still available. None of that requires you 
 
 Shebetov, Kirill. *[Alphabetic Humanity. To Everyone Who Was Given a Name](https://beforeword.xyz/books/alphabetic-humanity/).* Childhood stories by Nataliia Smirnova. beforeword, 2026. 407 pp.
 
-[BibTeX](citation.en.bib) · [DOI 10.17613/mp7fm-qqm34](https://doi.org/10.17613/mp7fm-qqm34) · [Knowledge Commons](https://works.hcommons.org/records/mp7fm-qqm34)
+Knowledge Commons, version 2 · [DOI 10.17613/jspw5-tmy41](https://doi.org/10.17613/jspw5-tmy41) · [BibTeX](citation.en.bib)
+
+[Formatted citation](https://beforeword.xyz/books/alphabetic-humanity/#citation) · [Latest files in both languages](https://doi.org/10.17613/cwkz9-eah14) · [Version 1](https://doi.org/10.17613/mp7fm-qqm34)

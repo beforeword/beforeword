@@ -62,4 +62,4 @@ If you disagree with a step in the film, quote the line or describe the shot and
 
 [**Where in this word is any one of us?**](https://beforeword.xyz/alphabetic-humanity/?t=863)
 
-[Try it with your name](https://beforeword.xyz/#turn-en) · [All films](https://beforeword.xyz/films/)
+[Try it with your name](https://beforeword.xyz/#turn-en) · [Read the book](https://beforeword.xyz/books/alphabetic-humanity/) · [All films](https://beforeword.xyz/films/)
