@@ -7,7 +7,9 @@
 [Kirill Shebetov](https://orcid.org/0009-0001-6500-098X)  
 Childhood stories by Nataliia Smirnova
 
-**[Book page](https://beforeword.xyz/books/alphabetic-humanity/)** · [Start reading](https://beforeword.xyz/books/alphabetic-humanity/read/on-our-bikes/) · [PDF · 407 pages](https://raw.githubusercontent.com/beforeword/beforeword/main/books/alphabetic-humanity/Alphabetic-Humanity-EN.pdf) · [EPUB](https://raw.githubusercontent.com/beforeword/beforeword/main/books/alphabetic-humanity/Alphabetic-Humanity-EN.epub)
+**[Book page](https://beforeword.xyz/books/alphabetic-humanity/)** · [Read the full book](https://beforeword.xyz/books/alphabetic-humanity/chapters/) · [41 questions](https://beforeword.xyz/books/alphabetic-humanity/chapters/#questions)
+
+[Full text in Markdown](Alphabetic-Humanity-EN.md) · [PDF · 407 pages](https://raw.githubusercontent.com/beforeword/beforeword/main/books/alphabetic-humanity/Alphabetic-Humanity-EN.pdf) · [EPUB](https://raw.githubusercontent.com/beforeword/beforeword/main/books/alphabetic-humanity/Alphabetic-Humanity-EN.epub)
 
 ## Copy It Out
 
