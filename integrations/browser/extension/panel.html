@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
   <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light dark">
-  <title>beforeword</title><link rel="icon" href="icons/icon-32.png"><link rel="stylesheet" href="panel.css"><link rel="stylesheet" href="dictionary.css"><link rel="stylesheet" href="reading-guide.css">
+  <title>beforeword</title><link rel="icon" href="icons/icon-32.png"><link rel="stylesheet" href="panel.css"><link rel="stylesheet" href="dictionary.css"><link rel="stylesheet" href="reading-guide.css"><link rel="stylesheet" href="compare.css">
 </head>
 <body class="site-reader">
 <div class="shell" id="top">
@@ -27,7 +27,12 @@
 
           </div></details>
         <details id="editor" class="editor disclosure" open><summary data-copy="editorTitle">Edit the text</summary><div class="disclosure-body"><label class="sr-only" for="source" data-copy="inputLabel">A passage or article</label><textarea id="source" rows="4" spellcheck="false" autocomplete="off" autocapitalize="off" dir="auto" aria-describedby="source-note source-count" data-placeholder="placeholder" placeholder="Paste a passage or article."></textarea><div class="field-footer"><p id="source-note" class="small-note" data-copy="inputNote">Send with the button or Ctrl/⌘ + Enter.</p><span id="source-count" class="count">0 / 240,000</span></div><p id="source-exact" class="small-note exact-note" data-copy="lineEndings" hidden>Original line endings are preserved. Editing can replace them with the browser’s line endings.</p></div></details>
-        <div id="analysis-actions" class="analysis-actions"><p id="partition-status" class="analysis-status" role="status" aria-live="polite" data-tone="error" hidden></p><section id="reading-sections" class="reading-sections" hidden aria-label="Selected passage"><div class="section-navigation"><button type="button" id="section-prev" class="icon-button" aria-label="Previous passage">←</button><strong id="section-label"></strong><button type="button" id="section-next" class="icon-button" aria-label="Next passage">→</button></div><p id="section-scope" class="small-note"></p><p class="small-note" data-copy="sectionNotice"></p><details id="section-details" class="disclosure"><summary data-copy="sectionPreview">Show the passage to be sent</summary><pre id="section-preview" class="exact" dir="auto"></pre><p class="small-note" data-copy="sectionUnit"></p></details></section><p id="send-notice" class="send-notice">Text is sent only when you choose to analyse it.</p><button type="button" id="analyze" class="primary" aria-disabled="false" aria-busy="false"><svg id="analysis-spinner" class="analysis-spinner" viewBox="0 0 64 64" width="24" height="24" aria-hidden="true" focusable="false" hidden><path d="M31 8 C56 7 69 39 48 54 C36 62 16 58 14 44 C12 31 25 20 37 24 C48 28 44 43 33 43 C26 43 24 36 28 32 C31 29 35 30 35 33" pathLength="1" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="31" cy="8" r="4.5" fill="currentColor"/></svg><span id="analyze-label">Analyze text</span></button><span class="keyboard-hint" aria-hidden="true">Ctrl/⌘ + Enter</span><button type="button" id="cancel-analysis" class="secondary cancel-analysis" data-copy="cancelAnalysis" hidden>Cancel analysis</button><p id="analysis-status" class="analysis-status" role="status" aria-live="polite" aria-atomic="true"></p><button type="button" id="quota-settings" class="text-button" data-copy="useOwnModel" hidden>Use your own model</button><div class="analysis-connection-row"><button type="button" id="model-connection" class="connection-entry" aria-haspopup="dialog"><span class="connection-caption" data-copy="connectionCaption">Analysis with</span><span id="connection-label">beforeword</span><span id="connection-state" class="connection-state" hidden></span><svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="m6 3 5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button><p id="trial-count" class="trial-count" hidden></p></div><p id="allowance-note" class="small-note" hidden></p></div>
+        <div id="analysis-actions" class="analysis-actions">
+        <button type="button" id="bw-open" aria-haspopup="dialog" aria-controls="bw-dialog">
+          <svg viewBox="0 0 28 26" aria-hidden="true"><path d="M2 4l10-.4 1 14.8-10 .7L2 7V4.5M5 8l4 .3M5 11.7l4-.2M16.2 7l9-.5-.3 15.6-8.5-.1L16 10l.2-3M19 12l3-.3M19 15l3.5.3M19 18l3-.2"/></svg>
+          <span data-bw="open">Compare two texts</span><small data-bw="local">On this device</small>
+        </button>
+<p id="partition-status" class="analysis-status" role="status" aria-live="polite" data-tone="error" hidden></p><section id="reading-sections" class="reading-sections" hidden aria-label="Selected passage"><div class="section-navigation"><button type="button" id="section-prev" class="icon-button" aria-label="Previous passage">←</button><strong id="section-label"></strong><button type="button" id="section-next" class="icon-button" aria-label="Next passage">→</button></div><p id="section-scope" class="small-note"></p><p class="small-note" data-copy="sectionNotice"></p><details id="section-details" class="disclosure"><summary data-copy="sectionPreview">Show the passage to be sent</summary><pre id="section-preview" class="exact" dir="auto"></pre><p class="small-note" data-copy="sectionUnit"></p></details></section><p id="send-notice" class="send-notice">Text is sent only when you choose to analyse it.</p><button type="button" id="analyze" class="primary" aria-disabled="false" aria-busy="false"><svg id="analysis-spinner" class="analysis-spinner" viewBox="0 0 64 64" width="24" height="24" aria-hidden="true" focusable="false" hidden><path d="M31 8 C56 7 69 39 48 54 C36 62 16 58 14 44 C12 31 25 20 37 24 C48 28 44 43 33 43 C26 43 24 36 28 32 C31 29 35 30 35 33" pathLength="1" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="31" cy="8" r="4.5" fill="currentColor"/></svg><span id="analyze-label">Analyze text</span></button><span class="keyboard-hint" aria-hidden="true">Ctrl/⌘ + Enter</span><button type="button" id="cancel-analysis" class="secondary cancel-analysis" data-copy="cancelAnalysis" hidden>Cancel analysis</button><p id="analysis-status" class="analysis-status" role="status" aria-live="polite" aria-atomic="true"></p><button type="button" id="quota-settings" class="text-button" data-copy="useOwnModel" hidden>Use your own model</button><div class="analysis-connection-row"><button type="button" id="model-connection" class="connection-entry" aria-haspopup="dialog"><span class="connection-caption" data-copy="connectionCaption">Analysis with</span><span id="connection-label">beforeword</span><span id="connection-state" class="connection-state" hidden></span><svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="m6 3 5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button><p id="trial-count" class="trial-count" hidden></p></div><p id="allowance-note" class="small-note" hidden></p></div>
         <div id="input-tools" class="input-tools"><button type="button" id="capture" class="text-button capture" data-copy="capture">Bring in selected page text</button></div>
         <details id="inspect" class="disclosure inspect" hidden><summary data-copy="inspectTitle">Inspect the characters</summary><div class="disclosure-body"><p id="inspection-scope" class="small-note" hidden></p><p class="small-note" data-copy="inspectNote">A separate view of the supplied text, without an interpretation of its meaning.</p><p id="inspection-unavailable" class="small-note" data-copy="inspectionUnavailable" hidden>This browser cannot provide the supported character grouping.</p><div id="inspection-controls" hidden><div class="inspection-top"><span id="character-count" class="small-note"></span><span id="characters-page" class="count" aria-live="polite"></span></div><div id="character-detail" class="character-detail" hidden><p id="character-detail-label" class="note-label"></p><pre id="character-literal" class="exact character-literal" dir="auto"></pre><p id="character-detail-kind" class="small-note"></p></div><div id="character-tiles" class="character-tiles"></div><div class="pagination"><button type="button" class="secondary" id="characters-prev" data-copy="previous">Previous</button><button type="button" class="secondary" id="characters-next" data-copy="next">Next</button></div><p class="small-note token-note" data-copy="tokenNote">Space, line break, tab, and control are interface labels. They are not added to the text.</p></div></div></details>
       </section>
@@ -84,6 +89,44 @@
   <p id="settings-status" class="settings-status" role="status" aria-live="polite" aria-atomic="true"></p>
   <section class="site-settings" aria-labelledby="site-title"><h3 id="site-title" data-copy="siteTitle">The button beside a selection</h3><p id="site-origin" class="site-origin"></p><label class="switch-row" for="site-toggle"><span data-copy="siteToggle">On this site</span><input id="site-toggle" type="checkbox" role="switch" disabled></label><p id="site-settings-note" class="small-note"></p></section>
 </dialog>
-<script src="platform.js"></script><script src="providers.js"></script><script src="provider-auth.js"></script><script src="form-core.js"></script><script src="instructions.js"></script><script src="analysis-core.js"></script><script src="reading-surface.js"></script><script src="analysis-examples.js"></script><script src="service-config.js"></script><script src="analysis-model.js"></script><script src="dictionary-core.js"></script><script src="dictionary-ui.js"></script><script src="reading-guide.js"></script><script src="panel.js"></script>
+<dialog id="bw-dialog" aria-labelledby="bw-title" aria-describedby="bw-privacy">
+  <div class="bw-bar">
+    <h2 id="bw-title" data-bw="title">What changed?</h2>
+    <button type="button" id="bw-close"><span data-bw="close">Close</span><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 3l4 4 6 6 4 4M17 3l-5 5-5 4-4 5"/></svg></button>
+  </div>
+  <div class="bw-body">
+    <p id="bw-privacy" data-bw="privacy"></p>
+    <div class="bw-switch"><button type="button" id="bw-own" data-bw="personal"></button>
+      <span class="sr-only" id="bw-example-label" data-bw="demo"></span>
+      <div id="bw-examples" role="group" aria-labelledby="bw-example-label"></div>
+    </div>
+    <p id="bw-changed" data-bw="changed" role="status" hidden></p>
+    <div id="bw-editor">
+      <div class="bw-grid">
+        <label><span data-bw="first"></span><textarea id="bw-a" rows="3" dir="auto" aria-describedby="bw-line" autocomplete="off" spellcheck="false" autocorrect="off" autocapitalize="off"></textarea></label>
+        <label><span data-bw="second"></span><textarea id="bw-b" rows="3" dir="auto" aria-describedby="bw-line" autocomplete="off" spellcheck="false" autocorrect="off" autocapitalize="off"></textarea></label>
+      </div>
+      <div class="bw-tools">
+        <button type="button" id="bw-jump" data-bw="diff" disabled></button>
+        <button type="button" id="bw-restore" data-bw="restore"></button>
+        <button type="button" id="bw-empty" data-bw="empty"></button>
+      </div>
+      <p id="bw-line" data-bw="line"></p>
+    </div>
+    <p id="bw-status" tabindex="-1" role="status" aria-live="polite" aria-atomic="true"></p>
+    <div id="bw-result" hidden>
+      <p id="bw-broad" data-bw="broad" hidden></p>
+      <div id="bw-legend"><span data-bw="d"></span><span data-bw="i"></span></div>
+      <div class="bw-grid bw-passages">
+        <section><h3 data-bw="first"></h3><pre dir="auto" id="bw-before" tabindex="0"></pre></section>
+        <section><h3 data-bw="second"></h3><pre dir="auto" id="bw-after" tabindex="0"></pre></section>
+      </div>
+      <div class="bw-reading"><h3 id="bw-authored" data-bw="added"></h3><p id="bw-note"></p></div>
+      <label class="bw-toggle"><input type="checkbox" id="bw-symbols"><span data-bw="symbols"></span></label>
+      <p hidden id="bw-key" data-bw="key"></p>
+    </div>
+  </div>
+</dialog>
+<script src="platform.js"></script><script src="providers.js"></script><script src="provider-auth.js"></script><script src="form-core.js"></script><script src="instructions.js"></script><script src="analysis-core.js"></script><script src="reading-surface.js"></script><script src="analysis-examples.js"></script><script src="service-config.js"></script><script src="analysis-model.js"></script><script src="dictionary-core.js"></script><script src="dictionary-ui.js"></script><script src="reading-guide.js"></script><script src="compare.js"></script><script src="panel.js"></script>
 </body>
 </html>

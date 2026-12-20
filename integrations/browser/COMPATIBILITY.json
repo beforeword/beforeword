@@ -1,12 +1,17 @@
 {
-  "version": "0.5.9",
+  "version": "0.6.0",
   "coreVersion": "1.5.0",
   "reportVersion": 3,
   "legacyReports": "Versions 1 and 2 remain supported; legacy fields are preserved when present. New v3 reports contain quote and reading only.",
   "providerModeVersion": "2026-10-15.1",
   "limitations": "Account checkboxes record user declarations, not a provider-account audit. Direct DeepSeek text submission is unavailable pending a documented processing mode. Fixtures do not certify live API accounts.",
   "coreSha256": "e0e0bc7fea64c6d6a0c78aec296359fd067060d54a2ea50214e5bad028dc7186",
-  "chromePackageSha256": "f7cf057ee7ef4879f3780cc97005a42e0ac888ce95da9cce3b1c1f3e82f12b97",
-  "safariStatus": "Historical 0.5.6 manifest retained; not part of the prepared 0.5.9 Chrome package.",
-  "buildScope": "Local build of the repository source. PROVENANCE.json retains the earlier 0.5.9 package with instruction 1.4.2. Store distribution and installation of this build are unverified."
+  "chromePackageSha256": "b03d950b4959fc321033bad28e8941df031aae024669bbc159158d11ee1ffbaa",
+  "safariStatus": "Historical 0.5.6 template excluded from Chrome 0.6.0.",
+  "buildScope": "Chrome 0.6.0 review build with Text Mode 1.5.0. The store and an installed session are unverified.",
+  "previousChromeBuild": {
+    "version": "0.5.9",
+    "coreVersion": "1.5.0",
+    "sha256": "f7cf057ee7ef4879f3780cc97005a42e0ac888ce95da9cce3b1c1f3e82f12b97"
+  }
 }

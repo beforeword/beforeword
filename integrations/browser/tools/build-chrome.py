@@ -10,7 +10,7 @@ import zipfile
 
 ROOT = Path(__file__).resolve().parents[1]
 FILES = (
-    'analysis-core.js', 'analysis-examples.js', 'reading-guide.js', 'reading-guide.css',
+    'compare.js', 'compare.css', 'analysis-core.js', 'analysis-examples.js', 'reading-guide.js', 'reading-guide.css',
     'analysis-model.js', 'reading-surface.js', 'background.js', 'form-core.js',
     'instructions.js', 'pages.js', 'pages.css', 'dictionary-core.js', 'dictionary-ui.js',
     'dictionary.css', 'panel.js', 'panel.html', 'panel.css', 'privacy.html', 'selection.js',
