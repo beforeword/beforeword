@@ -1,0 +1,31 @@
+{
+  "manifest_version": "0.3",
+  "name": "beforeword",
+  "display_name": "beforeword",
+  "version": "1.0.0",
+  "description": "Keep the exact words beside the reading. Compare two passages and check literal quotes locally.",
+  "author": {
+    "name": "Kirill Shebetov",
+    "url": "https://beforeword.xyz/"
+  },
+  "homepage": "https://beforeword.xyz/",
+  "icon": "extension/icons/icon-128.png",
+  "server": {
+    "type": "node",
+    "entry_point": "agent-mcp/server.cjs",
+    "mcp_config": {
+      "command": "node",
+      "args": ["${__dirname}/agent-mcp/server.cjs"]
+    }
+  },
+  "tools": [
+    {
+      "name": "beforeword",
+      "description": "Prepare a reading task, compare passages or verify a claim from supplied text. Local checks return exact quote positions and the first difference. No model call."
+    }
+  ],
+  "compatibility": {
+    "platforms": ["darwin", "linux", "win32"],
+    "runtimes": { "node": ">=24.0.0" }
+  }
+}

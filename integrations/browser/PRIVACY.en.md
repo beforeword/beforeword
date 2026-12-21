@@ -2,15 +2,15 @@
 
 [Русский](PRIVACY.ru.md)
 
-beforeword helps you examine selected or pasted writing. Hovering and selecting alone send nothing to a model. The toolbar, context menu and beforeword symbol capture or display text without a model request. To send the displayed passage, choose “Examine writing” in the panel or press Ctrl/Cmd+Enter in its text field. A separate dictionary action sends the chosen word to Wiktionary.
+beforeword works with text you select or paste. Hovering, selecting, opening the panel, comparing texts and preparing JSON for an agent do not send text to a model. To send the displayed passage for analysis, choose “Examine writing” or press Ctrl/Cmd+Enter in the main text field. A separate dictionary lookup sends the chosen word or phrase to Wiktionary.
 
-Chrome extension 0.6.0 · Updated 20 December 2026. This policy covers the extension, including its optional AI and dictionary features. The main website has a separate data policy.
+Chrome extension · Update for version 0.6.2 · Updated 22 December 2026. This policy covers the extension, including local preparation of agent requests, optional AI analysis and dictionary lookups. The main website has a separate data policy.
 
 Compare two texts works on this device. Closing the comparison clears its two fields. The original source stays in the panel. The comparison never requests a model response.
 
 ## Purpose and your choice
 
-Text is processed to show the writing, offer a reading beside exact excerpts, or look up a chosen word. The destination and the passage to send are shown in the panel before analysis. You choose whether to start analysis with the button or keyboard shortcut, which connection to use and whether to enable the in-page button for a site. Prepared examples do not call a model.
+Text is processed to show the writing, offer a reading beside exact excerpts, compare two texts, prepare JSON for an agent or look up a chosen word. The destination and the passage to send are shown in the panel before analysis. You choose whether to start analysis with the button or keyboard shortcut, which connection to use and whether to enable the in-page button for a site. Prepared examples do not call a model.
 
 ## In your browser
 
@@ -21,6 +21,20 @@ A temporary beforeword token is created for an explicit introductory analysis an
 Language preferences for the interface, help pages and analysis, enabled site origins, model connection settings without the key and the cached allowance persist locally. A confirmed own-model checklist also saves its policy version, connection profile, accepted items, confirmation time and a SHA-256 digest binding the settings to the key; it does not save the key itself in permanent preferences. Current text, reports and dictionary results stay in panel memory. Hiding or closing the panel does not guarantee that its memory is destroyed. beforeword does not synchronize these settings through Chrome Sync.
 
 A personal API key, including one obtained through OpenRouter sign-in, uses temporary extension storage or memory. It is not saved in permanent preferences, exposed to page scripts or sent to beforeword’s server. A browser session can contain several openings of the panel.
+
+The extension stores your theme choice locally. Switching back to the system theme removes that preference.
+
+## For an agent and the clipboard
+
+Available from version 0.6.2. Inside “For an agent”, Ctrl/Cmd+Enter copies the task. In the main panel editor the same shortcut starts an analysis.
+
+Opening “For an agent” copies the entire source text from the panel into the first field, even if you selected a single section for analysis. You can edit this copy and add a second text for comparison. Choose “Preview JSON” to review the contents before copying.
+
+The extension prepares JSON on your device. It includes the format version, task, response language, instructions, one passage or two passages for comparison, and a response template. The extension does not add the page address, installation ID, token or API key as separate fields. Anything you leave in the text, including links or personal details, is included.
+
+“Copy task” writes the data to your system clipboard. If that fails, the extension displays the JSON for manual copying. Closing the dialog clears its text fields and preview. The source remains in the panel. The extension does not connect to an agent or send it data. If you paste the JSON into another service, that service’s policies apply to the text you share.
+
+When you copy the source or an analysis from the main panel, the extension may save a text file if it cannot write to the clipboard. Closing or resetting the panel does not clear downloaded files, clipboard contents or clipboard history. Copies may also remain on other devices if clipboard sync is enabled.
 
 ## When text is sent
 
@@ -62,7 +76,9 @@ OpenRouter sign-in is optional. After your action and approval on its authorizat
 
 ## Online dictionary requests
 
-The selected query goes directly to en.wiktionary.org/w/api.php or ru.wiktionary.org/w/api.php. The whole passage, page address, beforeword ID and model key are not included. Requests omit credentials and referrer; Wikimedia still receives the query and ordinary network information, including the connection address.
+A lookup sends the chosen word or phrase directly to `en.wiktionary.org/w/api.php` or `ru.wiktionary.org/w/api.php`. The extension does not add surrounding text, the page address, installation ID or model key. Requests omit credentials and the Referer header. Wikimedia receives the query and ordinary network information, including the connection’s IP address.
+
+If the dictionary finds no matching title, the extension may try the lowercase spelling at the same endpoint. Neither attempt follows HTTP redirects. Wiktionary can still return a different entry title within its response to the original request.
 
 Definitions, lookup results and the current path use page memory, with no permanent dictionary history added by beforeword. Destroying or reloading the panel clears that memory; hiding the panel may keep it alive. The browser and Wikimedia can handle network data under their own policies.
 

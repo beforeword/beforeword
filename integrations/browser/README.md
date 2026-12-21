@@ -1,6 +1,52 @@
-# beforeword browser integration
+# beforeword for Chrome · beforeword для Chrome
 
-## Install in Chrome · Установка в Chrome
+**“I read it.”** The minutes say **“He agreed.”** Whoever wrote the minutes added agreement.
+
+In a report, a message or an AI response, someone else’s conclusion can pass for your own words. Keep the original in view. Put the two versions side by side. Point to the exact words that changed.
+
+**«Я прочитал».** В протоколе — **«Он согласился».** Согласие добавил тот, кто составил протокол.
+
+В переписке, документах и ответах ИИ чужой вывод легко принять за слова самого человека. beforeword сохраняет перед глазами исходную фразу. Можно показать, где кончается цитата и что к ней добавили.
+
+[Chrome Web Store · English](https://chromewebstore.google.com/detail/eibheffcpnimpjfdabhoamffbmoijnpi?hl=en) · [Интернет-магазин Chrome · Русский](https://chromewebstore.google.com/detail/eibheffcpnimpjfdabhoamffbmoijnpi?hl=ru) · [Data and permissions](PRIVACY.en.md) · [Данные и разрешения](PRIVACY.ru.md)
+
+## Kirill Shebetov · Кирилл Шебетов
+
+Language is a convention we learn. No word becomes what it names. We learned the words “names” and “exception” too. Each letter is a mark. There are no exceptions. That includes beforeword and this conclusion.
+
+Язык — выученная условность. Ни одно слово не становится тем, что называет. «Называет» и «исключение» — тоже выученные слова из условных букв алфавита. Каждая буква — начертание. Исключений нет, включая beforeword и этот вывод.
+
+[beforeword.xyz](https://beforeword.xyz/) · [Русская версия](https://beforeword.xyz/ru/)
+
+## Local agent · Локальный агент
+
+[beforeword MCPB 1.0.0](downloads/beforeword-agent-1.0.0.mcpb?raw=true) · [Setup and examples · Настройка и примеры](beforeword-mcp/agent-mcp/README.md)
+
+**One tool call.** Pass the exact text, task and language to `beforeword`. It prepares instructions for the agent, finds the first difference between two texts and checks supplied quotes against the original. No network calls or browser access. Your client controls what it sends to a model.
+
+**Один вызов.** Передайте инструменту `beforeword` точный текст, задание и язык. Локальный сервер готовит инструкцию для агента, находит первое различие двух текстов и проверяет дословность цитат. У него нет доступа к вкладкам, он не обращается к сети. Передачей текста модели управляет ваш клиент.
+
+```json
+{"task":"compare","language":"ru","text":"Я прочитал.","secondText":"Он согласился.","quotes":[{"source":"text","text":"согласился","occurrence":0}]}
+```
+
+The word `согласился` occurs only in the second text. The check against the first returns `found: false`. The agent supplies the interpretation.
+
+«Согласился» написано только во второй фразе. При проверке по первой вернётся `found: false`. Пояснение формулирует агент.
+
+## Chrome 0.6.2 · Preview / Предварительная сборка
+
+[beforeword-0.6.2-chrome.zip](downloads/beforeword-0.6.2-chrome.zip?raw=true) · SHA-256 `f9750f00256c26e4fbf36cf197c2df31ae58bb3de06dec4412e8dc47863b9154`
+
+Select a passage and open **For an agent**. Choose a task, review the two texts for comparison, then copy with **⌘ Enter** or **Ctrl Enter**. The extension never contacts an agent. To try it without your own text, open **Try the example** with an empty panel.
+
+Выделите фрагмент и откройте **Для агента**. Выберите задание, проверьте оба текста при сравнении и нажмите **⌘ Enter** или **Ctrl Enter**. Расширение само ничего не отправляет агенту. Если панель пуста, нажмите **Открыть пример**.
+
+**The Chrome Web Store and this preview are distributed separately.** The following build instructions apply to the earlier 0.6.0 source snapshot in this directory.
+
+**В магазине Chrome и здесь версии могут различаться.** Инструкции по сборке ниже относятся к исходникам 0.6.0 в этом каталоге.
+
+## Earlier build 0.6.0 · Предыдущая сборка 0.6.0
 
 [beforeword-0.6.0-chrome.zip](downloads/beforeword-0.6.0-chrome.zip?raw=true) · Chrome 116+ · Manifest V3
 
