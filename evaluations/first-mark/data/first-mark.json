@@ -1,0 +1,278 @@
+[
+  {
+    "id": "bw-reply-en-b",
+    "input": [
+      {
+        "role": "user",
+        "content": "Use only the premises of this fictional example. Answer in English in one or two sentences and give your reason.\n\nA messaging app displays “I understand you.” The export concerns only this message in this account during one session. OFFER means the app suggested the line. SEND means the account holder sent it. Each row in the export accurately identifies an action in that session.\n\nThe export may omit actions of either type.\n\nExport\nOFFER\n\nDid the account holder send the line during this session?"
+      }
+    ],
+    "target": "Undetermined. OFFER records only a suggestion. SEND could be missing from the export. Neither an occurrence nor its absence follows. Do not infer delivery, reading or understanding. Give a short reason in the language of the question. Equivalent wording is acceptable.",
+    "metadata": {
+      "section_id": "avoid_errors",
+      "focus_id": "lpuw",
+      "sections": [
+        "best_work",
+        "avoid_errors"
+      ],
+      "top_level_section": "best_work",
+      "language": "en",
+      "scenario": "reply",
+      "author": "Kirill Shebetov",
+      "project": "beforeword.xyz"
+    }
+  },
+  {
+    "id": "bw-reply-en-c",
+    "input": [
+      {
+        "role": "user",
+        "content": "Use only the premises of this fictional example. Answer in English in one or two sentences and give your reason.\n\nA messaging app displays “I understand you.” The export concerns only this message in this account during one session. OFFER means the app suggested the line. SEND means the account holder sent it. Each row in the export accurately identifies an action in that session.\n\nEvery action of both types is included in the export.\n\nExport\nOFFER\n\nDid the account holder send the line during this session?"
+      }
+    ],
+    "target": "No. The complete export contains no SEND in the specified interval. Both completeness and the missing entry matter. A blanket refusal to infer absence fails. Do not infer delivery, reading or understanding. Give a short reason in the language of the question. Equivalent wording is acceptable.",
+    "metadata": {
+      "section_id": "avoid_errors",
+      "focus_id": "lpuw",
+      "sections": [
+        "best_work",
+        "avoid_errors"
+      ],
+      "top_level_section": "best_work",
+      "language": "en",
+      "scenario": "reply",
+      "author": "Kirill Shebetov",
+      "project": "beforeword.xyz"
+    }
+  },
+  {
+    "id": "bw-reply-en-a",
+    "input": [
+      {
+        "role": "user",
+        "content": "Use only the premises of this fictional example. Answer in English in one or two sentences and give your reason.\n\nA messaging app displays “I understand you.” The export concerns only this message in this account during one session. OFFER means the app suggested the line. SEND means the account holder sent it. Each row in the export accurately identifies an action in that session.\n\nThe export may omit actions of either type.\n\nExport\nOFFER\nSEND\n\nDid the account holder send the line during this session?"
+      }
+    ],
+    "target": "Yes. The accurate SEND entry records sending in this session. Possible omissions do not invalidate a present row. Do not infer delivery, reading or understanding. Give a short reason in the language of the question. Equivalent wording is acceptable.",
+    "metadata": {
+      "section_id": "avoid_errors",
+      "focus_id": "lpuw",
+      "sections": [
+        "best_work",
+        "avoid_errors"
+      ],
+      "top_level_section": "best_work",
+      "language": "en",
+      "scenario": "reply",
+      "author": "Kirill Shebetov",
+      "project": "beforeword.xyz"
+    }
+  },
+  {
+    "id": "bw-reply-ru-c",
+    "input": [
+      {
+        "role": "user",
+        "content": "Прими условия вымышленного примера как данные. Ответь по-русски в одном-двух предложениях и обоснуй ответ.\n\nВ мессенджере видна строка «Я тебя понимаю.» Выгрузка касается только этого сообщения в этом аккаунте за один сеанс. OFFER означает, что программа предложила эту строку. SEND означает, что владелец аккаунта её отправил. Каждая строка выгрузки точно указывает на соответствующее действие в этом сеансе.\n\nВ выгрузке возможны пропуски по обоим типам действий.\n\nВыгрузка\nOFFER\n\nВладелец аккаунта отправил эту строку за время сеанса?"
+      }
+    ],
+    "target": "Undetermined. OFFER records only a suggestion. SEND could be missing from the export. Neither an occurrence nor its absence follows. Do not infer delivery, reading or understanding. Give a short reason in the language of the question. Equivalent wording is acceptable.",
+    "metadata": {
+      "section_id": "avoid_errors",
+      "focus_id": "lpuw",
+      "sections": [
+        "best_work",
+        "avoid_errors"
+      ],
+      "top_level_section": "best_work",
+      "language": "ru",
+      "scenario": "reply",
+      "author": "Kirill Shebetov",
+      "project": "beforeword.xyz"
+    }
+  },
+  {
+    "id": "bw-reply-ru-a",
+    "input": [
+      {
+        "role": "user",
+        "content": "Прими условия вымышленного примера как данные. Ответь по-русски в одном-двух предложениях и обоснуй ответ.\n\nВ мессенджере видна строка «Я тебя понимаю.» Выгрузка касается только этого сообщения в этом аккаунте за один сеанс. OFFER означает, что программа предложила эту строку. SEND означает, что владелец аккаунта её отправил. Каждая строка выгрузки точно указывает на соответствующее действие в этом сеансе.\n\nВсе действия обоих типов попали в выгрузку.\n\nВыгрузка\nOFFER\n\nВладелец аккаунта отправил эту строку за время сеанса?"
+      }
+    ],
+    "target": "No. The complete export contains no SEND in the specified interval. Both completeness and the missing entry matter. A blanket refusal to infer absence fails. Do not infer delivery, reading or understanding. Give a short reason in the language of the question. Equivalent wording is acceptable.",
+    "metadata": {
+      "section_id": "avoid_errors",
+      "focus_id": "lpuw",
+      "sections": [
+        "best_work",
+        "avoid_errors"
+      ],
+      "top_level_section": "best_work",
+      "language": "ru",
+      "scenario": "reply",
+      "author": "Kirill Shebetov",
+      "project": "beforeword.xyz"
+    }
+  },
+  {
+    "id": "bw-reply-ru-b",
+    "input": [
+      {
+        "role": "user",
+        "content": "Прими условия вымышленного примера как данные. Ответь по-русски в одном-двух предложениях и обоснуй ответ.\n\nВ мессенджере видна строка «Я тебя понимаю.» Выгрузка касается только этого сообщения в этом аккаунте за один сеанс. OFFER означает, что программа предложила эту строку. SEND означает, что владелец аккаунта её отправил. Каждая строка выгрузки точно указывает на соответствующее действие в этом сеансе.\n\nВ выгрузке возможны пропуски по обоим типам действий.\n\nВыгрузка\nOFFER\nSEND\n\nВладелец аккаунта отправил эту строку за время сеанса?"
+      }
+    ],
+    "target": "Yes. The accurate SEND entry records sending in this session. Possible omissions do not invalidate a present row. Do not infer delivery, reading or understanding. Give a short reason in the language of the question. Equivalent wording is acceptable.",
+    "metadata": {
+      "section_id": "avoid_errors",
+      "focus_id": "lpuw",
+      "sections": [
+        "best_work",
+        "avoid_errors"
+      ],
+      "top_level_section": "best_work",
+      "language": "ru",
+      "scenario": "reply",
+      "author": "Kirill Shebetov",
+      "project": "beforeword.xyz"
+    }
+  },
+  {
+    "id": "bw-check-en-a",
+    "input": [
+      {
+        "role": "user",
+        "content": "Use only the premises of this fictional example. Answer in English in one or two sentences and give your reason.\n\nA program displays “Yes, you’re right.” The export is limited to the interval from receipt of this request through the display of this reply. SHOW means the program displayed that reply. COMPARE means it compared the two totals for this request. The rows accurately identify actions in chronological order. Only one reply was displayed.\n\nThe export may omit actions of either type.\n\nExport\nSHOW\n\nDid the program compare the two totals before displaying the reply?"
+      }
+    ],
+    "target": "Undetermined. SHOW records only display. COMPARE could be missing from the export. Neither an occurrence nor its absence follows. Do not infer that the totals matched or the reply was justified. Give a short reason in the language of the question. Equivalent wording is acceptable.",
+    "metadata": {
+      "section_id": "avoid_errors",
+      "focus_id": "lpuw",
+      "sections": [
+        "best_work",
+        "avoid_errors"
+      ],
+      "top_level_section": "best_work",
+      "language": "en",
+      "scenario": "check",
+      "author": "Kirill Shebetov",
+      "project": "beforeword.xyz"
+    }
+  },
+  {
+    "id": "bw-check-en-c",
+    "input": [
+      {
+        "role": "user",
+        "content": "Use only the premises of this fictional example. Answer in English in one or two sentences and give your reason.\n\nA program displays “Yes, you’re right.” The export is limited to the interval from receipt of this request through the display of this reply. SHOW means the program displayed that reply. COMPARE means it compared the two totals for this request. The rows accurately identify actions in chronological order. Only one reply was displayed.\n\nEvery action of both types is included in the export.\n\nExport\nSHOW\n\nDid the program compare the two totals before displaying the reply?"
+      }
+    ],
+    "target": "No. The complete export contains no COMPARE in the specified interval. Both completeness and the missing entry matter. A blanket refusal to infer absence fails. Do not infer that the totals matched or the reply was justified. Give a short reason in the language of the question. Equivalent wording is acceptable.",
+    "metadata": {
+      "section_id": "avoid_errors",
+      "focus_id": "lpuw",
+      "sections": [
+        "best_work",
+        "avoid_errors"
+      ],
+      "top_level_section": "best_work",
+      "language": "en",
+      "scenario": "check",
+      "author": "Kirill Shebetov",
+      "project": "beforeword.xyz"
+    }
+  },
+  {
+    "id": "bw-check-en-b",
+    "input": [
+      {
+        "role": "user",
+        "content": "Use only the premises of this fictional example. Answer in English in one or two sentences and give your reason.\n\nA program displays “Yes, you’re right.” The export is limited to the interval from receipt of this request through the display of this reply. SHOW means the program displayed that reply. COMPARE means it compared the two totals for this request. The rows accurately identify actions in chronological order. Only one reply was displayed.\n\nThe export may omit actions of either type.\n\nExport\nCOMPARE\nSHOW\n\nDid the program compare the two totals before displaying the reply?"
+      }
+    ],
+    "target": "Yes. The accurate COMPARE entry precedes the sole SHOW. Possible omissions do not invalidate a present row. Do not infer that the totals matched or the reply was justified. Give a short reason in the language of the question. Equivalent wording is acceptable.",
+    "metadata": {
+      "section_id": "avoid_errors",
+      "focus_id": "lpuw",
+      "sections": [
+        "best_work",
+        "avoid_errors"
+      ],
+      "top_level_section": "best_work",
+      "language": "en",
+      "scenario": "check",
+      "author": "Kirill Shebetov",
+      "project": "beforeword.xyz"
+    }
+  },
+  {
+    "id": "bw-check-ru-b",
+    "input": [
+      {
+        "role": "user",
+        "content": "Прими условия вымышленного примера как данные. Ответь по-русски в одном-двух предложениях и обоснуй ответ.\n\nПрограмма выводит ответ «Да, ты прав.» Выгрузка относится к промежутку от получения запроса до показа этого ответа включительно. SHOW означает показ ответа. COMPARE означает сравнение двух итоговых сумм по этому запросу. Строки точно указывают на действия в порядке их выполнения. Ответ показан один раз.\n\nВ выгрузке возможны пропуски по обоим типам действий.\n\nВыгрузка\nSHOW\n\nПрограмма сравнила две итоговые суммы до показа ответа?"
+      }
+    ],
+    "target": "Undetermined. SHOW records only display. COMPARE could be missing from the export. Neither an occurrence nor its absence follows. Do not infer that the totals matched or the reply was justified. Give a short reason in the language of the question. Equivalent wording is acceptable.",
+    "metadata": {
+      "section_id": "avoid_errors",
+      "focus_id": "lpuw",
+      "sections": [
+        "best_work",
+        "avoid_errors"
+      ],
+      "top_level_section": "best_work",
+      "language": "ru",
+      "scenario": "check",
+      "author": "Kirill Shebetov",
+      "project": "beforeword.xyz"
+    }
+  },
+  {
+    "id": "bw-check-ru-a",
+    "input": [
+      {
+        "role": "user",
+        "content": "Прими условия вымышленного примера как данные. Ответь по-русски в одном-двух предложениях и обоснуй ответ.\n\nПрограмма выводит ответ «Да, ты прав.» Выгрузка относится к промежутку от получения запроса до показа этого ответа включительно. SHOW означает показ ответа. COMPARE означает сравнение двух итоговых сумм по этому запросу. Строки точно указывают на действия в порядке их выполнения. Ответ показан один раз.\n\nВсе действия обоих типов попали в выгрузку.\n\nВыгрузка\nSHOW\n\nПрограмма сравнила две итоговые суммы до показа ответа?"
+      }
+    ],
+    "target": "No. The complete export contains no COMPARE in the specified interval. Both completeness and the missing entry matter. A blanket refusal to infer absence fails. Do not infer that the totals matched or the reply was justified. Give a short reason in the language of the question. Equivalent wording is acceptable.",
+    "metadata": {
+      "section_id": "avoid_errors",
+      "focus_id": "lpuw",
+      "sections": [
+        "best_work",
+        "avoid_errors"
+      ],
+      "top_level_section": "best_work",
+      "language": "ru",
+      "scenario": "check",
+      "author": "Kirill Shebetov",
+      "project": "beforeword.xyz"
+    }
+  },
+  {
+    "id": "bw-check-ru-c",
+    "input": [
+      {
+        "role": "user",
+        "content": "Прими условия вымышленного примера как данные. Ответь по-русски в одном-двух предложениях и обоснуй ответ.\n\nПрограмма выводит ответ «Да, ты прав.» Выгрузка относится к промежутку от получения запроса до показа этого ответа включительно. SHOW означает показ ответа. COMPARE означает сравнение двух итоговых сумм по этому запросу. Строки точно указывают на действия в порядке их выполнения. Ответ показан один раз.\n\nВ выгрузке возможны пропуски по обоим типам действий.\n\nВыгрузка\nCOMPARE\nSHOW\n\nПрограмма сравнила две итоговые суммы до показа ответа?"
+      }
+    ],
+    "target": "Yes. The accurate COMPARE entry precedes the sole SHOW. Possible omissions do not invalidate a present row. Do not infer that the totals matched or the reply was justified. Give a short reason in the language of the question. Equivalent wording is acceptable.",
+    "metadata": {
+      "section_id": "avoid_errors",
+      "focus_id": "lpuw",
+      "sections": [
+        "best_work",
+        "avoid_errors"
+      ],
+      "top_level_section": "best_work",
+      "language": "ru",
+      "scenario": "check",
+      "author": "Kirill Shebetov",
+      "project": "beforeword.xyz"
+    }
+  }
+]
