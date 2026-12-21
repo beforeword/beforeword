@@ -23,6 +23,16 @@ I had no say in the name I was given or the language I had to learn. By the time
 
 I made beforeword to show how the words we were taught have taken the place of you, me and the whole world. **No word becomes what it names.** A diagnosis, an equation, a judgment, a proof and every line of this challenge remain writing.
 
+## What can three letters do?
+
+> AGI is a weakly defined term
+
+In [Three Observations](https://blog.samaltman.com/three-observations), Sam Altman goes on to offer a working definition. Here’s my question.
+
+**Replace those three letters with the full definition. At which word did the system perform even one of the tasks described?**
+
+[One Line, One Question · 21 authors and four professional communities](https://beforeword.xyz/first-sign/questions/#en-06) · [The First Mark · try it on my own conclusion](https://beforeword.xyz/first-sign/#en-beforeword)
+
 ## You choose the work
 
 Bring the strongest case you have. A calculation, a scientific paper, a description of a child, a ruling, an AI response. Or take a line of mine.

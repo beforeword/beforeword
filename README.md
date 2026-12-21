@@ -39,6 +39,12 @@ I won’t mistake those words for me, for you or for the world.
 
 **[The Open Challenge](https://beforeword.xyz/challenge/)** · Choose any theory. Start with the first mark. [Cases and objections](https://github.com/beforeword/beforeword/tree/main/challenge)
 
+> I understand you.
+
+Your phone suggests all three words. You haven’t typed a letter. **Who’s “I”?**
+
+[The First Mark · take «Я» apart](https://beforeword.xyz/first-sign/#en-reply) · [Compare the two replies](https://github.com/beforeword/beforeword/issues/16)
+
 [Kirill Shebetov](https://beforeword.xyz/about/) · [Films](https://beforeword.xyz/films/) · [Text Mode](https://beforeword.xyz/text-mode/) · [Research](https://beforeword.xyz/research/) · [Books](https://beforeword.xyz/books/) · [Music](https://beforeword.xyz/music/) · [Animated films](https://beforeword.xyz/animation/)
 
 ## When did that letter become me?

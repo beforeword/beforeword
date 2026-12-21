@@ -39,6 +39,12 @@
 
 **[Открытый вызов](https://beforeword.xyz/ru/challenge/)** · Выбери любую теорию. Начни с первого знака. [Работы и возражения](https://github.com/beforeword/beforeword/blob/main/challenge/README.ru.md)
 
+> Я тебя понимаю.
+
+Телефон предлагает ответ целиком. Ты ещё не набрал ни буквы. **Кто здесь «я»?**
+
+[Первый знак · разобрать «Я» на штрихи](https://beforeword.xyz/ru/first-sign/#ru-reply) · [Сравнить две реплики](https://github.com/beforeword/beforeword/issues/16)
+
 [Кирилл Шебетов](https://beforeword.xyz/ru/about/) · [Фильмы](https://beforeword.xyz/ru/films/) · [Text Mode](https://beforeword.xyz/ru/text-mode/) · [Исследования](https://beforeword.xyz/ru/research/) · [Книги](https://beforeword.xyz/ru/books/) · [Музыка](https://beforeword.xyz/ru/music/) · [Мультфильмы](https://beforeword.xyz/ru/animation/)
 
 ## В какой момент эта буква стала мной?
