@@ -1,0 +1,11 @@
+{
+  "extensionName": {
+    "message": "beforeword — เบต้า"
+  },
+  "extensionDescription": {
+    "message": "ข้อความที่ยกมาตรงตามต้นฉบับอยู่ข้างคำอธิบายที่เพิ่มเข้ามา คำไม่ได้กลายเป็นสิ่งที่คำนั้นเรียก"
+  },
+  "actionTitle": {
+    "message": "เปิดข้อความที่เลือกใน beforeword"
+  }
+}

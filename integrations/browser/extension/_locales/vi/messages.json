@@ -1,0 +1,11 @@
+{
+  "extensionName": {
+    "message": "beforeword — BETA"
+  },
+  "extensionDescription": {
+    "message": "Trích dẫn nguyên văn bên cạnh lời giải thích được thêm vào. Một từ không trở thành thứ mà nó gọi tên."
+  },
+  "actionTitle": {
+    "message": "Mở văn bản đã chọn trong beforeword"
+  }
+}

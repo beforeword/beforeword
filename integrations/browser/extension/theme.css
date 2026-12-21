@@ -1,0 +1,47 @@
+/* Theme picker. The panel's wordmark keeps its own proportions. */
+body.studio .header-actions{position:relative;gap:3px}
+#theme-picker{display:flex;align-items:center;flex:none}
+#theme-trigger,#theme-options button{
+  box-sizing:border-box;margin:0;border:none;color:var(--ink);background:transparent;
+  display:flex;align-items:center;cursor:pointer;border-radius:7px;min-height:44px;
+}
+#theme-trigger{width:44px;min-width:44px;padding:0;justify-content:center}
+#theme-picker svg{flex:none;display:block;stroke-linecap:round;stroke-linejoin:round;pointer-events:none}
+#theme-trigger svg{width:25px;height:25px;display:none}
+[data-appearance=light] #theme-trigger .light,[data-appearance=dark] #theme-trigger .dark,
+[data-appearance=system] #theme-trigger .system{display:block}
+#theme-options{
+ position:absolute;inset-inline-end:0;top:calc(100% + 5px);z-index:5;
+ width:min(234px,100vw - 2 * var(--edge));max-height:calc(100dvh - 92px);
+ overflow:auto;overscroll-behavior:contain;background:var(--white);padding:7px;
+ border:1px solid var(--line);border-radius:11px;box-shadow:0 10px 34px #10162021;
+}
+#theme-options[hidden]{display:none}
+#theme-title{font:500 13px/1.3 var(--face);margin:7px 10px;color:var(--muted);text-align:start}
+#theme-options button{
+ width:100%;padding:8px 10px;gap:10px;text-align:start;font:450 15px/1.28 var(--face);
+ overflow-wrap:anywhere;justify-content:flex-start;
+}
+#theme-options button svg{width:22px;height:22px}
+#theme-options .tick{margin-inline-start:auto;visibility:hidden;width:19px}
+#theme-options button[aria-checked=true] .tick{visibility:visible}
+#theme-options button[aria-checked=true]{font-weight:600;color:var(--reader-blue)}
+#theme-options button[aria-checked=true],#theme-trigger[aria-expanded=true]{background:var(--wash);color:var(--reader-blue)}
+#theme-picker button:focus-visible{outline:2px solid var(--focus);outline-offset:1px}
+@media(hover:hover){#theme-picker button:hover{background:var(--wash);color:var(--reader-blue)}}
+@media(max-width:355px){
+ body.studio .header-actions{gap:0}
+ body.studio .header{gap:3px}
+ body.studio .header #language-open:before{display:none}
+}
+@media(max-width:290px){
+ body.studio .header .header-actions :is(#theme-trigger,#reader-menu-trigger,#language-open){width:42px;min-width:42px;padding-inline:1px}
+}
+@media(max-width:271px){
+ body.studio .header{flex-wrap:wrap;row-gap:0}
+ body.studio .header .header-actions{margin-inline:0 0;justify-content:space-between;width:100%}
+}
+@media(forced-colors:active){
+ #theme-picker button:focus-visible{outline-color:Highlight}
+ #theme-picker button[aria-checked=true]{color:LinkText}
+}

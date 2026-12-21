@@ -1,0 +1,11 @@
+{
+  "extensionName": {
+    "message": "beforeword — BETA"
+  },
+  "extensionDescription": {
+    "message": "Kutipan persis dari sumber berdampingan dengan penjelasan tambahan. Kata tidak menjadi apa yang dinamainya."
+  },
+  "actionTitle": {
+    "message": "Buka teks yang dipilih di beforeword"
+  }
+}

@@ -56,6 +56,8 @@ function parseAnswerInput(raw, personal = false) {
   const allowed = ['text', 'language', 'history', 'requestId', ...(personal ? ['provider', 'model', 'apiKey'] : ['trialVersion'])];
   if (!value || typeof value !== 'object' || Array.isArray(value) || Object.keys(value).some(key => !allowed.includes(key)) ||
       !UUID.test(value.requestId) || (!personal && value.trialVersion !== 2)) fail('INVALID_INPUT');
+  // The homepage routes still offer precisely the two published languages.
+  if (!['en', 'ru'].includes(value.language)) fail('INVALID_LANGUAGE');
   try { Core.validateInput({ text: value.text, language: value.language }); }
   catch (error) { fail(['INPUT_TOO_LONG', 'EMPTY_INPUT', 'INVALID_LANGUAGE'].includes(error.code) ? error.code : 'INVALID_INPUT'); }
   const history = Object.hasOwn(value, 'history') ? value.history : [];

@@ -15,17 +15,96 @@
   const ROOTS = 'html,body,main,article,section';
   let stopped = false;
   let host;
-  let button;
+  let button,actionMark;
   let outline;
   let hoverTimer;
   let leaveTimer;
+  let positionFrame = null;
+  let pendingCapture = null;
   let candidateObserver;
   let pendingCandidate = null;
   let pointerPosition = null;
   let current = null;
   let dismissedSelection = null;
   let dismissedCandidate = null;
-  let language = 'en';
+  // Local UI strings never enter a quote, an excerpt or a model request.
+  // Order: open, description, reading links, remove, note, title, close, details.
+  const widgetCopy = {
+    "en": ["Open writing in beforeword", "Bring the exact text into the panel. Sending it to a model is a separate action.", "Reading links", "Remove beforeword highlight", "Open beforeword note {n}", "AI note", "Close note", "Details in panel"],
+    "ru": ["Открыть запись в beforeword", "Перенести точный текст в панель. Отправка модели — отдельной кнопкой.", "Пункты разбора", "Снять подсветку beforeword", "Открыть пометку {n} beforeword", "Пометка ИИ", "Закрыть пометку", "Подробнее в панели"],
+    "es": ["Abrir el texto en beforeword", "Copiar el texto exacto al panel. Enviarlo a un modelo es una acción aparte.", "Enlaces del análisis", "Quitar el resaltado de beforeword", "Abrir la nota {n} de beforeword", "Nota de IA", "Cerrar nota", "Ver detalles en el panel"],
+    "fr": ["Ouvrir le texte dans beforeword", "Copier le texte à l’identique dans le panneau. L’envoi à un modèle se fait séparément.", "Liens de l’analyse", "Retirer le surlignage de beforeword", "Ouvrir la note {n} de beforeword", "Note de l’IA", "Fermer la note", "Détails dans le panneau"],
+    "de": ["Text in beforeword öffnen", "Den Text unverändert in die Seitenleiste übernehmen. Das Senden an ein Modell ist ein eigener Schritt.", "Links zur Analyse", "Markierung von beforeword entfernen", "Notiz {n} von beforeword öffnen", "KI-Notiz", "Notiz schließen", "Details in der Seitenleiste"],
+    "it": ["Apri il testo in beforeword", "Copia il testo originale nel pannello. L’invio a un modello è un’azione separata.", "Collegamenti all’analisi", "Rimuovi l’evidenziazione di beforeword", "Apri la nota {n} di beforeword", "Nota dell’IA", "Chiudi la nota", "Dettagli nel pannello"],
+    "pt": ["Abrir o texto no beforeword", "Copiar o texto sem alterações para o painel. O envio a um modelo é uma ação separada.", "Links da análise", "Remover o destaque do beforeword", "Abrir a nota {n} do beforeword", "Nota da IA", "Fechar nota", "Ver detalhes no painel"],
+    "uk": ["Відкрити текст у beforeword", "Перенести текст на панель без змін. Надсилання моделі є окремою дією.", "Пункти розбору", "Прибрати підсвічування beforeword", "Відкрити примітку {n} у beforeword", "Примітка ШІ", "Закрити примітку", "Докладніше на панелі"],
+    "pl": ["Otwórz tekst w beforeword", "Przenieś tekst bez zmian do panelu. Wysłanie go do modelu to osobna czynność.", "Odnośniki do analizy", "Usuń wyróżnienie beforeword", "Otwórz uwagę {n} w beforeword", "Uwaga AI", "Zamknij uwagę", "Szczegóły w panelu"],
+    "tr": ["Metni beforeword ile aç", "Metni değiştirmeden panele aktar. Bir modele göndermek ayrı bir işlemdir.", "İnceleme bağlantıları", "beforeword vurgusunu kaldır", "{n} numaralı beforeword notunu aç", "Yapay zekâ notu", "Notu kapat", "Ayrıntıları panelde göster"],
+    "th": ["เปิดข้อความใน beforeword", "นำข้อความต้นฉบับไปไว้ในแผง การส่งให้โมเดลเป็นอีกขั้นตอนหนึ่ง", "ลิงก์ไปยังบทวิเคราะห์", "นำไฮไลต์ของ beforeword ออก", "เปิดหมายเหตุที่ {n} ของ beforeword", "หมายเหตุจาก AI", "ปิดหมายเหตุ", "ดูรายละเอียดในแผง"],
+    "ar": ["فتح النص في beforeword", "نقل النص كما هو إلى اللوحة. إرساله إلى نموذج خطوة منفصلة.", "روابط التحليل", "إزالة تمييز beforeword", "فتح ملاحظة beforeword رقم {n}", "ملاحظة من الذكاء الاصطناعي", "إغلاق الملاحظة", "التفاصيل في اللوحة"],
+    "he": ["פתיחת הטקסט ב־beforeword", "העברת הטקסט ללוח הצד ללא שינויים. השליחה למודל היא פעולה נפרדת.", "קישורים לניתוח", "הסרת ההדגשה של beforeword", "פתיחת הערה {n} של beforeword", "הערת בינה מלאכותית", "סגירת ההערה", "פרטים בלוח הצד"],
+    "zh-Hans": ["在 beforeword 中打开文本", "将原文复制到侧边栏。发送给模型需要另行操作。", "分析链接", "移除 beforeword 高亮标记", "打开 beforeword 的第 {n} 条批注", "AI 批注", "关闭批注", "在侧边栏查看详情"],
+    "zh-Hant": ["在 beforeword 中開啟文字", "將原文複製到側邊欄。傳送給模型需要另行操作。", "分析連結", "移除 beforeword 的醒目標示", "開啟 beforeword 的第 {n} 則註解", "AI 註解", "關閉註解", "在側邊欄查看詳細資訊"],
+    "ja": ["beforeword でテキストを開く", "原文をそのままパネルにコピーします。モデルへの送信には別の操作が必要です。", "分析へのリンク", "beforeword のハイライトを解除", "beforeword の注釈 {n} を開く", "AI による注釈", "注釈を閉じる", "パネルで詳細を表示"],
+    "ko": ["beforeword에서 텍스트 열기", "원문을 그대로 패널로 복사합니다. 모델에 보내려면 별도의 작업이 필요합니다.", "분석 링크", "beforeword 강조 표시 삭제", "beforeword 메모 {n} 열기", "AI 메모", "메모 닫기", "패널에서 자세히 보기"],
+    "hi": ["टेक्स्ट को beforeword में खोलें", "मूल टेक्स्ट को बिना बदलाव के पैनल में लाएँ। इसे मॉडल को भेजना एक अलग चरण है।", "विश्लेषण के लिंक", "beforeword का हाइलाइट हटाएँ", "beforeword का नोट {n} खोलें", "एआई का नोट", "नोट बंद करें", "पैनल में विवरण देखें"],
+  };
+  function languageTag(value) {
+    if (typeof value !== 'string' || !value || value.length > 128) return null;
+    try {
+      const [tag] = Intl.getCanonicalLocales(value);
+      return tag && tag !== 'auto' ? tag : null;
+    } catch { return null; }
+  }
+  function widgetLanguage(value) {
+    const locale = new Intl.Locale(languageTag(value) || 'en');
+    if (locale.language === 'zh') {
+      const traditional = locale.script ? locale.script === 'Hant' : ['TW','HK','MO'].includes(locale.region);
+      return traditional ? 'zh-Hant' : 'zh-Hans';
+    }
+    return Object.hasOwn(widgetCopy,locale.language) ? locale.language : 'en';
+  }
+  let language = 'en', description;
+  const label = key => widgetCopy[language][key];
+  const uiDirection = () => language === 'ar' || language === 'he' ? 'rtl' : 'ltr';
+  function updateLabels() {
+    if (button && description) {
+      button.lang = description.lang = language;
+      button.dir = description.dir = uiDirection();
+      button.title = label(0);
+      button.setAttribute('aria-label',label(0));
+      description.textContent = label(1);
+    }
+    if (anchorNotes) {
+      anchorNotes.lang = language;
+      anchorNotes.dir = uiDirection();
+      anchorNotes.setAttribute('aria-label','beforeword · ' + label(2));
+    }
+    if (anchorPopup && popupTitle && popupText && popupClose && popupDetails) {
+      anchorPopup.lang = language;
+      anchorPopup.dir = uiDirection();
+      popupTitle.textContent = 'beforeword · ' + label(5);
+      popupText.lang = sourceAnchor?.language || language;
+      popupText.setAttribute('dir','auto');
+      popupClose.title = label(6);
+      popupClose.setAttribute('aria-label',label(6));
+      popupDetails.textContent = label(7);
+    }
+  }
+  let refreshId = 0;
+  async function refreshWidgetLanguage(event) {
+    if (!event.isTrusted || stopped) return;
+    const id = ++refreshId;
+    try {
+      const reply = await chrome.runtime.sendMessage({type:'bw:widget-ready'});
+      if (id !== refreshId || stopped || !reply?.ok) return;
+      const next = widgetLanguage(reply.language);
+      if (next === language) return;
+      language = next;
+      updateLabels();
+      if (sourceAnchor) scheduleAnchorRender();
+    } catch {}
+  }
   let sourceAnchor = null;
   let anchorHost = null;
   let anchorLayer = null;
@@ -51,13 +130,17 @@
     hoverTimer = leaveTimer = undefined;
   }
   function hide() {
+    actionMark?.hide();
     current = null;
     if (host) host.style.setProperty('display', 'none', 'important');
   }
   function stop() {
     if (stopped) return;
     stopped = true;
+    actionMark?.dispose();actionMark=null;
     clearTimers();
+    if (positionFrame !== null) cancelAnimationFrame(positionFrame);
+    positionFrame = pendingCapture = null;
     candidateObserver?.disconnect();
     clearAnchor();
     for (const remove of listeners.splice(0)) remove();
@@ -68,6 +151,12 @@
   }
   globalThis[guard] = { stop };
   function onMessage(message, sender, respond) {
+    if (message?.type === 'bw:anchor-release') {
+      if (sender?.id !== chrome.runtime.id || sender?.tab) return;
+      if (sourceAnchor && sourceAnchor.id === message.id) clearAnchor();
+      respond?.({ok:true});
+      return;
+    }
     if (['bw:anchor-status','bw:anchor-report','bw:anchor-focus','bw:anchor-clear'].includes(message?.type)) {
       if (sender?.id !== chrome.runtime.id || sender?.tab) return;
       respond?.(handleAnchorMessage(message));
@@ -119,7 +208,8 @@
     if (excluded(selection.anchorNode) || excluded(selection.focusNode)) return null;
     const anchor = elementOf(selection.anchorNode);
     const focus = elementOf(selection.focusNode);
-    if (!anchor || !focus || !visible(anchor) || !visible(focus)) return null;
+    const styles = new Map();
+    if (!anchor || !focus || !visible(anchor, styles) || !visible(focus, styles)) return null;
     let examined = 0;
     for (let i = 0; i < selection.rangeCount; i += 1) {
       const range = selection.getRangeAt(i);
@@ -141,17 +231,27 @@
         if (++examined > MAX_NODES) return null;
         if (range.intersectsNode(node)) {
           const element = elementOf(node);
-          if (excluded(element) || (node.nodeType === Node.TEXT_NODE && !visible(element))) return null;
+          if (excluded(element) || (node.nodeType === Node.TEXT_NODE && !visible(element, styles))) return null;
         } else break;
         node = walker.nextNode();
       }
     }
     const text = selection.toString();
     if (!/\S/u.test(text) || text.length > MAX_CHARS) return null;
-    const rects = selection.getRangeAt(selection.rangeCount - 1).getClientRects();
-    const rect = rects[rects.length - 1];
-    if (!rect || rect.width <= 0 || rect.height <= 0) return null;
-    return { kind: 'selection', text, rect, anchor: selection.anchorNode, focus: selection.focusNode,
+    // DOM order stays the same when the user drags backwards. Start at the
+    // moving end and skip empty line breaks and fragments outside the viewport.
+    const first = selection.getRangeAt(0);
+    const backwards = selection.focusNode === first.startContainer && selection.focusOffset === first.startOffset;
+    const range = backwards ? first : selection.getRangeAt(selection.rangeCount - 1);
+    const rects = range.getClientRects();
+    let rect;
+    for (let i = 0; i < rects.length; i++) {
+      const part = rects[backwards ? i : rects.length - 1 - i];
+      if (part.width > 0 && part.height > 0 && part.bottom > 0 && part.top < innerHeight &&
+          part.right > 0 && part.left < innerWidth) { rect = part; break; }
+    }
+    if (!rect) return null;
+    return { kind: 'selection', text, rect, backwards, direction: styles.get(focus)?.direction, anchor: selection.anchorNode, focus: selection.focusNode,
       anchorOffset: selection.anchorOffset, focusOffset: selection.focusOffset };
   }
   function hasSelection() {
@@ -166,7 +266,8 @@
     return candidate;
   }
   function blockSnapshot(candidate) {
-    if (!candidate?.isConnected || excluded(candidate) || !visible(candidate) || focusedEditor()) return null;
+    const styles = new Map();
+    if (!candidate?.isConnected || excluded(candidate) || !visible(candidate, styles) || focusedEditor()) return null;
     const rect = candidate.getBoundingClientRect();
     if (rect.width < 12 || rect.height < 12 || rect.width > innerWidth ||
         rect.height > Math.min(720, innerHeight * 0.85) || rect.top < 0 || rect.bottom > innerHeight ||
@@ -177,17 +278,18 @@
     while (node) {
       if (++count > MAX_NODES) return null;
       if (node.nodeType === Node.ELEMENT_NODE &&
-          (excluded(node) || node.matches('button,summary,[role="button"],[role="menuitem"]') || !visible(node) || node.shadowRoot)) return null;
+          (excluded(node) || node.matches('button,summary,[role="button"],[role="menuitem"]') || !visible(node, styles) || node.shadowRoot)) return null;
       if (node !== candidate && node.nodeType === Node.ELEMENT_NODE && node.matches(BLOCKS) && !node.matches('code')) return null;
       node = walker.nextNode();
     }
     // innerText is read once, from this bounded visible candidate only.
     const text = candidate.innerText;
     if (typeof text !== 'string' || !/\S/u.test(text) || text.length > MAX_CHARS) return null;
-    return { kind: 'hover', text, rect, candidate };
+    return { kind: 'hover', text, rect, candidate, direction:styles.get(candidate)?.direction };
   }
-  function createBrandWordmark() {
-    const tree = ["svg",{"viewBox":"0 -94 525.000000 113","aria-hidden":"true","focusable":"false"},[["g",{},[["g",{"transform":"translate(0 -88.25) scale(1.875)"},[["g",{"fill":"none","stroke":"currentColor","stroke-linecap":"round","stroke-linejoin":"round","stroke-width":"1.9"},[["path",{"d":"M10 7 L12 18 L9 31 L11 45 M11 30 L18 24 L25 26 L30 33 L27 41 L19 46 L12 42"},[]],["path",{"d":"M38 34 L48 33 L55 29 L51 23 L44 25 L37 32 L37 39 L43 45 L51 44 L58 39"},[]],["path",{"d":"M64 51 L67 39 L65 28 L70 13 L76 7 L81 11 M60 29 L69 26 L78 28"},[]],["path",{"d":"M89 23 L81 25 L78 33 L81 42 L90 47 L98 40 L101 31 L96 24 L91 23"},[]],["path",{"d":"M109 45 L112 35 L110 25 M112 34 L119 25 L124 25 L129 29"},[]],["path",{"d":"M134 35 L143 34 L151 29 L147 23 L140 25 L134 31 L132 39 L140 45 L149 43 L155 38"},[]]]]]],["g",{"fill":"currentColor","stroke":"none"},[["path",{"d":"M171.50106805004577 0 25.001525785779677 530H153.9973680631838L245.62405595278915 159.9937061773126L360.1264971751136 530H470.8730069881617L592.0008391996403 159.9937061773126L686.0017928070218 530H804.9982835346516L658.4987412703855 0H537.2523840359154L413.24982837092665 380.0032422511281L292.74742528451594 0Z","transform":"translate(296.500000 0.000000) scale(0.100000000 -0.100000000)"},[]],["path",{"d":"M300 -11.374876032088089Q227.24998091458164 -11.374876032088089 167.56269547711557 18.500305157155935Q107.87541003964948 48.37548634639996 72.7505912288935 109.062924362444Q37.62577241813752 169.75036237848803 37.62577241813752 260V280Q37.62577241813752 365.24963762151197 72.7505912288935 423.687151926845Q107.87541003964948 482.124666232178 167.56269547711557 511.74977113213305Q227.24998091458164 541.3748760320881 300 541.3748760320881Q373.25017166399635 541.3748760320881 432.68738081217344 511.74977113213305Q492.12458996035053 482.124666232178 527.2494087711065 423.687151926845Q562.3742275818624 365.24963762151197 562.3742275818624 280V260Q562.3742275818624 170.7500572213321 527.2494087711065 110.06261920528806Q492.12458996035053 49.375181189244024 432.68738081217344 19.000152578577968Q373.25017166399635 -11.374876032088089 300 -11.374876032088089ZM300 92.62253016700946Q337.8750667465798 92.62253016700946 369.5633057914274 110.4350921509654Q401.25154483627506 128.24765413492136 420.43963130254474 165.43558802261305Q439.62771776881436 202.62352191030476 439.62771776881436 260V280Q439.62771776881436 332.8763255111173 420.43963130254474 367.75184999343094Q401.25154483627506 402.62737447574466 369.5633057914274 420.0024221543676Q337.8750667465798 437.3774698329905 300 437.3774698329905Q262.24990464275413 437.3774698329905 230.49917990323954 420.0024221543676Q198.74845516372494 402.62737447574466 179.5603686974553 367.75184999343094Q160.37228223118564 332.8763255111173 160.37228223118564 280V260Q160.37228223118564 202.12367448888273 179.5603686974553 165.18566431190203Q198.74845516372494 128.24765413492136 230.49917990323954 110.4350921509654Q262.24990464275413 92.62253016700946 300 92.62253016700946Z","transform":"translate(373.500000 0.000000) scale(0.100000000 -0.100000000)"},[]],["path",{"d":"M65.25154483627504 0V530H176.74845516372494V445.748150006569Q187.37357913163686 471.2489510353726 206.81111250492677 492.49935154977436Q226.24864587821665 513.7497520641762 254.4987412354625 527.5623140481321Q282.74883659270836 541.3748760320881 317.49923710711016 541.3748760320881Q339.3751430533303 541.3748760320881 352.37499047475234 539.3748760320881Q365.37483789617437 537.3748760320881 370 535.7497520641762V427.00259380090245Q356.498970085868 431.5027463794804 341.68673232702486 434.44010810623547Q326.87449456818166 437.3774698329905 304.1253146824036 437.3774698329905Q262.4999236932495 437.3774698329905 236.2493515323129 419.1895740812126Q209.99877937137626 401.00167832943464 197.99841701034973 371.87623013640996Q185.99805464932317 342.7507819433852 185.99805464932317 309.50015257857797V0Z","transform":"translate(428.500000 0.000000) scale(0.100000000 -0.100000000)"},[]],["path",{"d":"M262.1255817036458 -11.374876032088089Q193.8759822180476 -11.374876032088089 143.43846791271457 18.62512396791191Q93.00095360738155 48.62512396791191 65.31336301275954 109.06263827324494Q37.62577241813752 169.50015257857797 37.62577241813752 260V280Q37.62577241813752 365.3748760320881 65.18841069138246 423.3748760320881Q92.7510489646274 481.3748760320881 143.6259249967155 511.3748760320881Q194.50080102880358 541.3748760320881 261.25055309297977 541.3748760320881Q318.7513541217833 541.3748760320881 361.25169741485297 516.2492943284423Q403.7520407079227 491.12371262479644 429.00194535067686 450.748150006569V700H549.748455163725V0H437.251849993431V83.37682138276493Q418.50205979334106 45.25116340729163 372.81368723787233 16.93814368760177Q327.1253146824036 -11.374876032088089 262.1255817036458 -11.374876032088089ZM289.9996567069303 92.37258738834157Q329.62455178951376 92.37258738834157 360.81263825578344 108.12285439212226Q392.0007247220531 123.87312139590296 410.501335036365 156.49841701034973Q429.00194535067686 189.12371262479647 429.00194535067686 237.37422758186247V303.0009536073816Q429.00194535067686 348.1261920179577 410.251411325654 377.6265353110274Q391.5008773006311 407.12687860409704 359.62535281831737 422.37714560787776Q327.74982833600365 437.62741261165843 289.9996567069303 437.62741261165843Q231.37331211039466 437.62741261165843 195.9977494921672 398.50192628272Q160.62218687393977 359.3764399537815 160.62218687393977 280V260Q160.62218687393977 175.24895103537258 197.1227018135443 133.81076921185706Q233.62321675314882 92.37258738834157 289.9996567069303 92.37258738834157Z","transform":"translate(461.500000 0.000000) scale(0.100000000 -0.100000000)"},[]]]]]]]];
+  function createBrandIcon() {
+    // beforeword. Ы from the handwritten b and the right stroke of w. Keep SVG local to the closed shadow tree.
+    const tree = ["svg",{"viewBox":"0 0 144 144","width":"48","height":"48","aria-hidden":"true","focusable":"false"},[["rect",{"x":".7","y":".7","width":"142.6","height":"142.6","rx":"24","fill":"#f9f7f0","stroke":"#413a29","stroke-opacity":".14","stroke-width":"1.4"},[]],["g",{"transform":"translate(13 17)"},[["path",{"class":"bw-before","pathLength":"1","d":"M4 4.1 C4.8 9.8 6 16.4 6.3 22.1 C6.6 28.6 8.3 37.8 8.8 43.7 C9.6 53.9 11.7 58.4 11.7 64.2 C11.9 71.8 14.3 75.1 12.6 84.7 C11.8 91.1 13 98.4 13.4 100.9 C12.6 93.7 13.1 81.3 15.3 74.3 C17.5 64.7 26.7 54.1 38.5 56 C50.8 57.2 60.8 67.6 55.5 81 C51.1 91.4 40.7 101.1 32.2 103.7 C25.6 105.6 18 104.1 14.4 98.6","stroke":"#253b8a","stroke-width":"8.4","stroke-linecap":"round","stroke-linejoin":"round","fill":"none"},[]],["path",{"class":"bw-word","d":"M93.891 36H111.212L91.944 105H76Z","fill":"#25241f"},[]]]]]];
     function create([tag, attributes, children]) {
       const element = document.createElementNS('http://www.w3.org/2000/svg', tag);
       for (const [name, value] of Object.entries(attributes)) element.setAttribute(name, value);
@@ -196,13 +298,70 @@
     }
     return create(tree);
   }
+  // MARK_START
+// Reveal once per appearance, never while tracking a moving selection.
+// The static drawing is the default. No timers, idle loops or input delays.
+function buttonMark(svg) {
+  const pen=svg.querySelector('.bw-before'),type=svg.querySelector('.bw-word');
+  const reduce=globalThis.matchMedia?.('(prefers-reduced-motion: reduce)');
+  let shown=false,disposed=false,last=-Infinity,active=[];
+  function finish(){ for (const anim of active) anim.cancel();active=[]; }
+  function visibility(){ if(document.hidden)finish(); }
+  function hide(){ shown=false;finish(); }
+  document.addEventListener('visibilitychange',visibility);
+  reduce?.addEventListener?.('change',finish);
+  function show(){
+    if(disposed||shown)return;
+    shown=true;
+    if(document.hidden||reduce?.matches||!pen?.animate||!type?.animate)return;
+    const now=performance.now();
+    if(now-last<4000)return;
+    last=now;
+    try {
+      active.push(pen.animate([
+        {strokeDasharray:'1 1',strokeDashoffset:'0.94',offset:0},
+        {strokeDasharray:'1 1',strokeDashoffset:'0.59',offset:.33},
+        {strokeDasharray:'1 1',strokeDashoffset:'0.52',offset:.48},
+        {strokeDasharray:'1 1',strokeDashoffset:'0',offset:1}
+      ],{duration:245,easing:'cubic-bezier(.23,.04,.24,1)'}));
+      active.push(type.animate([
+        {clipPath:'inset(100% 0 0 0) fill-box',opacity:0},
+        {clipPath:'inset(0 0 0 0) fill-box',opacity:1}
+      ],{delay:245,duration:105,easing:'cubic-bezier(.22,.62,.34,1)',fill:'backwards'}));
+    } catch {finish();}
+  }
+  return {show,hide,dispose(){
+    hide();disposed=true;
+    document.removeEventListener('visibilitychange',visibility);
+    reduce?.removeEventListener?.('change',finish);
+  }};
+}
+  // MARK_END
+  function placeAction(rect,width,height,rtl,backwards=false,selection=false) {
+    const preferLeft=Boolean(rtl)!==backwards;
+    const {left,right,top,bottom}=rect;
+    const edge=8,size=44,gap=8;
+    const fit=(v,limit)=>Math.max(edge,Math.min(limit-size-edge,v));
+    const onRight=right+gap+size<=width-edge,onLeft=left-gap-size>=edge;
+    const midX=(Math.max(0,left)+Math.min(width,right))/2;
+    const midY=(Math.max(0,top)+Math.min(height,bottom))/2;
+    let x,y;
+    if (onLeft||onRight) {
+      x=onLeft&&(!onRight||preferLeft)?left-size-gap:right+gap;
+      y=fit(Math.min(midY,top+22)-size/2,height);
+    } else {
+      x=fit((selection?(preferLeft?left:right):midX)-size/2,width);
+      const below=bottom+gap+size<=height-edge;
+      y=fit(below?bottom+gap:top-gap-size,height);
+    }
+    return {x,y};
+  }
   function position(snapshot) {
-    if (snapshot.rect.bottom < 0 || snapshot.rect.top > innerHeight) { hide(); return; }
-    const padding = 8;
-    const x = Math.max(padding, Math.min(innerWidth - 94 - padding, snapshot.rect.right + 8));
-    const y = Math.max(padding, Math.min(innerHeight - 44 - padding, snapshot.rect.top - 4));
-    button.style.left = `${x}px`;
-    button.style.top = `${y}px`;
+    const rect=snapshot.rect;
+    if (rect.bottom<=0||rect.top>=innerHeight||rect.right<=0||rect.left>=innerWidth) {hide();return}
+    const {x,y}=placeAction(rect,innerWidth,innerHeight,(snapshot.direction||uiDirection())==='rtl',snapshot.backwards,snapshot.kind==='selection');
+    button.style.left=x+'px';button.style.top=y+'px';
+    actionMark?.show();
     if (snapshot.kind === 'hover') {
       outline.style.display = 'block';
       outline.style.left = `${snapshot.rect.left - 3}px`;
@@ -268,24 +427,50 @@
   }
   function pointerMove(event) {
     if (!event.isTrusted || stopped || !host) return;
-    if (event.composedPath().includes(host) || event.composedPath().includes(anchorHost)) { clearTimeout(leaveTimer); return; }
+    if (event.composedPath().includes(host)) {
+      // The gap may have disconnected the observer, or another paragraph may
+      // be waiting to replace the action under the pointer.
+      clearTimers();
+      if (current?.kind === 'hover' && pendingCandidate !== current.candidate) {
+        pendingCandidate = current.candidate;
+        observeCandidate(pendingCandidate);
+      }
+      return;
+    }
     pointerPosition = { x: event.clientX, y: event.clientY };
-    if (event.buttons || hasSelection()) { clearTimeout(hoverTimer); return; }
+    if (event.buttons || hasSelection()) {
+      clearTimers();
+      candidateObserver?.disconnect();
+      pendingCandidate = null;
+      if (current?.kind === 'hover') hide();
+      return;
+    }
     const candidate = proposedCandidate(event.target);
-    if (candidate === pendingCandidate) return;
+    if (candidate && candidate === pendingCandidate) return;
+    if (!candidate && !pendingCandidate && !dismissedCandidate && (!current || leaveTimer !== undefined)) return;
     clearTimers();
     candidateObserver?.disconnect();
     pendingCandidate = candidate;
     if (candidate !== dismissedCandidate) dismissedCandidate = null;
     if (!candidate) {
+      if (current?.kind !== 'hover') return;
       if (excluded(event.target) || elementOf(event.target)?.closest(CONTROLS)) hide();
-      else leaveTimer = setTimeout(() => { if (document.activeElement !== host) hide(); }, HOVER_MS);
+      else leaveTimer = setTimeout(() => {
+        leaveTimer = undefined;
+        if (current?.kind === 'hover' && document.activeElement !== host) hide();
+      }, HOVER_MS);
       return;
     }
     if (candidate === dismissedCandidate) return;
-    if (current?.candidate === candidate) return;
     observeCandidate(candidate);
-    scheduleProposal(candidate);
+    if (current?.candidate !== candidate) scheduleProposal(candidate);
+  }
+  function pointerOut(event) {
+    if (!event.isTrusted || event.relatedTarget !== null) return;
+    pointerPosition = pendingCandidate = dismissedCandidate = null;
+    clearTimers();
+    candidateObserver?.disconnect();
+    if (current?.kind === 'hover' && document.activeElement !== host) hide();
   }
   function escape(event) {
     if (!event.isTrusted) return;
@@ -298,6 +483,7 @@
       return;
     }
     if (event.key !== 'Escape') return;
+    pendingCapture = null;
     if (current?.kind === 'selection') dismissedSelection = current;
     if (current?.kind === 'hover') dismissedCandidate = current.candidate;
     clearTimers();
@@ -306,6 +492,12 @@
   }
   function reposition() {
     scheduleAnchorRender();
+    if (positionFrame !== null || stopped) return;
+    positionFrame = requestAnimationFrame(updatePosition);
+  }
+  function updatePosition() {
+    positionFrame = null;
+    if (stopped) return;
     clearTimers();
     candidateObserver?.disconnect();
     pendingCandidate = null;
@@ -508,8 +700,7 @@
   function openPopup(item, moveFocus = true) {
     if (!anchorIntact() || !anchorPopup || typeof item.note !== 'string' || !item.note.trim()) return false;
     sourceAnchor.popupIndex = item.index;
-    const ru = (sourceAnchor.language || language) === 'ru';
-    popupTitle.textContent = ru ? 'beforeword · пометка ИИ' : 'beforeword · AI note';
+    updateLabels();
     // Model text is always an inert text node inside a separate shadow surface.
     // It is neither inserted into the original writing nor parsed as markup.
     popupText.replaceChildren();
@@ -518,9 +709,6 @@
         const strong = document.createElement('strong'); strong.textContent = part.slice(2, -2); popupText.append(strong);
       } else popupText.append(document.createTextNode(part));
     }
-    popupClose.setAttribute('aria-label',ru ? 'Закрыть пометку' : 'Close note');
-    popupDetails.textContent = ru ? 'Подробнее в панели' : 'Details in panel';
-    anchorPopup.lang = ru ? 'ru' : 'en';
     renderPopup();
     if (moveFocus && !anchorPopup.hidden) popupClose.focus?.({preventScroll:true});
     return !anchorPopup.hidden;
@@ -595,9 +783,8 @@
         else anchorNotes.insertBefore(note,a.notes.get(-1) || null);
       }
       note.hidden = !placement;
-      const label = item.index < 0 ? (language === 'ru' ? 'Снять подсветку beforeword' : 'Remove beforeword highlight') :
-        (a.language || language) === 'ru' ? `Открыть пометку ${item.index + 1} beforeword` : `Open beforeword note ${item.index + 1}`;
-      note.setAttribute('aria-label',label); note.title = label;
+      const noteLabel = item.index < 0 ? label(3) : label(4).replace('{n}', String(item.index + 1));
+      note.setAttribute('aria-label',noteLabel); note.title = noteLabel;
       note.setAttribute('aria-pressed',String(a.focusIndex === item.index));
       if (item.index >= 0 && item.note) { note.setAttribute('aria-haspopup','dialog'); note.setAttribute('aria-controls','beforeword-page-note'); }
     }
@@ -690,10 +877,9 @@
       anchorLayer = document.createElement('div');
       anchorPaint = document.createElement('div'); anchorNotes = document.createElement('div');
       anchorNotes.className = 'rail'; anchorNotes.setAttribute('role','group');
-      anchorNotes.setAttribute('aria-label',language === 'ru' ? 'beforeword · пункты разбора' : 'beforeword · reading links');
       anchorLayer.append(anchorPaint,anchorNotes);
       const popupStyle = document.createElement('style');
-      popupStyle.textContent = '.popup{position:fixed;z-index:1;box-sizing:border-box;overflow:auto;overscroll-behavior:contain;padding:14px 16px 10px;border:1px solid #948b75;border-radius:12px;background:#f5f1e8;color:#181815;box-shadow:0 5px 24px #0003;pointer-events:auto;font:16px/1.5 system-ui,sans-serif;text-align:start;overflow-wrap:anywhere}.popup[hidden]{display:none}.popup-head{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:-6px -8px 2px 0}.popup-title{font-size:12px;font-weight:600;color:#655a45}.popup-close,.popup-details{all:initial;box-sizing:border-box;font:14px/1.4 system-ui,sans-serif;color:inherit;cursor:pointer;touch-action:manipulation;min-height:44px}.popup-close{display:flex;align-items:center;justify-content:center;min-width:44px;border-radius:8px;font-size:22px}.popup-details{display:block;margin-top:6px;text-decoration:underline;text-underline-offset:3px}.popup-close:hover,.popup-details:hover{background:#e6dcc5}.popup-close:focus-visible,.popup-details:focus-visible{outline:3px solid #73664c;outline-offset:1px}.popup-text{margin:0;white-space:pre-wrap}@media(prefers-color-scheme:dark){.popup{background:#20211d;color:#f2f1e9;border-color:#827b68}.popup-title{color:#c9c1ad}.popup-close:hover,.popup-details:hover{background:#34352e}}@media(forced-colors:active){.popup{background:Canvas;color:CanvasText;border-color:CanvasText;box-shadow:none}.popup-title{color:CanvasText}.popup-close:focus-visible,.popup-details:focus-visible{outline-color:Highlight}}';
+      popupStyle.textContent = '.popup{position:fixed;z-index:1;box-sizing:border-box;overflow:auto;overscroll-behavior:contain;padding:14px 16px 10px;border:1px solid #948b75;border-radius:12px;background:#f5f1e8;color:#181815;box-shadow:0 5px 24px #0003;pointer-events:auto;font:16px/1.5 system-ui,sans-serif;text-align:start;overflow-wrap:anywhere}.popup[hidden]{display:none}.popup-head{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-block:-6px 2px;margin-inline:0 -8px}.popup-title{font-size:12px;font-weight:600;color:#655a45}.popup-close,.popup-details{all:initial;box-sizing:border-box;font:14px/1.4 system-ui,sans-serif;color:inherit;cursor:pointer;touch-action:manipulation;min-height:44px}.popup-close{display:flex;align-items:center;justify-content:center;min-width:44px;border-radius:8px;font-size:22px}.popup-details{display:block;max-width:100%;overflow-wrap:anywhere;text-align:start;margin-top:6px;text-decoration:underline;text-underline-offset:3px}.popup-close:hover,.popup-details:hover{background:#e6dcc5}.popup-close:focus-visible,.popup-details:focus-visible{outline:3px solid #73664c;outline-offset:1px}.popup-text{margin:0;white-space:pre-wrap}@media(prefers-color-scheme:dark){.popup{background:#20211d;color:#f2f1e9;border-color:#827b68}.popup-title{color:#c9c1ad}.popup-close:hover,.popup-details:hover{background:#34352e}}@media(forced-colors:active){.popup{background:Canvas;color:CanvasText;border-color:CanvasText;box-shadow:none}.popup-title{color:CanvasText}.popup-close:focus-visible,.popup-details:focus-visible{outline-color:Highlight}}';
       anchorPopup = document.createElement('div'); anchorPopup.id = 'beforeword-page-note'; anchorPopup.className = 'popup'; anchorPopup.hidden = true;
       anchorPopup.setAttribute('role','dialog'); anchorPopup.setAttribute('aria-modal','false'); anchorPopup.setAttribute('aria-labelledby','beforeword-page-note-title');
       const popupHead = document.createElement('div'); popupHead.className = 'popup-head';
@@ -708,6 +894,7 @@
         if (Number.isInteger(index)) anchorEvent('anchored',index);
       });
       popupHead.append(popupTitle,popupClose); anchorPopup.append(popupHead,popupText,popupDetails); anchorLayer.append(anchorPopup);
+      updateLabels();
       shadow.append(popupStyle);
       shadow.append(style,anchorLayer); document.documentElement.append(anchorHost);
       anchorObserver = new MutationObserver(records => {
@@ -733,27 +920,30 @@
   }
   function handleAnchorMessage(message) {
     const a = sourceAnchor;
-    if (!a || message.anchor?.id !== a.id || message.anchor?.origin !== location.origin || message.text !== a.text) return {ok:true,state:'unavailable'};
+    // A top-document marker is minted once per exact capture. The background
+    // checks all quoted text against its copy. Check the live range against
+    // our local copy without sending the original text back across navigation.
+    if (!a || message.id !== a.id) return {ok:true,state:'unavailable'};
     if (message.type === 'bw:anchor-clear') { clearAnchor(); return {ok:true,state:'unavailable'}; }
     if (!anchorIntact()) return {ok:true,state:a.state};
     if (message.type === 'bw:anchor-report') {
       if (!Array.isArray(message.items) || message.items.length > 5) return {ok:true,state:'unavailable'};
-      if (message.language !== undefined && !['ru','en'].includes(message.language)) return {ok:true,state:'unavailable'};
+      if (message.language !== undefined && !languageTag(message.language)) return {ok:true,state:'unavailable'};
       if (message.reportRevision !== undefined && (!Number.isSafeInteger(message.reportRevision) || message.reportRevision < 0)) return {ok:true,state:'unavailable'};
       // Analysis A may finish after a newer result, section change or empty
       // report. An old delivery must never resurrect the retired page notes.
       if ((message.reportRevision === undefined && a.reportRevision >= 0) ||
           (message.reportRevision !== undefined && message.reportRevision <= a.reportRevision)) return {ok:true,state:a.state};
       if (message.items.some(item => !item || (item.note !== undefined && (typeof item.note !== 'string' || !item.note.trim() || item.note.length > 800)))) return {ok:true,state:'unavailable'};
-      const items = message.items.map((item,index) => ({...item,range:item.index === index ? excerptRange(item.start,item.end,item.quote) : null}));
+      const items = message.items.map((item,index) => ({...item,range:item.index === index ? excerptRange(item.start,item.end,a.text.slice(item.start,item.end)) : null}));
       if (items.some(item => !item.range)) { staleAnchor('unavailable'); return {ok:true,state:'unavailable'}; }
-      closePopup(false); a.language = message.language || language;
+      closePopup(false); a.language = languageTag(message.language) || language;
       if (message.reportRevision !== undefined) a.reportRevision = message.reportRevision;
       a.items = items; a.focusRange = null; a.focusIndex = null; renderAnchor();
     } else if (message.type === 'bw:anchor-focus') {
       let range, index;
       if (message.start !== undefined) {
-        range = excerptRange(message.start,message.end,message.quote);
+        range = excerptRange(message.start,message.end,a.text.slice(message.start,message.end));
         const item = a.items.find(item => item.index === message.index && item.start === message.start && item.end === message.end);
         if (item) index = item.index;
       }
@@ -777,17 +967,45 @@
       hide(); return;
     }
     const anchor = freezeAnchor(latest);
-    try {
-      const delivery = chrome.runtime.sendMessage({ type: 'bw:widget-capture', selection: { text: snapshot.text, origin: location.origin, ...(anchor ? {sourceAnchor:anchor} : {}) } });
-      Promise.resolve(delivery).then(result => {
-        if (!result?.ok && sourceAnchor?.id === anchor?.id) clearAnchor();
-        if (result?.error === 'SITE_ACCESS_REQUIRED') stop();
-      }, stop);
-    } catch { stop(); return; }
+    pendingCapture = snapshot;
     if (snapshot.kind === 'selection') dismissedSelection = snapshot;
     else dismissedCandidate = snapshot.candidate;
+    clearTimers();
     candidateObserver?.disconnect();
     hide();
+    function complete(result) {
+      if (stopped) return;
+      if (result?.error === 'SITE_ACCESS_REQUIRED') { stop(); return; }
+      if (!result?.ok && anchor && sourceAnchor?.id === anchor.id) clearAnchor();
+      if (pendingCapture !== snapshot) return;
+      pendingCapture = null;
+      if (result?.ok || current) return;
+      // Allow an explicit retry only while this exact preview is still
+      // relevant. A later selection, Escape or another click takes priority.
+      if (snapshot.kind === 'selection') {
+        if (dismissedSelection !== snapshot) return;
+        const retry = ordinarySelection();
+        if (!sameSelection(snapshot, retry)) return;
+        dismissedSelection = null;
+        show(retry);
+      } else {
+        if (dismissedCandidate !== snapshot.candidate || hasSelection()) return;
+        const retry = blockSnapshot(snapshot.candidate);
+        if (!retry || retry.text !== snapshot.text) return;
+        dismissedCandidate = null;
+        pendingCandidate = retry.candidate;
+        observeCandidate(pendingCandidate);
+        show(retry);
+      }
+    }
+    function failed() {
+      if (chrome.runtime?.id) complete(null);
+      else stop();
+    }
+    try {
+      const delivery = chrome.runtime.sendMessage({ type: 'bw:widget-capture', selection: { text: snapshot.text, origin: location.origin, ...(anchor ? {sourceAnchor:anchor} : {}) } });
+      Promise.resolve(delivery).then(complete, failed);
+    } catch { failed(); }
   }
   function createInterface() {
     host = document.createElement('div');
@@ -795,22 +1013,20 @@
     host.style.cssText = 'all:initial!important;position:fixed!important;inset:0!important;width:0!important;height:0!important;overflow:visible!important;z-index:2147483647!important;pointer-events:none!important;display:none!important;';
     const shadow = host.attachShadow({ mode: 'closed' });
     const style = document.createElement('style');
-    style.textContent = ':host{color-scheme:light}*{box-sizing:border-box}.outline{position:fixed;pointer-events:none;border:1.5px solid #736e60;border-radius:5px;background:transparent;display:none}.action{all:initial;box-sizing:border-box;position:fixed;width:94px;height:44px;display:flex;align-items:center;justify-content:center;border:1px solid #bdb7aa;border-radius:14px;background:#f5f1e8;color:#181815;box-shadow:0 3px 14px #18181521;cursor:pointer;pointer-events:auto;touch-action:manipulation}.action:hover{background:#ebe5d8}.action:focus-visible{outline:3px solid #181815;outline-offset:3px}.action svg{width:78px;height:auto;pointer-events:none}@media(forced-colors:active){.action{border:1px solid ButtonText;background:ButtonFace;color:ButtonText;box-shadow:none}.outline{border-color:Highlight}.action:focus-visible{outline-color:Highlight}}@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}';
+    style.textContent = ':host{color-scheme:light}*{box-sizing:border-box}.outline{position:fixed;pointer-events:none;border:1.5px solid #736e60;border-radius:5px;background:transparent;display:none}.action{all:initial;box-sizing:border-box;position:fixed;width:44px;height:44px;display:flex;align-items:center;justify-content:center;border:1px solid #716e63;border-radius:9px;background:#f9f7f0;color:#242521;box-shadow:0 2px 6px #24252123;cursor:pointer;pointer-events:auto;touch-action:manipulation}.action:hover{border-color:#233e85;box-shadow:0 0 0 1px #233e85,0 2px 8px #24252129}.action:focus-visible{outline:3px solid #233e85;outline-offset:3px}.action svg{display:block;width:42px;height:42px;pointer-events:none;forced-color-adjust:none}@media(forced-colors:active){.action{border:1px solid ButtonText;background:ButtonFace;color:ButtonText;box-shadow:none}.outline{border-color:Highlight}.action:focus-visible{outline-color:Highlight}}@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}';
     outline = document.createElement('div');
     outline.className = 'outline';
     outline.setAttribute('aria-hidden', 'true');
     button = document.createElement('button');
     button.className = 'action';
     button.type = 'button';
-    const label = language === 'ru' ? 'Открыть запись в beforeword' : 'Open writing in beforeword';
-    button.setAttribute('aria-label', label);
-    button.title = label;
-    const description = document.createElement('span');
+    description = document.createElement('span');
     description.id = 'beforeword-action-description';
     description.hidden = true;
-    description.textContent = language === 'ru' ? 'Перенести точный текст в панель. Отправка модели — отдельной кнопкой.' : 'Bring the exact text into the panel. Sending it to a model is a separate action.';
+    updateLabels();
     button.setAttribute('aria-describedby', description.id);
-    button.append(createBrandWordmark());
+    const svg=createBrandIcon();button.append(svg);
+    actionMark=buttonMark(svg);
     shadow.append(style, outline, button, description);
     document.documentElement.append(host);
     listen(button, 'pointerdown', event => { if (event.isTrusted) { event.preventDefault(); event.stopPropagation(); } });
@@ -818,13 +1034,15 @@
     listen(button, 'focus', () => clearTimeout(leaveTimer));
     listen(document, 'selectionchange', refreshSelection);
     listen(document, 'pointermove', pointerMove, { passive: true });
+    listen(document, 'pointerout', pointerOut, { passive: true });
     listen(document, 'keyup', event => { if (event.isTrusted && event.key !== 'Escape') refreshSelection(); });
     listen(document, 'keydown', escape, true);
     listen(document, 'pointerup', event => { if (event.isTrusted && !event.composedPath().includes(host)) refreshSelection(); });
     listen(document, 'focusin', event => { if (excluded(event.target)) hide(); });
     listen(window, 'scroll', reposition, { passive: true, capture: true });
     listen(window, 'resize', reposition, { passive: true });
-    listen(window, 'pagehide', () => { staleAnchor(); clearAnchor(); });
+    listen(window, 'focus', refreshWidgetLanguage);
+    listen(window, 'pagehide', () => { staleAnchor('unavailable'); clearAnchor(); });
     listen(document, 'visibilitychange', scheduleAnchorRender);
     refreshSelection();
   }
@@ -833,7 +1051,7 @@
     Promise.resolve(chrome.runtime.sendMessage({ type: 'bw:widget-ready' })).then(result => {
       if (stopped) return;
       if (!result?.ok) { stop(); return; }
-      language = result.language === 'ru' ? 'ru' : 'en';
+      language = widgetLanguage(result.language);
       createInterface();
     }, stop);
   } catch { stop(); }

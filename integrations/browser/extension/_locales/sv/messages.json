@@ -1,0 +1,11 @@
+{
+  "extensionName": {
+    "message": "beforeword — BETA"
+  },
+  "extensionDescription": {
+    "message": "Ett ordagrant citat bredvid den tillagda förklaringen. Ett ord blir inte det som det benämner."
+  },
+  "actionTitle": {
+    "message": "Öppna markerad text i beforeword"
+  }
+}

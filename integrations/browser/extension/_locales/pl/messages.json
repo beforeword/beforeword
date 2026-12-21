@@ -1,0 +1,11 @@
+{
+  "extensionName": {
+    "message": "beforeword — BETA"
+  },
+  "extensionDescription": {
+    "message": "Dosłowny cytat obok dodanego wyjaśnienia. Słowo nie staje się tym, co nazywa."
+  },
+  "actionTitle": {
+    "message": "Otwórz zaznaczony tekst w beforeword"
+  }
+}

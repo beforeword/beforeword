@@ -1,0 +1,228 @@
+/* Connection settings share the reader's paper, type and ink. */
+#settings-dialog {
+  --sd-pen:var(--reader-blue,#194c96);
+  --sd-edge:clamp(14px,5vw,32px);
+  --sd-border:color-mix(in srgb,var(--ink) 52%,var(--paper));
+  position:fixed; inset:0; margin:auto;
+  inline-size:min(36rem,calc(100% - 16px)); max-inline-size:calc(100% - 16px);
+  max-block-size:calc(100vh - 20px); max-block-size:calc(100dvh - 20px);
+  padding:0; color:var(--ink); background:var(--paper);
+  border:1px solid var(--line); border-radius:5px;
+  box-shadow:0 12px 48px rgb(0 0 0 / .16);
+  font:inherit; line-height:1.52; text-align:start;
+  overflow:auto; overscroll-behavior:contain;
+  overflow-wrap:anywhere; scroll-padding-block:1rem;
+}
+#settings-dialog::backdrop{background:rgb(18 19 18 / .40)}
+#settings-dialog .settings-heading{
+  margin:0; padding:10px var(--sd-edge);
+  display:flex; align-items:center; justify-content:space-between; gap:.5rem;
+  color:var(--ink); background:var(--paper); border-block-end:1px solid var(--line);
+}
+#settings-dialog #settings-title{
+  margin:0; min-inline-size:0;
+  font:inherit; font-size:1.43rem; font-weight:560; line-height:1.22; letter-spacing:normal;
+  text-wrap:balance;
+}
+#settings-dialog #close-settings{
+  flex:none; inline-size:44px; block-size:44px; margin-inline-end:-7px;
+  color:var(--sd-pen); font:inherit; font-size:1.7rem; line-height:1; border-radius:3px;
+}
+#settings-dialog > :is(#model-settings,.site-settings,#settings-status){margin-inline:var(--sd-edge)}
+#settings-dialog :where(details,form,div,section,fieldset,label,button,a,span,p,h3,select,input,summary){
+  min-inline-size:0; max-inline-size:100%; overflow-wrap:anywhere;
+}
+#settings-dialog :is(button,a,label,summary,select){touch-action:manipulation}
+#settings-dialog :is(a,summary,button,select,input,[tabindex]):focus-visible{
+  outline:2px solid var(--sd-pen); outline-offset:3px;
+}
+#settings-dialog :is(button,a,summary,input,select){scroll-margin-block:5px}
+#settings-dialog :is(a,button,summary){white-space:normal; line-height:1.4}
+#settings-dialog :is(.text-button,a){
+  min-block-size:44px; padding:.45rem 0;
+  color:var(--sd-pen); font:inherit; font-size:.9rem; font-weight:500;
+  text-align:start; line-height:1.38;
+  text-decoration:underline; text-decoration-thickness:1px;
+  text-decoration-color:color-mix(in srgb,currentColor 52%,transparent);
+  text-underline-offset:.22em;
+}
+#settings-dialog :is(button,select,input):disabled{
+  cursor:default; opacity:1; color:var(--muted);
+}
+#settings-dialog #model-settings{padding:0; margin-block:0; border:0}
+#settings-dialog .disclosure > summary{
+  display:flex; min-block-size:46px; justify-content:space-between; align-items:center;
+  gap:.6rem; padding:.64rem 0; text-align:start; font-size:1rem; font-weight:570;
+}
+#settings-dialog #model-settings > summary{font-size:1.09rem; padding-block:.9rem}
+#settings-dialog .disclosure > summary::after{
+  content:"+"; font:inherit; font-size:1.25rem; color:var(--sd-pen); line-height:1; flex:none;
+}
+#settings-dialog .disclosure[open] > summary::after{content:"−"}
+#settings-dialog .settings-form :is(label,legend):not(.privacy-check){
+  display:block; margin:0 0 .38rem; padding:0;
+  color:var(--ink); font-size:.95rem; font-weight:565; line-height:1.4;
+}
+#settings-dialog #model-form :is(select,input:not([type=checkbox])){
+  display:block; box-sizing:border-box; inline-size:100%; max-inline-size:100%;
+  min-inline-size:0; min-block-size:max(46px,2.75rem); margin:0;
+  padding:.56rem .68rem; background:var(--paper); color:var(--ink);
+  border:1px solid var(--sd-border); border-radius:3px;
+  font:inherit; font-size:1rem; line-height:1.4; text-overflow:ellipsis;
+}
+#settings-dialog #model-form :is(input,select):focus{border-color:var(--sd-pen)}
+#settings-dialog #model-form input:focus{text-overflow:clip}
+#settings-dialog #model-form :is(input[readonly],select:disabled){background:var(--soft); color:var(--muted)}
+#settings-dialog #model-form #model-key{
+  font-family:ui-monospace,"SFMono-Regular",Consolas,monospace; letter-spacing:.025em;
+}
+#settings-dialog #model-form input::placeholder{opacity:1; color:var(--muted)}
+#settings-dialog .small-note,
+#settings-dialog .settings-status{
+  margin:.44rem 0 0; font-size:.89rem; font-weight:400; line-height:1.53; color:var(--muted);
+}
+#settings-dialog .small-note:empty,#settings-dialog .settings-status:empty{display:none}
+#settings-dialog #trial-settings{margin-block:.55rem 0; padding:0; border:0}
+#settings-dialog :is(.settings-target,.settings-credentials,.settings-model){
+  border-block-start:1px solid var(--line); margin-top:1rem; padding-top:1rem;
+}
+#settings-dialog .settings-credentials,#settings-dialog .settings-model{padding-top:.62rem}
+#settings-dialog #settings-recipient{
+  font-family:ui-monospace,"SFMono-Regular",Consolas,monospace;
+  text-align:match-parent; font-size:.9rem; line-height:1.5; color:var(--sd-pen);
+  margin:.58rem 0 0; user-select:text; unicode-bidi:isolate;
+}
+#settings-dialog .connection-route{margin:.45rem 0 0!important}
+#settings-dialog #provider-advanced{margin:.25rem 0 0; border:0; padding:0}
+#settings-dialog #provider-advanced > summary{
+  font-size:.92rem; color:var(--sd-pen); padding-block:.47rem; font-weight:500;
+}
+#settings-dialog #provider-advanced .disclosure-body{padding:0 0 .35rem}
+#settings-dialog #provider-advanced label:not(:first-child),#settings-dialog #workspace-field{margin-top:.85rem}
+#settings-dialog .provider-account{padding:.35rem 0 0}
+#settings-dialog .connection-divider{
+  margin:.6rem 0; color:var(--muted); gap:.6rem; font-size:.88rem; line-height:1.5;
+}
+#settings-dialog :is(.field-label-row,.model-discovery){
+  display:flex; align-items:baseline; flex-wrap:wrap; justify-content:space-between;
+  gap:0 .85rem; margin:0; min-block-size:2rem;
+}
+#settings-dialog .settings-form :is(.field-label-row,.model-discovery) label{
+  align-self:center; margin:.32rem 0 .42rem;
+}
+#settings-dialog #key-state{color:var(--ink)}
+#settings-dialog #provider-privacy{
+  margin-top:1.25rem; padding:1.15rem 0 0;
+  border:0; border-block-start:1px solid var(--sd-border);
+  border-radius:0; background:transparent;
+}
+#settings-dialog #provider-privacy-title,
+#settings-dialog #site-title{
+  margin:0; font:inherit; font-size:1.08rem; line-height:1.38; font-weight:575;
+  text-wrap:balance;
+}
+#settings-dialog #provider-privacy-summary{color:var(--ink)}
+#settings-dialog #provider-privacy-unavailable{
+  margin:.75rem 0 0; font-size:.95rem; line-height:1.5; font-weight:550; color:var(--error);
+}
+#settings-dialog .privacy-policy-links{display:flex; flex-wrap:wrap; gap:0 1rem; margin-top:.35rem; font-size:1rem}
+#settings-dialog .privacy-policy-links:empty{display:none}
+#settings-dialog .privacy-policy-links a{display:inline-flex; align-items:center}
+#settings-dialog #provider-privacy-checks{
+  margin:.65rem 0 0; padding:0; border:0; min-inline-size:0; inline-size:100%;
+}
+#settings-dialog #provider-privacy-checks legend{float:none; inline-size:100%; margin:0; padding-block-end:.4rem}
+#settings-dialog #provider-privacy-requirements .privacy-check{
+  display:grid; align-items:start; grid-template-columns:max(20px,1.15rem) minmax(0,1fr);
+  gap:.7rem; min-block-size:48px; padding:.7rem 0; margin:0;
+  font-size:.95rem; font-weight:400; line-height:1.48; cursor:pointer;
+  border-block-start:1px solid var(--line);
+}
+#settings-dialog :is(.privacy-check,.switch-row) input[type=checkbox]{
+  display:block; flex:none;
+  inline-size:max(20px,1.15rem); block-size:max(20px,1.15rem);
+  min-block-size:0; margin:0; padding:0; accent-color:var(--sd-pen); cursor:pointer;
+}
+#settings-dialog .privacy-check input[type=checkbox]{margin-block-start:.08em}
+#settings-dialog #provider-privacy-status,
+#settings-dialog #settings-status:not(:empty){
+  margin-block-start:.65rem; padding-inline-start:.72rem;
+  border-inline-start:2px solid var(--sd-pen); color:var(--ink);
+}
+#settings-dialog #settings-status[data-tone=error]:not(:empty),
+#settings-dialog #model-list-status[data-tone=error]{color:var(--error); border-color:currentColor}
+#settings-dialog .subscription-note{padding-top:0; margin-top:.75rem!important}
+#settings-dialog :is(#connect-account,#save-model){
+  display:flex; inline-size:100%; min-block-size:max(48px,2.85rem);
+  padding:.68rem .9rem; margin:0; border-radius:3px; line-height:1.4;
+  font-size:1rem; font-weight:550; text-align:center; text-wrap:balance;
+  border:1px solid var(--sd-pen); color:var(--sd-pen); background:transparent;
+}
+#settings-dialog #save-model{
+  margin-block-start:1.18rem; color:var(--paper); background:var(--ink); border-color:var(--ink);
+}
+#settings-dialog :is(#connect-account,#save-model):disabled{
+  border-color:var(--line); color:var(--muted); background:var(--soft);
+}
+#settings-dialog .site-settings{
+  margin-block:0; padding-block:1rem 1.1rem; border-block-start:0; border-block-end:1px solid var(--line);
+}
+#settings-dialog #site-origin{margin:.42rem 0 0; font-size:.9rem; line-height:1.45; text-align:match-parent}
+#settings-dialog .switch-row{
+  display:flex; gap:1rem; padding:.45rem 0; min-block-size:48px; margin:.35rem 0 0;
+  font-size:.97rem; border:0; line-height:1.4;
+}
+#settings-dialog .switch-row:has(input:disabled){color:var(--muted); cursor:default}
+#settings-dialog .switch-row input:disabled{cursor:default}
+#settings-dialog #site-settings-note{margin-top:.05rem}
+#settings-dialog #site-status{color:var(--sd-pen); margin:.5rem 0 0}
+#settings-dialog #site-status[data-tone=error]{color:var(--error)}
+#settings-dialog #model-settings{padding-block-end:.75rem}
+#settings-dialog #settings-status:not(:empty){margin-block-end:1rem}
+@media (forced-colors:none) {
+  #settings-dialog #site-toggle[type=checkbox] {
+    appearance:none; display:flex; align-items:center; justify-content:flex-start;
+    box-sizing:border-box; inline-size:2.7rem; block-size:1.55rem; flex-shrink:0;
+    border:1.5px solid currentColor; color:var(--muted); border-radius:2rem;
+    background:var(--paper); padding:.18rem; margin:0;
+  }
+  #settings-dialog #site-toggle::after {
+    content:""; display:block; flex:none; inline-size:1rem; block-size:1rem;
+    border-radius:50%; background:currentColor;
+  }
+  #settings-dialog #site-toggle[type=checkbox]:checked {
+    justify-content:flex-end; background:var(--sd-pen); border-color:var(--sd-pen); color:var(--paper);
+  }
+  #settings-dialog .switch-row:has(:focus-visible){outline:2px solid var(--sd-pen); outline-offset:2px}
+  #settings-dialog #site-toggle:focus-visible{outline:0}
+  #settings-dialog #site-toggle:disabled{opacity:.55;cursor:default}
+}
+@media (hover:hover){
+  #settings-dialog :is(a,.text-button):hover:not(:disabled){text-decoration-color:currentColor; text-decoration-thickness:2px}
+  #settings-dialog #save-model:hover:not(:disabled){opacity:1; background:var(--sd-pen); border-color:var(--sd-pen)}
+  #settings-dialog #connect-account:hover:not(:disabled){background:var(--soft)}
+}
+@media(min-width:21rem) and (min-height:30rem){
+  #settings-dialog{scroll-padding-block-start:5.7rem}
+  #settings-dialog .settings-heading{position:sticky; top:0; z-index:2}
+}
+@media(min-width:34rem){
+  #settings-dialog{--sd-edge:30px}
+  #settings-dialog .settings-heading{padding-block:14px}
+  #settings-dialog #settings-title{font-size:1.57rem}
+  #settings-dialog #save-model{inline-size:fit-content; min-inline-size:min(100%,11rem)}
+}
+@media(max-width:21rem){
+  #settings-dialog{--sd-edge:14px; inline-size:calc(100% - 10px); max-inline-size:calc(100% - 10px)}
+  #settings-dialog :is(.field-label-row,.model-discovery){gap:0 .5rem}
+  #settings-dialog :is(#connect-account,#save-model){padding-inline:.52rem}
+}
+
+:where(html[data-theme=dark]) #settings-dialog{--sd-pen:var(--reader-blue,#a6c6ff)}
+
+
+@media(forced-colors:active){
+  #settings-dialog{--sd-pen:LinkText; --sd-border:CanvasText; border-color:CanvasText}
+  #settings-dialog :is(#save-model,#connect-account){color:ButtonText; background:ButtonFace; border-color:ButtonText}
+  #settings-dialog :is(button,a,summary,input,select):focus-visible{outline-color:Highlight}
+}

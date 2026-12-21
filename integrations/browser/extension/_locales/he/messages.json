@@ -1,0 +1,11 @@
+{
+  "extensionName": {
+    "message": "beforeword — גרסת בטא"
+  },
+  "extensionDescription": {
+    "message": "ציטוט מדויק לצד ההסבר שנוסף. מילה אינה הופכת למה שהיא מכנה."
+  },
+  "actionTitle": {
+    "message": "פתיחת הטקסט שנבחר ב־beforeword"
+  }
+}

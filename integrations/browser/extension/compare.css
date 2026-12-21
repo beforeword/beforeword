@@ -1,0 +1,142 @@
+/* The dialog stays on one sheet. No styling outside the comparison controls. */
+#bw-dialog {
+  --bw-pen:#204b9b;
+  --bw-remove:#913529;
+  --bw-cut:#90351c14;
+  --bw-add:#204b9b16;
+  --bw-gutter:clamp(16px,4vw,34px);
+  position:fixed;inset:0;margin:auto;padding:0;
+  width:min(860px,calc(100% - 32px));max-width:100%;
+  max-height:calc(100vh - 40px);max-height:calc(100dvh - 40px);
+  overflow:auto;overscroll-behavior:contain;scroll-padding-block:82px 16px;
+  border:1px solid var(--line,#cfcec6);border-radius:4px;box-shadow:0 16px 56px #11140f1f;
+  background:var(--paper,#f5f4ef);color:var(--ink,#24241f);font-family:inherit;
+  line-height:1.5;text-align:start;overflow-wrap:anywhere;
+}
+#bw-dialog,#bw-dialog *{box-sizing:border-box;min-inline-size:0}
+#bw-dialog [hidden]{display:none!important}
+#bw-dialog::backdrop{background:#13161059}
+body:has(#bw-dialog[open]){overflow:hidden}
+#bw-dialog :is(h2,h3,p,pre){margin:0;padding:0;max-width:none;text-transform:none;letter-spacing:normal}
+#bw-dialog p{font-size:14px;color:var(--muted);line-height:1.5}
+#bw-dialog button{
+  margin:0;padding:4px 0;min-block-size:42px;max-inline-size:100%;
+  background:none;border:0;border-radius:0;cursor:pointer;
+  font:inherit;color:var(--bw-pen);font-size:14px;line-height:1.3;font-weight:550;
+  text-align:start;overflow-wrap:anywhere;text-decoration-thickness:1px;text-underline-offset:4px;
+}
+#bw-dialog :focus-visible{outline:2px solid var(--bw-pen);outline-offset:3px}
+#bw-dialog .bw-bar{
+  position:sticky;inset-block-start:0;z-index:2;display:flex;align-items:center;justify-content:space-between;
+  gap:12px;padding:12px var(--bw-gutter);background:var(--paper,#f5f4ef);border-block-end:1px solid var(--line);
+}
+#bw-dialog .bw-heading{position:relative;padding-block:3px 6px}
+#bw-dialog h2{font-size:clamp(22px,3.5vw,30px);font-weight:570;line-height:1.22;color:var(--ink)}
+#bw-dialog .bw-stroke{
+  position:absolute;inset-inline-start:0;inset-block-end:0;inline-size:74%;block-size:7px;
+  fill:none;stroke:var(--bw-pen);stroke-width:1.55;stroke-linecap:round;pointer-events:none;
+}
+#bw-dialog[dir=rtl] .bw-stroke{transform:scaleX(-1)}
+#bw-dialog #bw-close{flex:none;max-inline-size:40%;min-inline-size:44px;text-align:end}
+#bw-dialog .bw-body{padding:0 var(--bw-gutter) 20px}
+#bw-dialog :is(.bw-switch,.bw-tools,#bw-legend){
+  display:flex;flex-wrap:wrap;align-items:center;gap:0 16px;
+}
+#bw-dialog .bw-switch{margin-block:2px 12px;justify-content:space-between}
+#bw-dialog #bw-local{font-size:13px;color:var(--muted)}
+#bw-dialog #bw-examples-toggle{
+  display:inline-flex;align-items:center;gap:7px;margin-inline-start:auto;
+}
+#bw-dialog #bw-examples-toggle svg{
+  flex:none;inline-size:14px;block-size:12px;stroke:currentColor;stroke-width:1.7;
+  fill:none;stroke-linecap:round;stroke-linejoin:round;
+}
+#bw-dialog #bw-examples-toggle[aria-expanded=true] svg{transform:rotate(180deg)}
+#bw-dialog #bw-examples{
+  display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0 12px;
+  border-block:1px solid var(--line);margin-block:-7px 16px;
+}
+#bw-dialog #bw-examples button[aria-pressed=true]{font-weight:650;text-decoration:underline}
+#bw-dialog #bw-changed{color:var(--ink);margin-block-end:12px}
+#bw-dialog .bw-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 32px}
+#bw-dialog .bw-grid :is(label,h3){font-size:14px;font-weight:600;color:var(--ink);line-height:1.42}
+#bw-dialog .bw-grid label:focus-within>span{color:var(--bw-pen)}
+#bw-dialog textarea{
+  display:block;width:100%;max-width:100%;height:clamp(108px,18vh,165px);min-height:72px;max-height:46vh;
+  padding:6px 1px 8px;margin:0;resize:vertical;border:0;border-block-end:1px solid var(--line);
+  background:transparent;border-radius:0;box-shadow:none;font:inherit;font-size:17px;
+  line-height:1.5;font-weight:400;letter-spacing:normal;text-align:start;overflow-wrap:anywhere;
+  color:var(--ink);caret-color:var(--bw-pen);tab-size:4;
+}
+#bw-dialog textarea:focus{outline:none;border-color:var(--bw-pen);box-shadow:inset 0 -1px var(--bw-pen)}
+#bw-dialog textarea::placeholder{color:var(--muted);opacity:1}
+#bw-dialog .bw-tools{gap:0 18px}
+#bw-dialog .bw-tools button{font-size:13px}
+#bw-dialog #bw-jump{font-size:14px;font-weight:600}
+#bw-dialog #bw-empty{margin-inline-start:auto;color:var(--muted);text-align:end}
+#bw-dialog #bw-status:not(:empty){
+  margin-block:12px 6px;font-size:clamp(17px,2.5vw,20px);line-height:1.35;font-weight:600;color:var(--ink);
+}
+#bw-dialog #bw-broad{margin-block:6px 10px}
+#bw-dialog #bw-legend{gap:3px 20px;font-size:13px;color:var(--muted)}
+#bw-dialog #bw-legend span{display:inline-flex;gap:6px;align-items:baseline}
+#bw-dialog #bw-legend span::before{content:"−";font-weight:650;font-size:16px;line-height:1}
+#bw-dialog #bw-legend span:last-child::before{content:"+"}
+#bw-dialog #bw-legend span:first-child{color:var(--bw-remove)}
+#bw-dialog #bw-legend span:last-child{color:var(--bw-pen)}
+#bw-dialog .bw-passages{margin-block-start:16px}
+#bw-dialog .bw-passages h3{font-size:13px;color:var(--muted);font-weight:500}
+#bw-dialog pre{
+  margin-block-start:4px;font:inherit;font-size:clamp(17px,2.5vw,21px);line-height:1.55;
+  color:var(--ink);text-align:start;tab-size:4;white-space:pre-wrap;white-space:break-spaces;
+  overflow-wrap:anywhere;unicode-bidi:plaintext;max-block-size:36vh;overflow:auto;
+}
+#bw-dialog :is(del,ins){padding-block:.04em;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+#bw-dialog del{background:var(--bw-cut);color:var(--bw-remove);text-decoration:line-through;text-decoration-thickness:1.5px}
+#bw-dialog ins{background:var(--bw-add);color:var(--bw-pen);text-decoration:underline;text-decoration-thickness:1.5px;text-underline-offset:3px}
+#bw-dialog .bw-reading{margin-block:18px 6px;padding-inline-start:12px;border-inline-start:2px solid var(--bw-pen)}
+#bw-dialog #bw-authored{font-size:13px;font-weight:550;color:var(--bw-pen);margin-block-end:3px}
+#bw-dialog #bw-note{font-size:15px;line-height:1.5;color:var(--bw-pen);text-align:start}
+#bw-dialog .bw-toggle{
+  display:flex;align-items:center;gap:9px;inline-size:fit-content;max-inline-size:100%;
+  min-block-size:44px;font-size:14px;cursor:pointer;
+}
+#bw-dialog #bw-symbols{margin:0;inline-size:18px;block-size:18px;flex:none;accent-color:var(--bw-pen)}
+#bw-dialog #bw-key{white-space:pre-wrap;font-size:13px;padding-block-end:6px}
+#bw-dialog .bw-foot{margin-block-start:14px;padding-block-start:12px;border-block-start:1px solid var(--line)}
+#bw-dialog .bw-foot p{font-size:13px;max-inline-size:76ch;line-height:1.48}
+#bw-dialog #bw-line{margin-block-start:4px}
+@media (hover:hover){
+  #bw-dialog button:hover{color:var(--bw-pen);text-decoration:underline}
+  #bw-dialog #bw-empty:hover{color:var(--bw-remove)}
+}
+@media (max-width:620px){
+  #bw-dialog{
+    width:100%;height:100%;max-height:100%;max-height:100dvh;border:0;border-radius:0;
+    box-shadow:none;scroll-padding-block-start:66px;
+  }
+  #bw-dialog .bw-bar{padding-block:6px}
+  #bw-dialog .bw-switch{margin-block:0 6px}
+  #bw-dialog #bw-examples{grid-template-columns:repeat(2,minmax(0,1fr));margin-block:0 12px}
+  #bw-dialog .bw-grid{grid-template-columns:minmax(0,1fr);gap:13px}
+  #bw-dialog textarea{font-size:16px;height:clamp(72px,13vh,108px)}
+  #bw-dialog .bw-tools{gap:0 12px}
+  #bw-dialog .bw-passages{margin-block-start:12px}
+  #bw-dialog .bw-reading{margin-block-start:14px}
+}
+@media (max-height:460px){
+  #bw-dialog .bw-bar{padding-block:2px}
+  #bw-dialog .bw-switch{margin-block:0 4px}
+  #bw-dialog textarea{height:68px;min-height:64px}
+  #bw-dialog .bw-grid{row-gap:10px}
+}
+@media (prefers-color-scheme:dark){
+  #bw-dialog{--bw-pen:#abc7ff;--bw-remove:#ffb4a9;--bw-cut:#ee7d7229;--bw-add:#94b6fc25}
+}
+:root[data-theme=dark] #bw-dialog{--bw-pen:#abc7ff;--bw-remove:#ffb4a9;--bw-cut:#ee7d7229;--bw-add:#94b6fc25}
+:root[data-theme=light] #bw-dialog{--bw-pen:#204b9b;--bw-remove:#913529;--bw-cut:#90351c14;--bw-add:#204b9b16}
+@media (forced-colors:active){
+  #bw-dialog textarea:focus,#bw-dialog button[aria-pressed=true]{outline:2px solid Highlight;outline-offset:1px}
+  #bw-dialog :is(del,ins){color:CanvasText}
+  #bw-dialog .bw-stroke{stroke:CanvasText}
+}

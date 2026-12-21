@@ -198,7 +198,8 @@
     await assertPrivacy(selected,key);
     if (signal?.aborted) fail('ABORTED');
     const built = root.BeforewordAnalysisCore.buildRequest(input);
-    const schema = portableSchema(root.BeforewordAnalysisCore.schema);
+    const core = root.BeforewordAnalysisCore;
+    const schema = portableSchema(core.schemaForVersion?.(core.REPORT_VERSION,input.language) ?? core.schema);
     let body;
     if (selected.protocol === 'anthropic') body = {model:selected.model,max_tokens:8192,system:built.system,messages:[{role:'user',content:built.user}],...(selected.provider === 'anthropic' ? {output_config:{format:{type:'json_schema',schema}}} : {})};
     else if (selected.protocol === 'gemini') body = {systemInstruction:{parts:[{text:built.system}]},contents:[{role:'user',parts:[{text:built.user}]}],generationConfig:{candidateCount:1,maxOutputTokens:8192,responseMimeType:'application/json',...(selected.provider === 'gemini' ? {responseJsonSchema:schema} : {})}};

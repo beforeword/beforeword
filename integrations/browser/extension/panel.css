@@ -4,7 +4,16 @@
 @media(hover:hover){.primary:hover:not(:disabled){opacity:.88}.secondary:hover:not(:disabled),.character-tiles button:hover,.quote-button:hover{background:var(--soft)}.text-button:hover,.citation-button:hover{text-decoration-color:var(--ink)}.languages button:hover{background:var(--soft)}}
 @media(max-width:599px){.shell{padding:0 18px}.header{height:68px}.hero{padding:22px 0 21px}.hero h1{font-size:31px;line-height:1.13;letter-spacing:-1px;margin-bottom:11px}.purpose{font-size:15px;line-height:1.5}.demo-note{font-size:11px;margin-bottom:8px}.column{padding:16px}.brand{font-size:19px;gap:9px}.workspace{gap:23px}.record-output{font-size:18px!important;line-height:1.6!important;padding:15px;max-height:33vh}.note{margin:14px 0 5px}.note p{font-size:13px;line-height:1.55;margin:5px 0}.note .note-label{font-size:12px;margin-bottom:6px}.note .own-scope{font-size:13px}.record-heading{margin-bottom:10px;min-height:44px}.record-heading .text-button{font-size:13px}.field-footer{gap:8px}.further{margin-top:20px}.section-label{font-size:14px}.empty-entry .text-button{font-size:13px}textarea{min-height:125px}.primary{font-size:16px}.analysis-actions{margin-top:13px}.send-notice{font-size:13px}.analysis-heading h2{font-size:25px}.analysis-card{padding:18px}.quote-button{font-size:17px;padding:12px}.report-field{margin-top:19px}.character-tiles{gap:6px}}
 @media(max-width:345px){.shell{padding:0 14px}.brand{font-size:18px}.brand img{width:28px;height:25px}.hero h1{font-size:28px}.column{padding:14px}.field-footer{display:block}.count{display:block;text-align:right;margin-top:3px}.button-row{display:block}.button-row .secondary{width:100%}.button-row .text-button{margin-top:4px}.character-tiles{grid-template-columns:repeat(5,minmax(0,1fr));gap:5px}.inspection-top .count{margin:0}.empty-entry{gap:7px}.empty-entry .text-button{font-size:12px}.section-label{font-size:13px}.analysis-card{padding:16px}}
-@media(prefers-color-scheme:dark){:root{--paper:#171815;--ink:#f2f1e9;--muted:#b5b6aa;--line:#494a41;--white:#22231e;--soft:#303129;--focus:#b9aaff;--error:#ffaaa0;--highlight:#665b24}.brand img{filter:invert(1)}textarea,select{border-color:#737468}textarea::placeholder{color:#a3a496}.secondary{border-color:#77786c}.text-button{text-decoration-color:#838478}.primary{color:#181913}.record-output{background:#191a16}}
+
+:root:where([data-theme=dark]){--paper:#171815;--ink:#f2f1e9;--muted:#b5b6aa;--line:#494a41;--white:#22231e;--soft:#303129;--focus:#b9aaff;--error:#ffaaa0;--highlight:#665b24}
+:where(html[data-theme=dark]) .brand img{filter:invert(1)}
+:where(html[data-theme=dark]) textarea,:where(html[data-theme=dark]) select{border-color:#737468}
+:where(html[data-theme=dark]) textarea::placeholder{color:#a3a496}
+:where(html[data-theme=dark]) .secondary{border-color:#77786c}
+:where(html[data-theme=dark]) .text-button{text-decoration-color:#838478}
+:where(html[data-theme=dark]) .primary{color:#181913}
+:where(html[data-theme=dark]) .record-output{background:#191a16}
+
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 @media(forced-colors:active){.primary,.secondary,.incoming,.record-output,.status,.column,.analysis-card,.quote-button,.character-detail,.character-tiles button{border:1px solid CanvasText}.character-tiles button[aria-pressed=true]{outline:2px solid Highlight}.note{border-color:CanvasText}.brand img{forced-color-adjust:none;filter:none}.primary{background:ButtonFace;color:ButtonText}.located-excerpt{background:Highlight;color:HighlightText;forced-color-adjust:none}}
 
@@ -178,8 +187,9 @@
 
 /* Current-site reader: input, deliberate action, then the proposed reading. */
 :root{--paper:#faf9f6;--white:#fffefa;--ink:#252a29;--muted:#5e6661;--line:#dcded5;--soft:#f0f1ea;--accent:#354f42;--on-accent:#fff;--focus:#277755;--shadow:0 8px 32px #313a3010}
-@media(prefers-color-scheme:dark){:root{--paper:#1c211e;--white:#232a25;--ink:#f0f0e8;--muted:#b2bdb3;--line:#455047;--soft:#2e3830;--accent:#c7dac9;--on-accent:#1c2a20;--focus:#b8dbbb;--shadow:0 8px 32px #0002}}
-:root[data-theme=dark]{--paper:#1c211e;--white:#232a25;--ink:#f0f0e8;--muted:#b2bdb3;--line:#455047;--soft:#2e3830;--accent:#c7dac9;--on-accent:#1c2a20;--focus:#b8dbbb;--shadow:0 8px 32px #0002}
+
+:root:where([data-theme=dark]){--paper:#1c211e;--white:#232a25;--ink:#f0f0e8;--muted:#b2bdb3;--line:#455047;--soft:#2e3830;--accent:#c7dac9;--on-accent:#1c2a20;--focus:#b8dbbb;--shadow:0 8px 32px #0002}
+
 .site-reader{font-family:Inter,ui-sans-serif,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;font-size:16px;line-height:1.6}
 .site-reader .shell{width:min(780px,100% - 40px);max-width:780px;padding:0;margin:0 auto}
 .site-reader .header{height:76px;gap:14px}.site-reader .brand{font-size:20px;gap:9px}.site-reader .header-actions{gap:7px}.site-reader .languages button{width:38px;height:40px;min-width:38px;border-radius:8px}
@@ -254,9 +264,32 @@
 .site-reader .small-note,.site-reader .send-notice{line-height:1.65}
 @media(min-width:680px){.site-reader .note-card-body,.site-reader .with-report .analysis-card .note-card-body{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:24px;max-width:none}.site-reader .note-card .reading-step,.site-reader .with-report .note-card .reading-step{margin-top:0}.site-reader .note-card-body>.report-details{grid-column:1/-1}}
 @media(max-width:380px){.reader-path{gap:21px}.reader-path li{font-size:11px;gap:5px}.reader-path svg{right:-20px;width:19px}.site-reader .source-column{padding:15px}.site-reader .hero h1{font-size:27px}}
-@media(prefers-color-scheme:dark){:root{--paper:#1e201d;--white:#1e201d;--ink:#f3f2e9;--muted:#b8b8ab;--line:#484b42;--soft:#2b2e27;--accent:#f3f2e9;--on-accent:#1e201d;--focus:#d4d7cb;--shadow:none}}
+
+:root:where([data-theme=dark]){--paper:#1e201d;--white:#1e201d;--ink:#f3f2e9;--muted:#b8b8ab;--line:#484b42;--soft:#2b2e27;--accent:#f3f2e9;--on-accent:#1e201d;--focus:#d4d7cb;--shadow:none}
+
 /* Keep the full wordmark and controls usable when browser zoom narrows the panel. */
 @media(max-width:300px){.header{height:auto;min-height:76px;flex-wrap:wrap;padding-block:12px;row-gap:8px}.header-actions{margin-left:auto;max-width:100%}.reader-path{grid-template-columns:1fr;gap:9px}.reader-path li{grid-template-columns:18px 1fr}.reader-path svg{display:none}}
 
 /* Approved whole wordmark, inherited ink; no legacy symbol. */
 .brand .brand-wordmark,.wordmark .brand-wordmark{display:block;width:132px;height:auto;max-width:100%;flex-shrink:0;color:inherit}.brand,.wordmark{gap:0}
+
+/* Keep long labels inside a narrow side panel when text is enlarged. */
+.incoming,.incoming .button-row button{max-inline-size:100%;overflow-wrap:anywhere}
+.incoming :is(h2,pre,button){scroll-margin-block:12px}
+
+/* Keep the warning next to its question and the origin next to the passage. */
+@media(max-width:390px){
+  .incoming{padding:12px}
+  .incoming h2{line-height:1.22;text-wrap:balance}
+  .incoming :is(.origin,.small-note),#record-menu-note{line-height:1.4}
+}
+@media(max-width:320px){
+  .incoming{padding-inline:9px}
+  .incoming .origin{margin-bottom:6px}
+}
+
+/* Leave short selections readable at enlarged text sizes. Keep long
+   passages keyboard-scrollable without pushing both actions off screen. */
+#incoming .incoming-text { max-height: min(50vh, max(155px, 9em)); }
+#incoming .origin { overflow-wrap: anywhere; text-wrap: balance; }
+#incoming-title:focus-visible { outline-offset: 3px; }

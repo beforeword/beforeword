@@ -86,6 +86,8 @@ function parseInput(raw) {
     throw failure('INVALID_INPUT', 400);
   }
   const input = { text: envelope.text, language: envelope.language };
+  // Only the direct-provider path supports additional response languages.
+  if (!['en', 'ru'].includes(input.language)) throw failure('INVALID_LANGUAGE', 400);
   try { Core.validateInput(input); } catch (error) {
     const allowed = new Set(['INVALID_INPUT', 'INPUT_TOO_LONG', 'EMPTY_INPUT', 'INVALID_LANGUAGE']);
     throw failure(allowed.has(error.code) ? error.code : 'INVALID_INPUT', 400);

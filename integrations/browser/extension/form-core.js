@@ -2,7 +2,7 @@
 
 /* Local inspection of one supplied string. No DOM, model, network or storage.
  * Limits/offsets use UTF-16 code units; segments use the runtime's Unicode
- * grapheme segmentation. Nothing is trimmed, normalized, inferred or repaired.
+ * grapheme segmentation. Inspection does not trim, normalize or repair text.
  * A kind is a mechanical character category, not a reading of the writing.
  */
 (function exposeBeforewordFormCore(root) {
@@ -67,7 +67,50 @@
     }
   }
 
-  const api = Object.freeze({ MAX_CHARS, validate, inspect });
+  // A textarea exposes LF for CR, CRLF and LF. Use the browser's actual edit
+  // and preserve the exact UTF-16 slices on either side of it. A pre-edit
+  // selection disambiguates adjacent identical lines and repeated blank lines.
+  const display = text => text.replace(/\r\n?/g, '\n');
+  function rawOffset(text, offset) {
+    let index = 0;
+    while (offset-- > 0 && index < text.length) {
+      index += text[index] === '\r' && text[index + 1] === '\n' ? 2 : 1;
+    }
+    return index;
+  }
+
+  function reconcileEdit(raw, visible, type, range, paste) {
+    if (!raw.includes('\r') && !paste?.includes('\r')) return visible;
+    const prior = display(raw);
+    let start = range?.start, end = range?.end;
+    const delta = visible.length - prior.length;
+    if (Number.isInteger(start) && start === end && delta < 0 && type?.startsWith('delete')) {
+      if (type.endsWith('Backward')) start += delta;
+      else if (type.endsWith('Forward')) end -= delta;
+    }
+    // Use a range only if both sides agree with the browser's final value.
+    // Composition, autocorrect and drop can replace a different span.
+    if (!(Number.isInteger(start) && Number.isInteger(end) &&
+          start >= 0 && start <= end && end <= prior.length && start <= end + delta &&
+          visible.startsWith(prior.slice(0, start)) && visible.endsWith(prior.slice(end)))) {
+      if (prior === visible) return type ? raw : visible;
+      start = 0;
+      while (start < prior.length && prior[start] === visible[start]) start++;
+      end = prior.length;
+      while (end > start && end + delta > start && prior[end - 1] === visible[end + delta - 1]) end--;
+    }
+    const inserted = visible.slice(start, end + delta);
+    const middle = paste != null && display(paste) === inserted ? paste : inserted;
+    // Removing a separator may put a lone CR directly before a lone LF.
+    // Keep both visible newlines, without changing any other boundary.
+    const join = (left, right) => left.endsWith('\r') && right.startsWith('\n')
+      ? left + '\n' + right : left + right;
+    const prefix = raw.slice(0, rawOffset(raw, start));
+    const suffix = raw.slice(rawOffset(raw, end));
+    return join(join(prefix, middle), suffix);
+  }
+
+  const api = Object.freeze({ MAX_CHARS, validate, inspect, reconcileEdit });
   root.BeforewordFormCore = api;
   if (typeof module === 'object' && module.exports) module.exports = api;
 })(globalThis);

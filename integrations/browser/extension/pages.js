@@ -9,7 +9,7 @@
     "intro": "Even when we have learned to read it.",
     "openPanel": "Open beforeword",
     "seeExample": "Examine an example",
-    "releaseStatus": "Chrome 0.5.9. Exact excerpts and a proposed reading. Prepared examples work without AI requests; dictionary lookup is available separately.",
+    "releaseStatus": "Chrome 0.6.0. Exact excerpts and a proposed reading. Prepared examples work without AI requests; dictionary lookup is available separately.",
     "platform": "This package is for Chrome on a computer, version 116 or newer. See the website for the current status of other browser packages.",
     "stepsTitle": "Open the text. Choose when to analyze.",
     "step1Title": "Enable it on this site",
@@ -37,11 +37,11 @@
     "demo": "Prepared examples work without a model. Dictionary lookup needs internet access. A page on an iPhone is not an installed Safari extension and cannot access other tabs.",
     "privacyLink": "Extension data and permissions",
     "privacyIntro": "beforeword helps you examine selected or pasted writing. Hovering and selecting alone send nothing to a model. The toolbar, context menu and beforeword symbol capture or display text without a model request. To send the displayed passage, choose “Examine writing” in the panel or press Ctrl/Cmd+Enter in its text field. A separate dictionary action sends the chosen word to Wiktionary.",
-    "privacyStatus": "Chrome extension 0.5.9 · Updated 15 October 2026. This policy covers the extension, including its optional AI and dictionary features. The main website has a separate data policy.",
+    "privacyStatus": "Chrome extension 0.6.0 · Updated 20 December 2026. This policy covers the extension, including its optional AI and dictionary features. The main website has a separate data policy.",
     "savedTitle": "In your browser",
-    "savedSelection": "The latest captured passage, its site origin without the path or query, and tab and passage-position information use temporary extension storage until replaced, cleared or the browser session ends. Where session storage is unavailable, these data remain in memory and can disappear when their extension context closes.",
+    "savedSelection": "Each browser window keeps its latest selection separately in temporary extension storage. The panel can reopen it in the same window. Replacing or resetting the selection, closing that browser window or ending the session clears that copy. The site origin excludes the path and query. Tab and passage-position information may also be stored. If session storage is unavailable, the copy is held in memory and can disappear when the extension context closes.",
     "savedSession": "A temporary beforeword token is created for an explicit introductory analysis and expires on the server after 24 hours. A separate random installation identifier persists locally between sessions to count the 8 introductory analyses. It is not an account name.",
-    "savedLanguage": "Language, enabled site origins, model connection settings without the key and the cached allowance persist locally. A confirmed own-model checklist also saves its policy version, connection profile, accepted items, confirmation time and a SHA-256 digest binding the settings to the key; it does not save the key itself in permanent preferences. Current text, reports and dictionary results stay in panel memory. Hiding or closing the panel does not guarantee that its memory is destroyed. beforeword does not synchronize these settings through Chrome Sync.",
+    "savedLanguage": "Language preferences for the interface, help pages and analysis, enabled site origins, model connection settings without the key and the cached allowance persist locally. A confirmed own-model checklist also saves its policy version, connection profile, accepted items, confirmation time and a SHA-256 digest binding the settings to the key; it does not save the key itself in permanent preferences. Current text, reports and dictionary results stay in panel memory. Hiding or closing the panel does not guarantee that its memory is destroyed. beforeword does not synchronize these settings through Chrome Sync.",
     "sentTitle": "When text is sent",
     "sent": "beforeword helps you examine selected or pasted writing. Hovering and selecting alone send nothing to a model. The toolbar, context menu and beforeword symbol capture or display text without a model request. To send the displayed passage, choose “Examine writing” in the panel or press Ctrl/Cmd+Enter in its text field. A separate dictionary action sends the chosen word to Wiktionary.",
     "sentContent": "The introductory AI connection sends data to api.beforeword.xyz. Session creation sends the installation identifier and quota-version information, without the selected text. Analysis sends the selected passage, language and format information with a temporary session token. The server adds the beforeword instruction and sends the model request to OpenAI.",
@@ -59,7 +59,7 @@
     "permissionService": "Create a session and send an introductory analysis only on explicit activation.",
     "permissionScope": "Site access and personal-model host access are optional and requested for the chosen origins. The broad optional host patterns in the package allow you to choose a site or endpoint; they do not grant every site automatically. Chrome requests identity permission when you connect OpenRouter. Turning off the in-page button does not revoke a browser permission already granted; manage it in Chrome’s extension settings.",
     "clearTitle": "Reset",
-    "clear": "Reset clears the current passage and report, captured selection and local beforeword token. It preserves the installation identifier, allowance and own-model settings and key. Use the separate forget-key action to remove the locally held personal key and its saved review confirmation. A key created through OpenRouter sign-in can also be revoked in the provider account. Browser extension settings control granted site access. Copied files and data already sent to recipients are separate.",
+    "clear": "Reset clears the current passage and report, the selection in this window and the local beforeword token. It preserves the installation identifier, allowance and own-model settings and key. Use the separate forget-key action to remove the locally held personal key and its saved review confirmation. A key created through OpenRouter sign-in can also be revoked in the provider account. Browser extension settings control granted site access. Copied files and data already sent to recipients are separate.",
     "demoTitle": "Package preview",
     "demoPrivacy": "Manual input and labelled authored AI examples stay in page memory. Opening them does not call a model. Dictionary lookup makes the same explicit requests to Wiktionary described above; it is not an offline dictionary.",
     "linksTitle": "External links",
@@ -132,7 +132,7 @@
     "intro": "Даже когда мы умеем его читать.",
     "openPanel": "Открыть beforeword",
     "seeExample": "Рассмотреть пример",
-    "releaseStatus": "Chrome 0.5.9. Точные цитаты и предлагаемое прочтение. Готовые примеры работают без запроса к ИИ; словарь доступен отдельно.",
+    "releaseStatus": "Chrome 0.6.0. Точные цитаты и предлагаемое прочтение. Готовые примеры работают без запроса к ИИ; словарь доступен отдельно.",
     "platform": "Этот пакет предназначен для Chrome на компьютере версии 116 или новее. Текущее состояние пакетов для других браузеров указано на сайте.",
     "stepsTitle": "Откройте текст. Выберите, когда разобрать.",
     "step1Title": "Включите для сайта",
@@ -159,14 +159,14 @@
     "restricted": "Можно вставить текст до 240 000 единиц UTF-16 и выбрать часть для разбора. Захват страницы ограничен выбранным фрагментом до 12 000 единиц; поля ввода, пароли и редактируемые области не извлекаются.",
     "demo": "Готовые примеры доступны без модели. Словарь требует интернет. Открытая страница на iPhone не является установленным расширением Safari и не получает другие вкладки.",
     "privacyLink": "Данные и разрешения расширения",
-    "privacyIntro": "beforeword помогает рассмотреть выделенную или вставленную запись. Наведение и выделение сами по себе ничего не отправляют модели. Панель браузера, контекстное меню и значок beforeword получают или показывают текст без запроса модели. Чтобы отправить показанный фрагмент, нажмите «Рассмотреть запись» в панели или Ctrl/Cmd+Enter в её поле текста. Отдельное действие словаря передаёт выбранное слово Викисловарю.",
-    "privacyStatus": "Расширение Chrome 0.5.9 · Обновлено 15 октября 2026 года. Эта политика относится к расширению, включая необязательные разборы ИИ и словарь. У главного сайта отдельная политика данных.",
+    "privacyIntro": "beforeword помогает рассмотреть выбранный или вставленный текст. Когда вы наводите указатель или выбираете текст, запрос к модели не отправляется. Панель браузера, контекстное меню и значок beforeword получают или показывают текст без запроса модели. Чтобы отправить показанный фрагмент, нажмите «Рассмотреть запись» в панели или Ctrl/Cmd+Enter в её поле текста. Отдельное действие словаря передаёт выбранное слово Викисловарю.",
+    "privacyStatus": "Расширение Chrome 0.6.0 · Обновлено 20 декабря 2026 года. Эта политика относится к расширению, включая необязательные разборы ИИ и словарь. У главного сайта отдельная политика данных.",
     "savedTitle": "В браузере",
-    "savedSelection": "Последний выбранный фрагмент, адрес его сайта без пути и параметров, сведения о вкладке и положении фрагмента находятся во временном хранилище расширения до замены, очистки или завершения сессии браузера. Если сессионное хранилище недоступно, данные остаются в памяти и могут исчезнуть при закрытии соответствующего контекста расширения.",
+    "savedSelection": "Для каждого окна браузера расширение хранит последний выбранный фрагмент отдельно. В этом же окне его можно снова открыть в панели. Копия удаляется при замене, сбросе, закрытии окна браузера или завершении сеанса. Хранятся адрес сайта без пути и параметров, а также, если они есть, сведения о вкладке и позиции фрагмента. Если временное хранилище недоступно, копия остаётся в памяти и может исчезнуть при закрытии панели.",
     "savedSession": "Временный токен beforeword создаётся для явно запрошенного вводного разбора и истекает на сервере через 24 часа. Отдельный случайный идентификатор установки сохраняется локально между сессиями для учёта 8 вводных разборов. Это не имя аккаунта.",
-    "savedLanguage": "Локально сохраняются язык, адреса включённых сайтов, настройки подключения модели без ключа и последнее значение лимита. Для подтверждённых условий своей модели сохраняются версия правил, профиль подключения, отмеченные условия, время и хеш SHA-256, связывающий настройки с ключом; сам ключ в постоянные настройки не записывается. Текущий текст, разборы и словарные результаты находятся в памяти панели. Скрытие или закрытие панели не гарантирует уничтожения этой памяти. beforeword не синхронизирует эти настройки через Chrome Sync.",
+    "savedLanguage": "Локально сохраняются языковые настройки интерфейса, справки и разбора, адреса включённых сайтов, настройки подключения модели без ключа и последнее значение лимита. Для подтверждённых условий своей модели сохраняются версия правил, профиль подключения, отмеченные условия, время и хеш SHA-256, связывающий настройки с ключом; сам ключ в постоянные настройки не записывается. Текущий текст, разборы и словарные результаты находятся в памяти панели. Скрытие или закрытие панели не гарантирует уничтожения этой памяти. beforeword не синхронизирует эти настройки через Chrome Sync.",
     "sentTitle": "Когда текст отправляется",
-    "sent": "beforeword помогает рассмотреть выделенную или вставленную запись. Наведение и выделение сами по себе ничего не отправляют модели. Панель браузера, контекстное меню и значок beforeword получают или показывают текст без запроса модели. Чтобы отправить показанный фрагмент, нажмите «Рассмотреть запись» в панели или Ctrl/Cmd+Enter в её поле текста. Отдельное действие словаря передаёт выбранное слово Викисловарю.",
+    "sent": "beforeword помогает рассмотреть выбранный или вставленный текст. Когда вы наводите указатель или выбираете текст, запрос к модели не отправляется. Панель браузера, контекстное меню и значок beforeword получают или показывают текст без запроса модели. Чтобы отправить показанный фрагмент, нажмите «Рассмотреть запись» в панели или Ctrl/Cmd+Enter в её поле текста. Отдельное действие словаря передаёт выбранное слово Викисловарю.",
     "sentContent": "Вводное подключение ИИ отправляет данные на api.beforeword.xyz. Создание сессии передаёт идентификатор установки и версию учёта лимита без выбранного текста. Разбор передаёт фрагмент, язык и сведения о формате вместе с временным токеном сессии. Сервер добавляет инструкцию beforeword и отправляет запрос модели в OpenAI.",
     "sentOrigin": "Адрес исходной страницы не добавляется к запросу модели. URL или личные сведения внутри фрагмента остаются частью фрагмента. Идентификатор установки и токен сессии не пересылаются OpenAI отдельными полями. Получатели сетевых запросов также получают обычные сведения о соединении, включая IP-адрес.",
     "serverTitle": "Сервер beforeword для ИИ",
@@ -177,12 +177,12 @@
     "permissionTab": "Временный доступ к текущей вкладке после вызова расширения.",
     "permissionScript": "Получение обычного выделенного текста или выбранного блока страницы и показ необязательной кнопки на сайте.",
     "permissionPanel": "Интерфейс чтения в боковой панели Chrome.",
-    "permissionMenu": "Пункт beforeword в меню выделенного текста.",
+    "permissionMenu": "Команда beforeword в меню выбранного текста.",
     "permissionStorage": "Локальные настройки, ID установки, лимит и подтверждение условий своей модели; временные фрагмент, токен и личный ключ.",
     "permissionService": "Создание сессии и ознакомительный разбор только по явному действию.",
     "permissionScope": "Доступ к сайту и адресу своей модели необязателен и запрашивается для выбранных адресов. Широкие необязательные шаблоны адресов в пакете позволяют выбрать сайт или сервис; они не предоставляют доступ ко всем сайтам автоматически. Chrome запрашивает разрешение identity при подключении OpenRouter. Отключение кнопки не отзывает уже выданное разрешение — им можно управлять в настройках расширения Chrome.",
     "clearTitle": "Сброс",
-    "clear": "«Сбросить» очищает текущую запись и разбор, полученный фрагмент и локальный токен beforeword. ID установки, лимит, настройки своей модели и её ключ остаются. Отдельная кнопка удаления ключа убирает локально сохранённый личный ключ и сохранённое подтверждение его условий. Ключ, полученный через OpenRouter, можно также отозвать в аккаунте провайдера. Доступ к сайтам регулируется настройками расширения в браузере. Скопированные файлы и уже отправленные получателям данные существуют отдельно.",
+    "clear": "«Сбросить» очищает текущую запись и разбор, временную копию текста в этом окне и локальный токен beforeword. ID установки, лимит, настройки своей модели и её ключ остаются. Отдельная кнопка удаления ключа убирает локально сохранённый личный ключ и сохранённое подтверждение его условий. Ключ, полученный через OpenRouter, можно также отозвать в аккаунте провайдера. Доступ к сайтам регулируется настройками расширения в браузере. Скопированные файлы и уже отправленные получателям данные существуют отдельно.",
     "demoTitle": "Предпросмотр из архива",
     "demoPrivacy": "Ручной ввод и помеченные составленные примеры ИИ остаются в памяти страницы. Их открытие не вызывает модель. Словарный поиск отправляет описанные выше явные запросы Викисловарю; это не автономный словарь.",
     "linksTitle": "Внешние ссылки",
@@ -248,10 +248,33 @@
     "sampleReadingAfter": " Даже прочитанное как твоё, имя остаётся записью."
   }
 };
-  Object.assign(copy.ru,{"headline":"Слово не становится тем, что называет.","intro":"Сохраните исходный текст и сопоставьте его с добавленным пояснением. Выделение само по себе ничего не отправляет.","betaLink":"Открыть Text Mode без установки расширения","releaseStatus":"Chrome 0.5.9. Исходник и добавленная запись показаны отдельно. Шесть составленных примеров открываются без модели; словарь доступен отдельно.","stepsTitle":"От исходника — к двум записям рядом.","step1Title":"Откройте исходник","step1":"Выделите текст и откройте Beforeword с панели браузера или вставьте текст в панель. Кнопка рядом с выделением включается отдельно для выбранного сайта.","step2Title":"Проверьте и отправьте","step2":"В панели видны исходный текст, выбранная часть и получатель. «Рассмотреть запись» или Ctrl/Cmd+Enter отправляет только выбранную часть.","step3Title":"Сопоставьте записи","step3":"Точная цитата сохранена рядом с добавленным пояснением. Посмотрите, какие слова появились и какой переход они предлагают. Ответ модели и составленный пример имеют разные подписи.","sampleReadingTitle":"Добавленное пояснение","frameLabel":"Слова Beforeword тоже записаны","frame":"«Исходник», «пояснение», «запись» и «называет» состоят из начертаний. Они входят в тот же разбор.","limits":"Пояснение добавляет слова к выбранной записи. Оно не восстанавливает мысли или прочтение человека. Исходник остаётся отдельно; слова Beforeword рассматриваются так же."});
-  Object.assign(copy.en,{"headline":"A word does not become what it names.","intro":"Keep the source text and compare it with the added explanation. Selecting text alone sends nothing.","betaLink":"Open Text Mode without installing the extension","releaseStatus":"Chrome 0.5.9. The source and added writing are shown separately. Six constructed examples open without a model; the dictionary is separate.","stepsTitle":"From a source to two records side by side.","step1Title":"Open the source","step1":"Select text and open Beforeword from the browser toolbar, or paste text into the panel. The button beside a selection can be enabled separately for a chosen site.","step2Title":"Check, then send","step2":"The panel shows the source, selected passage and recipient. “Examine writing” or Ctrl/Cmd+Enter sends only the selected passage.","step3Title":"Compare the writing","step3":"An exact excerpt stays beside the added explanation. Look at the words that appeared and the connection they propose. Model responses and constructed examples have distinct labels.","sampleReadingTitle":"Added explanation","frameLabel":"Beforeword’s words are written too","frame":"“Source,” “explanation,” “writing” and “names” consist of written marks. They are examined in the same way.","limits":"The explanation adds words beside the selected writing. It does not reconstruct a person’s thoughts or reading. The source stays separate; Beforeword’s words are examined too."});
+  Object.assign(copy.ru,{"headline":"Слово не становится тем, что называет.","intro":"Сохраните исходный текст и сопоставьте его с добавленным пояснением. Когда вы выбираете текст, запрос к модели не отправляется.","betaLink":"Открыть Text Mode без установки расширения","releaseStatus":"Chrome 0.6.0. Исходник и добавленная запись показаны отдельно. Шесть составленных примеров открываются без модели; словарь доступен отдельно.","stepsTitle":"От исходника — к двум записям рядом.","step1Title":"Откройте исходник","step1":"Выберите текст и нажмите значок beforeword на панели браузера или вставьте текст в панель. Кнопка рядом с выбранным текстом включается отдельно для выбранного сайта.","step2Title":"Проверьте и отправьте","step2":"В панели видны исходный текст, выбранная часть и получатель. «Рассмотреть запись» или Ctrl/Cmd+Enter отправляет только выбранную часть.","step3Title":"Сопоставьте записи","step3":"Точная цитата сохранена рядом с добавленным пояснением. Посмотрите, какие слова появились и какой переход они предлагают. Ответ модели и составленный пример имеют разные подписи.","sampleReadingTitle":"Добавленное пояснение","frameLabel":"Слова Beforeword тоже записаны","frame":"«Исходник», «пояснение», «запись» и «называет» состоят из начертаний. Они входят в тот же разбор.","limits":"Пояснение добавляет слова к выбранной записи. Оно не восстанавливает мысли или прочтение человека. Исходник остаётся отдельно; слова Beforeword рассматриваются так же."});
+  Object.assign(copy.en,{"headline":"A word does not become what it names.","intro":"Keep the source text and compare it with the added explanation. Selecting text alone sends nothing.","betaLink":"Open Text Mode without installing the extension","releaseStatus":"Chrome 0.6.0. The source and added writing are shown separately. Six constructed examples open without a model; the dictionary is separate.","stepsTitle":"From a source to two records side by side.","step1Title":"Open the source","step1":"Select text and open Beforeword from the browser toolbar, or paste text into the panel. Button next to selected text can be enabled separately for a chosen site.","step2Title":"Check, then send","step2":"The panel shows the source, selected passage and recipient. “Examine writing” or Ctrl/Cmd+Enter sends only the selected passage.","step3Title":"Compare the writing","step3":"An exact excerpt stays beside the added explanation. Look at the words that appeared and the connection they propose. Model responses and constructed examples have distinct labels.","sampleReadingTitle":"Added explanation","frameLabel":"Beforeword’s words are written too","frame":"“Source,” “explanation,” “writing” and “names” consist of written marks. They are examined in the same way.","limits":"The explanation adds words beside the selected writing. It does not reconstruct a person’s thoughts or reading. The source stays separate; Beforeword’s words are examined too."});
+  copy.ru.privacyComparison='«Сравнить два текста» работает на устройстве. При закрытии сравнения оба его поля очищаются. Исходник остаётся в панели. Сравнение не отправляет запросов модели.';
+  copy.en.privacyComparison='Compare two texts works on this device. Closing the comparison clears its two fields. The original source stays in the panel. The comparison never requests a model response.';
+  function browserLanguage() {
+    try { return globalThis.chrome?.i18n?.getUILanguage?.() || globalThis.navigator?.language || 'en'; }
+    catch { return globalThis.navigator?.language || 'en'; }
+  }
+  function preferredTag(value) {
+    if (!value || typeof value !== 'string' || value.length > 128 || value === 'auto') return 'auto';
+    try { return Intl.getCanonicalLocales(value.replaceAll('_', '-'))[0] || 'auto'; }
+    catch { return 'auto'; }
+  }
+  function displayLocale(value) {
+    const preference = preferredTag(value);
+    return preference === 'auto' ? preferredTag(browserLanguage()) : preference;
+  }
+  function resolvedLanguage(value) {
+    return displayLocale(value).split('-')[0] === 'ru' ? 'ru' : 'en';
+  }
+  const picker = document.getElementById('interface-language');
+  const notice = document.getElementById('language-notice');
+  const storage = globalThis.chrome?.storage?.local;
+  let current = 'auto', panelChoice = 'auto', version = 0;
   function render(value) {
-    const language = value === 'ru' ? 'ru' : 'en';
+    current = ['ru','en'].includes(value) ? value : 'auto';
+    const language = resolvedLanguage(current === 'auto' ? panelChoice : current);
     document.documentElement.lang = language;
     document.title = copy[language][document.body.dataset.page === 'privacy' ? 'privacyTitle' : 'title'];
     document.querySelectorAll('[data-copy]').forEach(element => {
@@ -259,9 +282,61 @@
       if (typeof value === 'string') element.textContent = value;
     });
     document.querySelectorAll('[data-beta-link]').forEach(link => { link.href = language === 'ru' ? 'https://beforeword.xyz/text-mode/' : 'https://beforeword.xyz/text-mode/en/'; });
-    document.querySelectorAll('[data-language]').forEach(button => button.setAttribute('aria-pressed', String(button.dataset.language === language)));
-    document.querySelector('.languages').setAttribute('aria-label', language === 'ru' ? 'Язык' : 'Language');
+    const ru = language === 'ru';
+    const label = ru ? 'Язык справки' : 'Help language';
+    document.querySelector('.locale-label').textContent = label;
+    picker.title = label;
+    const auto = picker.querySelector('option[value="auto"]');
+    auto.textContent = ru ? 'Автоматически' : 'Automatic';
+    auto.title = ru ? 'По языку интерфейса. Если перевода нет, откроется английская версия.' : 'Follow the interface language. When unavailable, use English.';
+    const choice = current === 'auto' ? 'auto' : language;
+    picker.querySelector('option[value="' + choice + '"]').selected = true;
   }
-  document.querySelectorAll('[data-language]').forEach(button => button.addEventListener('click', () => render(button.dataset.language)));
-  render(navigator.language.toLowerCase().startsWith('ru') ? 'ru' : 'en');
+  function warn(write) {
+    notice.textContent = document.documentElement.lang === 'ru'
+      ? write ? 'Язык изменён только на этой странице. Сохранить выбор не удалось.' : 'Не удалось прочитать настройки языка. Используется язык браузера, если доступен.'
+      : write ? 'Language changed on this page only. Your choice could not be saved.' : 'Language settings unavailable. Using the browser language where supported.';
+    notice.hidden = false;
+  }
+  async function load() {
+    const token = ++version;
+    if (!storage?.get) return;
+    try {
+      const saved = await storage.get(['language', 'helpLanguage']);
+      if (token === version) {
+        panelChoice = preferredTag(saved?.language);
+        render(saved?.helpLanguage);
+      }
+    } catch { if (token === version) warn(false); }
+  }
+  function changed(changes, area) {
+    if (area && area !== 'local') return;
+    if (!Object.hasOwn(changes, 'language') && !Object.hasOwn(changes, 'helpLanguage')) return;
+    if (changes.language) panelChoice = preferredTag(changes.language.newValue);
+    if (changes.helpLanguage) {
+      ++version;
+      notice.hidden = true;
+      render(changes.helpLanguage.newValue);
+    } else if (current === 'auto') {
+      render('auto');
+      void load();
+    }
+  }
+  picker.addEventListener('change', async () => {
+    const next = picker.value;
+    if (!['auto', 'en', 'ru'].includes(next)) return;
+    const token = ++version;
+    notice.hidden = true;
+    render(next);
+    try {
+      if (!storage?.set) throw new Error('Local storage unavailable');
+      await storage.set({helpLanguage: next});
+    } catch { if (token === version) warn(true); }
+  });
+  if (storage?.onChanged?.addListener) storage.onChanged.addListener(changed);
+  else globalThis.chrome?.storage?.onChanged?.addListener?.(changed);
+  globalThis.addEventListener?.('languagechange', () => { if (current === 'auto') render(current); });
+  globalThis.addEventListener?.('pageshow', event => { if (event.persisted) void load(); });
+  render('auto');
+  void load();
 })();

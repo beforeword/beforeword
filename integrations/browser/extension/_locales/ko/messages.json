@@ -1,0 +1,11 @@
+{
+  "extensionName": {
+    "message": "beforeword — 베타"
+  },
+  "extensionDescription": {
+    "message": "원문 그대로의 인용문과 덧붙인 설명을 나란히 표시합니다. 말은 그 말이 가리키는 것이 되지 않습니다."
+  },
+  "actionTitle": {
+    "message": "선택한 텍스트를 beforeword에서 열기"
+  }
+}

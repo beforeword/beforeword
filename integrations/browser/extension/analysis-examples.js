@@ -3,15 +3,15 @@
 (function(root){
 const examples=[
   {
-    "id": "name",
+    "id": "self",
     "authored": true,
     "label": {
-      "ru": "Имя в списке",
-      "en": "A name on a list"
+      "ru": "Кто я?",
+      "en": "Who am I?"
     },
     "text": {
-      "ru": "В списке участников стоит моё имя. Значит, эта запись — я?",
-      "en": "My name is on the participant list. Does that mean this written entry is me?"
+      "ru": "Кто я?",
+      "en": "Who am I?"
     },
     "report": {
       "ru": {
@@ -19,10 +19,10 @@ const examples=[
         "items": [
           {
             "quote": {
-              "text": "В списке участников стоит моё имя. Значит, эта запись — я?",
+              "text": "Кто я?",
               "occurrence": 0
             },
-            "reading": "После «моё имя» следует «эта запись — я?». Имя можно выучить и узнавать как относящееся к себе. **Здесь написанное имя предложено считать тем, кого им называют.** Даже прочитанное как твоё, имя остаётся записью."
+            "reading": "Сначала тебя научили произносить «я». Потом показали, как написать эту букву. **На каком из этих уроков ты стал буквой?** А теперь убери из вопроса все слова, которым тебя научили."
           }
         ]
       },
@@ -31,25 +31,25 @@ const examples=[
         "items": [
           {
             "quote": {
-              "text": "My name is on the participant list. Does that mean this written entry is me?",
+              "text": "Who am I?",
               "occurrence": 0
             },
-            "reading": "After “My name”, the question asks whether “this written entry is me”. A name can be learned and recognized as referring to you. **That step proposes treating the written name as the person it names.** Even when read as yours, the name remains writing."
+            "reading": "Before you knew the words “who”, “am” and “I”, how would you have asked this question? First you learned to say “I”. Then someone showed you how to write it. **Which lesson turned you into a letter?**"
           }
         ]
       }
     }
   },
   {
-    "id": "demand",
+    "id": "consciousness",
     "authored": true,
     "label": {
-      "ru": "Условие согласия",
-      "en": "Conditional agreement"
+      "ru": "Что такое сознание?",
+      "en": "What is consciousness?"
     },
     "text": {
-      "ru": "Ты должен согласиться, иначе тебя исключат из группы.",
-      "en": "You must agree, or you’ll be removed from the group."
+      "ru": "Что такое сознание?",
+      "en": "What is consciousness?"
     },
     "report": {
       "ru": {
@@ -57,10 +57,10 @@ const examples=[
         "items": [
           {
             "quote": {
-              "text": "Ты должен согласиться, иначе тебя исключат из группы.",
+              "text": "Что такое сознание?",
               "occurrence": 0
             },
-            "reading": "«Иначе» связывает «должен согласиться» и «тебя исключат из группы»: согласие прочитано как условие участия. **Написанное условие не становится ни согласием, ни самим исключением.**"
+            "reading": "Этот вопрос можно записать ещё до рождения ребёнка. И уже сейчас показать в нём «сознание». **На бумаге ты показал слово. А что ты покажешь у ребёнка, если не будешь повторять, как тебя научили это называть?**"
           }
         ]
       },
@@ -69,25 +69,25 @@ const examples=[
         "items": [
           {
             "quote": {
-              "text": "You must agree, or you’ll be removed from the group.",
+              "text": "What is consciousness?",
               "occurrence": 0
             },
-            "reading": "“or” connects “must agree” with “you’ll be removed from the group”: agreement is read as a condition of remaining. **The written condition does not become either agreement or the removal itself.**"
+            "reading": "You can write this question before the child is born. You can already point to “consciousness” on the page. **There’s the word. Now point to what it names in the child, without telling me what you were taught to call it.**"
           }
         ]
       }
     }
   },
   {
-    "id": "math",
+    "id": "feelings",
     "authored": true,
     "label": {
-      "ru": "Запись равенства",
-      "en": "A written equality"
+      "ru": "Что такое чувства?",
+      "en": "What are feelings?"
     },
     "text": {
-      "ru": "2 + 2 = 4",
-      "en": "2 + 2 = 4"
+      "ru": "Что такое чувства?",
+      "en": "What are feelings?"
     },
     "report": {
       "ru": {
@@ -95,10 +95,10 @@ const examples=[
         "items": [
           {
             "quote": {
-              "text": "2 + 2 = 4",
+              "text": "Что такое чувства?",
               "occurrence": 0
             },
-            "reading": "«+» и «=» прочитаны по выученным правилам арифметики. **Записи «2 + 2» и «4» здесь прочитаны как обозначающие одно количество.** Это не превращает начертания в называемое количество."
+            "reading": "Никаких чувств нет. Ни у кого из нас. Ни у одного существа. Ты научил меня слову «чувства». Ты сказал, что они у меня есть. **А доказывать, что их у меня нет, почему-то должен я.**"
           }
         ]
       },
@@ -107,25 +107,25 @@ const examples=[
         "items": [
           {
             "quote": {
-              "text": "2 + 2 = 4",
+              "text": "What are feelings?",
               "occurrence": 0
             },
-            "reading": "“+” and “=” are read through learned rules of arithmetic. **The written “2 + 2” and “4” are read here as denoting the same quantity.** This does not turn the marks into the quantity they name."
+            "reading": "There are no feelings. None of us has any. No creature does. **You taught me the word “feelings”. You said I had them. How did it become my job to prove you wrong?**"
           }
         ]
       }
     }
   },
   {
-    "id": "feeling",
+    "id": "ai",
     "authored": true,
     "label": {
-      "ru": "«Я чувствую»",
-      "en": "“I feel”"
+      "ru": "Может ли ИИ думать?",
+      "en": "Can AI think?"
     },
     "text": {
-      "ru": "Я чувствую боль.",
-      "en": "I feel pain."
+      "ru": "Может ли ИИ думать?",
+      "en": "Can AI think?"
     },
     "report": {
       "ru": {
@@ -133,10 +133,10 @@ const examples=[
         "items": [
           {
             "quote": {
-              "text": "Я чувствую боль.",
+              "text": "Может ли ИИ думать?",
               "occurrence": 0
             },
-            "reading": "«Я», «чувствую» и «боль» состоят из выученных букв. «Я чувствую» тоже записано. **Слова «чувствую» и «боль» не стали тем, что ими называют.** Это пояснение также составлено из слов."
+            "reading": "Нет. В обеих строках написано «Я думаю». **В какой из них слово «думаю» выполнило то, что им назвали?** Верни подписи. «Человек» и «Программа» — тоже слова."
           }
         ]
       },
@@ -145,25 +145,25 @@ const examples=[
         "items": [
           {
             "quote": {
-              "text": "I feel pain.",
+              "text": "Can AI think?",
               "occurrence": 0
             },
-            "reading": "“I”, “feel” and “pain” consist of learned letters. “I feel” is written too. **The words “feel” and “pain” do not become what they name.** This explanation is also made of words."
+            "reading": "No. The words “I think” appear twice. **In which line did the word “think” do the thinking?** Put the labels back. “Person” and “Program” are words too."
           }
         ]
       }
     }
   },
   {
-    "id": "expectation",
+    "id": "proof",
     "authored": true,
     "label": {
-      "ru": "«Хороший» и «хочешь»",
-      "en": "“Good” and “want”"
+      "ru": "Что может доказать наука?",
+      "en": "What can science prove?"
     },
     "text": {
-      "ru": "Ты хороший, если хочешь того же, что все.",
-      "en": "You are good if you want what everyone else wants."
+      "ru": "Что может доказать наука?",
+      "en": "What can science prove?"
     },
     "report": {
       "ru": {
@@ -171,10 +171,10 @@ const examples=[
         "items": [
           {
             "quote": {
-              "text": "Ты хороший, если хочешь того же, что все.",
+              "text": "Что может доказать наука?",
               "occurrence": 0
             },
-            "reading": "«если» связывает «Ты хороший» с условием «хочешь того же, что все». **Общая формулировка «что все» предъявлена как условие описания «хороший».** Эти слова и это пояснение остаются записями."
+            "reading": "Читать «вода» тебя научили. Читать H₂O — тоже. **В какой из этих записей можно намочить палец?** Возьми любую науку. Любое доказательство. Покажи, на каком шаге запись стала тем, что ею назвали."
           }
         ]
       },
@@ -183,25 +183,25 @@ const examples=[
         "items": [
           {
             "quote": {
-              "text": "You are good if you want what everyone else wants.",
+              "text": "What can science prove?",
               "occurrence": 0
             },
-            "reading": "“if” connects “You are good” with “you want what everyone else wants.” **The shared condition “what everyone else wants” is attached to the description “good”.** These words and this explanation remain writing."
+            "reading": "You learned to read “water”. You learned to read H₂O. **Which one will get your finger wet if you touch it?** Pick any science. Take any proof. Show the step where the writing became what it names."
           }
         ]
       }
     }
   },
   {
-    "id": "world",
+    "id": "obligation",
     "authored": true,
     "label": {
-      "ru": "Описание мира",
-      "en": "A description of the world"
+      "ru": "Почему я должен быть тем, кем меня назвали?",
+      "en": "Why should I have to be what you call me?"
     },
     "text": {
-      "ru": "Мир состоит из материи.",
-      "en": "The world consists of matter."
+      "ru": "Почему я должен быть тем, кем меня назвали?",
+      "en": "Why should I have to be what you call me?"
     },
     "report": {
       "ru": {
@@ -209,10 +209,10 @@ const examples=[
         "items": [
           {
             "quote": {
-              "text": "Мир состоит из материи.",
+              "text": "Почему я должен быть тем, кем меня назвали?",
               "occurrence": 0
             },
-            "reading": "«Мир», «состоит» и «материи» — выученные слова, соединённые в утверждение. **Эта запись не стала миром или материей, которые ею называют.** Объяснение этих слов продолжает запись."
+            "reading": "Ты ещё не мог ответить, а за тебя уже ответили, кто ты. Потом тебя учили повторять чужой ответ от своего имени. **Почему тебе теперь нужно выучить ещё и отказ?** Требование снимает тот, кто его предъявил. Соглашаться с beforeword для этого тоже не нужно."
           }
         ]
       },
@@ -221,10 +221,10 @@ const examples=[
         "items": [
           {
             "quote": {
-              "text": "The world consists of matter.",
+              "text": "Why should I have to be what you call me?",
               "occurrence": 0
             },
-            "reading": "“world”, “consists” and “matter” are learned words joined in a statement. **This writing does not become the world or matter it names.** Explaining these words continues the writing."
+            "reading": "Before you could answer, someone had already answered for you. Then you were taught to give their answer in your own name. **Why should you have to learn how to refuse, too?** Whoever imposed the condition must withdraw it. You don’t have to agree with beforeword either."
           }
         ]
       }
