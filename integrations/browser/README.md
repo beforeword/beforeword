@@ -12,9 +12,9 @@ Download and unzip the archive. Open `chrome://extensions`, turn on **Developer 
 
 Скачайте и распакуйте архив. Откройте `chrome://extensions`, включите **Режим разработчика** и нажмите **Загрузить распакованное расширение**. Выберите папку с файлом `manifest.json`. Закрепите beforeword в меню расширений. Выделите текст на странице и нажмите значок на панели инструментов. В боковой панели можно включить кнопку на самом сайте.
 
-The package includes 25 Chrome locales. The panel language and the language of the reading can be selected separately. The hosted service responds in English or Russian. For other languages, connect a supported provider and select a model that supports the language you need.
+The panel has 18 interface languages. The package includes 25 Chrome locales. The panel language and the language of the reading can be selected separately. The hosted service responds in English or Russian. For other languages, connect a supported provider and select a model that supports the language you need.
 
-В расширении 25 локалей Chrome. Язык панели и язык пояснения выбираются отдельно. Встроенный сервис даёт пояснения на русском и английском. Для других языков подключите своего провайдера и выберите модель, которая поддерживает нужный язык.
+У панели 18 языков интерфейса. Пакет содержит 25 локалей Chrome. Язык панели и язык пояснения выбираются отдельно. Встроенный сервис даёт пояснения на русском и английском. Для других языков подключите своего провайдера и выберите модель, которая поддерживает нужный язык.
 
 The extension embeds the full English [Text Mode 1.5.0 instruction](../../assets/core.en.txt). The [Russian text](../../assets/core.ru.txt) is available separately. The instruction and extension have separate versions. [PROVENANCE.json](PROVENANCE.json) records earlier builds.
 
@@ -67,6 +67,6 @@ Real browser interaction, provider account eligibility and live model responses 
 
 The introductory connection uses beforeword and OpenAI. Personal API keys are held temporarily by the extension and requests go to the explicitly selected provider. Model discovery sends the key without the selected passage. Neither a prepared example nor ordinary selection starts a model request.
 
-The published data policy is [available in English](https://beforeword.xyz/extensions/privacy/en/) and [Russian](https://beforeword.xyz/extensions/privacy/).
+The published data policy is [available in English](PRIVACY.en.md) and [Russian](PRIVACY.ru.md).
 
 The retained `manifest.safari.json` is a historical 0.5.6 template outside the Chrome package. It is not a tested or signed Safari 0.6.0 release. The optional server uses the full 1.5.0 instruction by default. The `candidate-1.3.6` profile remains a separately selected historical experiment. These source files and tests do not establish deployment, native installation or store approval.
