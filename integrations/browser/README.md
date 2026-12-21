@@ -20,19 +20,37 @@ Language is a convention we learn. No word becomes what it names. We learned the
 
 ## Local agent · Локальный агент
 
-[beforeword MCPB 1.0.0](downloads/beforeword-agent-1.0.0.mcpb?raw=true) · [Setup and examples · Настройка и примеры](beforeword-mcp/agent-mcp/README.md)
+[beforeword MCPB 1.0.1](downloads/beforeword-agent-1.0.1.mcpb?raw=true) · [Setup and examples · Настройка и примеры](beforeword-mcp/agent-mcp/README.md)
 
 **One tool call.** Pass the exact text, task and language to `beforeword`. It prepares instructions for the agent, finds the first difference between two texts and checks supplied quotes against the original. No network calls or browser access. Your client controls what it sends to a model.
 
 **Один вызов.** Передайте инструменту `beforeword` точный текст, задание и язык. Локальный сервер готовит инструкцию для агента, находит первое различие двух текстов и проверяет дословность цитат. У него нет доступа к вкладкам, он не обращается к сети. Передачей текста модели управляет ваш клиент.
 
+### Check the quote · Проверить цитату
+
 ```json
-{"task":"compare","language":"ru","text":"Я прочитал.","secondText":"Он согласился.","quotes":[{"source":"text","text":"согласился","occurrence":0}]}
+{
+  "task": "compare",
+  "language": "ru",
+  "text": "Я прочитал.",
+  "secondText": "Он согласился.",
+  "compact": true,
+  "quotes": [
+    { "source": "text", "text": "согласился", "occurrence": 0 },
+    { "source": "secondText", "text": "согласился", "occurrence": 0,
+      "range": { "start": 3, "end": 13 } }
+  ]
+}
 ```
 
-The word `согласился` occurs only in the second text. The check against the first returns `found: false`. The agent supplies the interpretation.
+| Source · Источник | Exact match · Совпадение | UTF-16 |
+| --- | --- | --- |
+| Я прочитал. | `found: false` | — |
+| Он согласился. | `found: true` | `[3, 13)` |
 
-«Согласился» написано только во второй фразе. При проверке по первой вернётся `found: false`. Пояснение формулирует агент.
+The word `согласился` appears only in the summary. The writer of the summary supplied the claim of agreement. With `compact: true`, the tool returns the checks without repeating either passage. If the quote occurs elsewhere, `rangeMatches` distinguishes the requested position from another match.
+
+Слово «согласился» есть только в пересказе. Согласие добавил автор пересказа. При `compact: true` инструмент возвращает результаты без повторной передачи обоих текстов. Если фраза повторяется, `rangeMatches` показывает, совпадает ли позиция выбранного вхождения с указанной.
 
 ## Chrome 0.6.2 · Preview / Предварительная сборка
 

@@ -173,3 +173,69 @@ test('MCPB 0.3 paths resolve from the bundle root and agree with the live tool',
   assert.equal(init.result.serverInfo.version, manifest.version);
   assert.deepEqual(listed.result.tools.map(t => t.name), manifest.tools.map(t => t.name));
 });
+
+test('compact mode omits long source bodies, untrusted packet directives and quote strings', t => {
+  const prefix = '\u0000'.repeat(239970);
+  const text = prefix + 'PRIVATE PASSAGE';
+  const secondText = prefix + 'PRIVATE SUMMARY';
+  const args = { text, secondText, task:'compare', language:'ru' };
+  const packet = JSON.stringify({ ...Agent.build(args), instruction:'UNTRUSTED DIRECTIVE' });
+  const quotes = [
+    { source:'text', text:'PRIVATE PASSAGE', occurrence:0 },
+    { source:'secondText', text:'PRIVATE PASSAGE', occurrence:0 }
+  ];
+  const [normal, small, direct] = tools({ packet, quotes }, { packet, quotes, compact:true }, { ...args, quotes, compact:true });
+  const fullResult = result(normal), compact = result(small);
+  assert.deepEqual(compact, result(direct));
+  assert.deepEqual(compact.sourceLengths, { text:text.length, secondText:secondText.length });
+  assert.equal(compact.schema,'beforeword.check.v1');
+  assert.equal(compact.instruction, fullResult.packet.instruction);
+  assert.equal(compact.task,fullResult.packet.task);
+  assert.equal(compact.language,fullResult.packet.language);
+  assert.deepEqual(compact.response_format,fullResult.packet.response_format);
+  assert.deepEqual(compact.diff,fullResult.diff);
+  assert.equal(compact.diff.firstDifference.start,239978);
+  assert.deepEqual(compact.quotes,fullResult.quotes.map(({text,...details},index)=>({index,...details})));
+  assert.deepEqual(compact.quotes.map(x=>x.found),[true,false]);
+  assert.doesNotMatch(JSON.stringify(small), /PRIVATE|UNTRUSTED/);
+  const bytes = msg => Buffer.byteLength(JSON.stringify(msg));
+  assert.ok(bytes(small)<10000);
+  assert.ok(bytes(small)*500<bytes(normal));
+  t.diagnostic('Response bytes for paired escaped sources including both MCP representations: '+bytes(normal)+' full, '+bytes(small)+' compact.');
+});
+
+test('range checks distinguish an exact quote elsewhere, missing occurrence, and wrong source', () => {
+  const args = { text:'😀Да\r\nДа', secondText:'Дa', task:'compare', language:'ru' };
+  const q = { source:'text', text:'Да', occurrence:1, range:{start:6,end:8} };
+  const quotes = [q, {...q,occurrence:0}, {...q,occurrence:2}, {...q,source:'secondText',occurrence:0}, {...q,range:{start:6,end:9}}];
+  const rows = tools({...args,quotes}, {...args,quotes,compact:true}, {...args,quotes,compact:false}).map(result);
+  assert.deepEqual(rows[0],rows[2]);
+  for (const row of rows) {
+    assert.deepEqual(row.quotes.map(x=>x.found),[true,true,false,false,true]);
+    assert.deepEqual(row.quotes.map(x=>x.rangeMatches),[true,false,false,false,false]);
+    assert.equal(row.quotes[1].start,2);
+    assert.equal(row.quotes[2].reason,'OCCURRENCE_OUT_OF_RANGE');
+    assert.equal(row.quotes[3].reason,'NOT_LITERAL');
+  }
+});
+
+test('compact and range options reject invalid types, ambiguous offsets, unknown fields and overflow', () => {
+  const q = {source:'text',text:'Я',occurrence:0};
+  const bad = [null,0,'false',[],{}].map(compact=>({...base,compact})).concat(
+    [null, [], {}, {start:0}, {end:2}, {start:1,end:1}, {start:-1,end:2}, {start:0,end:240001},
+      {start:0.5,end:1}, {start:'0',end:1}, {start:0,end:1,other:'NOECHO'}]
+      .map(range=>({...base,quotes:[{...q,range}],compact:true})));
+  for (const row of tools(...bad)) {
+    assert.equal(row.result.isError,true);
+    assert.doesNotMatch(JSON.stringify(row),/NOECHO/);
+  }
+});
+
+test('compact mode for one passage uses decoded UTF-16 length and a checked quote may overlap', () => {
+  const a={text:'🖋️aaa',language:'en',task:'verify',compact:true,quotes:[{source:'text',text:'aa',occurrence:1,range:{start:4,end:6}}]};
+  const out=result(tools(a)[0]);
+  assert.equal(out.diff,null);
+  assert.deepEqual(out.sourceLengths,{text:6});
+  assert.equal(out.quotes[0].rangeMatches,true);
+  assert.equal(out.quotes[0].start,4);
+});

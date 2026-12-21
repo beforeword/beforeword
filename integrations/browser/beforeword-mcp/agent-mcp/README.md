@@ -22,6 +22,24 @@ node --test test-server.cjs
 node server.cjs
 ```
 
+### Быстрая проверка · Quick check
+
+«Я прочитал.» В пересказе — «Он согласился.» Согласие добавил автор пересказа. При проверке по первому тексту цитата «согласился» не найдена. При проверке по второму она занимает позиции [3,13). И первое, и второе предложение состоят из выученных условных знаков. Ни одно слово не становится тем, что называет. «Называет» и «исключение» — тоже выученные слова.
+
+“I read it.” The summary says “He agreed.” The person who wrote the summary added agreement. Check “agreed” against each passage. It occurs only in the summary, at [3,9). Both sentences use conventions we learned. No word becomes what it names. We learned “names” and “exception” too.
+
+```json
+{"task":"compare","text":"Я прочитал.","secondText":"Он согласился.","language":"ru","compact":true,"quotes":[{"source":"text","text":"согласился","occurrence":0},{"source":"secondText","text":"согласился","occurrence":0,"range":{"start":3,"end":13}}]}
+```
+
+```json
+{"task":"compare","text":"I read it.","secondText":"He agreed.","language":"en","compact":true,"quotes":[{"source":"text","text":"agreed","occurrence":0},{"source":"secondText","text":"agreed","occurrence":0,"range":{"start":3,"end":9}}]}
+```
+
+Если оба текста уже есть у агента, добавьте `"compact":true` к аргументам вызова. Режим работает также с `packet`. Ответ `beforeword.check.v1` содержит задание, язык, инструкцию, формат ответа, длины исходников, первое различие и результаты проверки по номеру цитаты. Первый символ различия с каждой стороны может попасть в результат. При разборе используйте исходные тексты из вызова. В проверке `range` необязателен. `found` сообщает о буквальном совпадении для выбранного вхождения. `rangeMatches` отдельно указывает, совпадают ли обе заданные позиции. Совпадение не подтверждает вывод. Без `compact` сохраняется полный ответ 1.0.0.
+
+When your agent already has the passages, add `"compact":true` to the tool arguments. This also works with `packet`. The `beforeword.check.v1` result includes the task, language, instruction, response format, source lengths, first difference and quote checks by index. Each side of the first difference can include one original code point. Read the original passages from your call. An optional `range` checks both positions. `found` reports a literal match at the chosen occurrence and `rangeMatches` independently reports whether the two offsets match. A literal match cannot validate the conclusion. Leave out `compact` to get the full 1.0.0 response.
+
 ### Настройка клиента · Client launch example
 
 Укажите абсолютный путь к серверу. Название раздела настроек зависит от клиента.  
@@ -68,4 +86,4 @@ Use `text` alone for `read` and `verify`. Only `compare` requires `secondText`. 
 - `quotes[].found: false` — нет точного совпадения или выбранного вхождения. See `reason` and `matches` for a missing quote or an out-of-range occurrence.
 - До 240 000 единиц UTF-16 на источник, до 32 цитат по 1 200 единиц. Up to 240,000 UTF-16 units per source, 32 quotes of up to 1,200 units each.
 - MCP stdio · UTF-8 · JSON-RPC 2.0 · 4 MiB per input line · 32 nesting levels · 2025-11-25, 2025-06-18, 2025-03-26.
-- Для упаковки MCPB скопируйте `manifest.json` в корень комплекта. For MCPB packaging copy `manifest.json` to the root and include `agent-mcp/server.cjs`, `extension/agent-core.js`, `extension/analysis-core.js` and `extension/icons/icon-128.png`.
+- При упаковке MCPB сохраните `manifest.json` в корне комплекта. For MCPB packaging keep `manifest.json` at the root and include `agent-mcp/server.cjs`, `extension/agent-core.js`, `extension/analysis-core.js` and `extension/icons/icon-128.png`.
