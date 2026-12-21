@@ -39,7 +39,8 @@ def source_bundle():
                 continue
             if path.is_symlink():
                 raise ValueError('Source bundle refuses symlinks: ' + str(path.relative_to(ROOT)))
-            if path.is_file() and (path.suffix in ('.py', '.cjs', '.mjs', '.md', '.txt', '.json', '.jsonl', '.html', '.svg', '.css', '.js', '.yml', '.yaml', '.woff', '.woff2', '.png') or path.name in ('LICENSE', '.gitignore')) and path.name != 'release.json' and not path.is_relative_to(ROOT / 'catalog' / 'packages'):
+            browser_art = path.suffix == '.webp' and path.parent == ROOT / 'integrations/browser/extension/assets'
+            if path.is_file() and (browser_art or path.suffix in ('.py', '.cjs', '.mjs', '.md', '.txt', '.json', '.jsonl', '.html', '.svg', '.css', '.js', '.yml', '.yaml', '.woff', '.woff2', '.png') or path.name in ('LICENSE', '.gitignore')) and path.name != 'release.json' and not path.is_relative_to(ROOT / 'catalog' / 'packages'):
                 files[path.relative_to(ROOT).as_posix()] = path.read_bytes()
     files['SKILL.md'] = (ROOT / 'SKILL.md').read_bytes()
     for name in ('README.md', 'README.ru.md', 'CHANGELOG.md', 'LICENSE', 'LICENSE.txt', 'LICENSE.md', '.gitignore'):

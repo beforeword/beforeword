@@ -161,6 +161,11 @@ class DownloadTests(unittest.TestCase):
         prefix = "beforeword/integrations/browser/"
         with zipfile.ZipFile(io.BytesIO(raw)) as archive:
             names = archive.namelist()
+            # The build inside the toolkit must have the same artwork as the panel.
+            artwork = sorted((ROOT / "integrations/browser/extension/assets").glob("*.webp"))
+            self.assertTrue(artwork)
+            for image in artwork:
+                self.assertEqual(archive.read(prefix + "extension/assets/" + image.name), image.read_bytes())
             self.assertFalse(any(set(Path(name).parts) & {"node_modules", "build", "__pycache__", ".git"} for name in names))
             self.assertFalse(any(Path(name).name in {".env", "quotas.sqlite", "quotas.sqlite-wal", "quotas.sqlite-shm"} for name in names))
             for name in ("extension/manifest.json", "extension/privacy.html", "extension/providers.js", "tools/build-chrome.py", "tools/test-panel-privacy.cjs", "server/index.cjs", "server/store.cjs", "server/answer.cjs", "app.js", "package.json", "package-lock.json", "README.md"):
