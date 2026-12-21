@@ -1,0 +1,11 @@
+{
+  "extensionName": {
+    "message": "beforeword — BÈTA"
+  },
+  "extensionDescription": {
+    "message": "Een letterlijk citaat naast de toegevoegde uitleg. Een woord wordt niet wat het benoemt."
+  },
+  "actionTitle": {
+    "message": "Geselecteerde tekst openen in beforeword"
+  }
+}

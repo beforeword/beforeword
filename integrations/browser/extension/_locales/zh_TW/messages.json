@@ -1,0 +1,11 @@
+{
+  "extensionName": {
+    "message": "beforeword — 測試版"
+  },
+  "extensionDescription": {
+    "message": "將逐字引文與補充說明並列顯示。詞不會成為它所指稱的事物。"
+  },
+  "actionTitle": {
+    "message": "在 beforeword 中開啟所選文字"
+  }
+}

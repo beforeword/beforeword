@@ -1,0 +1,11 @@
+{
+  "extensionName": {
+    "message": "beforeword — BETA"
+  },
+  "extensionDescription": {
+    "message": "Uma citação literal ao lado da explicação acrescentada. Uma palavra não se torna naquilo que nomeia."
+  },
+  "actionTitle": {
+    "message": "Abrir o texto selecionado no beforeword"
+  }
+}

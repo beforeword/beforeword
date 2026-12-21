@@ -1,0 +1,11 @@
+{
+  "extensionName": {
+    "message": "beforeword — बीटा"
+  },
+  "extensionDescription": {
+    "message": "हूबहू उद्धरण के साथ जोड़ी गई व्याख्या। शब्द उस चीज़ में नहीं बदल जाता जिसे वह नाम देता है।"
+  },
+  "actionTitle": {
+    "message": "चुने हुए टेक्स्ट को beforeword में खोलें"
+  }
+}

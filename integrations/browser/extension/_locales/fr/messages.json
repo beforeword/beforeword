@@ -1,0 +1,11 @@
+{
+  "extensionName": {
+    "message": "beforeword — BÊTA"
+  },
+  "extensionDescription": {
+    "message": "La citation exacte et l’explication ajoutée, côte à côte. Un mot ne devient pas ce qu’il nomme."
+  },
+  "actionTitle": {
+    "message": "Ouvrir le texte sélectionné dans beforeword"
+  }
+}

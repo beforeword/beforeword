@@ -27,15 +27,59 @@
     if (!/\p{L}/u.test(lookup) || !/^[\p{L}\p{M}\p{N}\p{Zs}’'\-‑.]+$/u.test(lookup) || lookup.split(/\p{Zs}+/u).length > 8) fail('INVALID_INPUT');
     return lookup;
   }
-  function tokenize(text) {
+  // The edition is always one of the original two hosts. A source language
+  // only selects a heading on the English page, never a new network origin.
+  function languageTag(tag) {
+    if (typeof tag !== 'string' || !/^[a-z]{2,3}(?:-[a-z0-9]{1,8})*$/i.test(tag)) return null;
+    try {
+      const code = new Intl.Locale(tag).language;
+      return code && code !== 'und' ? code : null;
+    } catch { return null; }
+  }
+  const sectionNames = new Map();
+  function sectionName(tag) {
+    const code = languageTag(tag);
+    if (!code) return null;
+    if (code === 'ru') return 'Russian';
+    if (code === 'en') return 'English';
+    if (!sectionNames.has(code)) {
+      try {
+        const label=new Intl.DisplayNames(['en'], {type:'language',fallback:'none'}).of(code);
+        if (!label || label === code || /[\p{C}#]/u.test(label)) return null;
+        sectionNames.set(code,label);
+      } catch { return null; }
+    }
+    return sectionNames.get(code);
+  }
+  function sectionFor(language, options) {
+    const tag = options.sourceLanguage === undefined ? language : languageTag(options.sourceLanguage);
+    if (tag === language) return {tag, name:language === 'ru' ? 'Русский' : 'English'};
+    if (language !== 'en' || !tag) fail('INVALID_INPUT');
+    const name=sectionName(tag);
+    if (!name) fail('INVALID_INPUT');
+    return {tag,name};
+  }
+  function tokenize(text, tag='auto') {
     if (typeof text !== 'string') fail('INVALID_INPUT');
     const segments = [];
     const expression = /[\p{L}\p{M}\p{N}]+(?:[’'\-‑][\p{L}\p{M}\p{N}]+)*/gu;
     let offset = 0;
+    // Split unspaced scripts locally. Keep exact offsets into the original
+    // UTF-16 text, including mixed-script neighbours and joining marks.
+    const continuous=/[\p{Script=Han}\p{Script=Hiragana}\p{Script=Katakana}\p{Script=Thai}\p{Script=Khmer}\p{Script=Myanmar}\p{Script=Lao}]/u;
+    let segmenter;
+    if (continuous.test(text) && typeof Intl.Segmenter==='function') {
+      try { segmenter=new Intl.Segmenter(languageTag(tag)||undefined,{granularity:'word'}); } catch {}
+    }
     for (const match of text.matchAll(expression)) {
       if (match.index > offset) segments.push({ text: text.slice(offset, match.index), start: offset, end: match.index, isWord: false });
       const end = match.index + match[0].length;
-      segments.push({ text: match[0], start: match.index, end, isWord: true });
+      if (segmenter && continuous.test(match[0])) {
+        for (const part of segmenter.segment(match[0])) {
+          const start=match.index+part.index;
+          segments.push({text:part.segment,start,end:start+part.segment.length,isWord:part.isWordLike===true});
+        }
+      } else segments.push({ text: match[0], start: match.index, end, isWord: true });
       offset = end;
     }
     if (offset < text.length) segments.push({ text: text.slice(offset), start: offset, end: text.length, isWord: false });
@@ -73,6 +117,7 @@
   }
   function parseResponse(payload, query, language, options = {}) {
     const lookup = validate(query, language);
+    const section = sectionFor(language,options);
     const transformations = lookup === query ? [] : ['trim'];
     if (payload?.error) {
       if (payload.error.code === 'missingtitle') return { query, lookup, language, status: 'missing', entries: [], source: null, transformations };
@@ -103,7 +148,12 @@
     const entries = [];
     let active = false, sawLanguage = false, pos = '', sectionId = '', definitions = false, current = null, count = 0, omitted = 0;
     const languageLevel = language === 'en' ? 2 : 1;
-    const languageName = language === 'en' ? 'English' : 'Русский';
+    const languageName = section.name;
+    if (section.tag !== language) {
+      source.sectionName = languageName;
+      source.languageTag = section.tag;
+      source.name += ' · ' + languageName;
+    }
 
     function newEntry(id, label) {
       current = { id: `${language}:${parsed.revid}:${id}:${entries.length + 1}`, word: parsed.title, pos: label, senses: [] };
@@ -138,7 +188,18 @@
         const label = rendered(heading.textContent || '');
         if (level === languageLevel) {
           active = label === languageName;
-          if (active) sawLanguage = true;
+          if (active) {
+            sawLanguage = true;
+            // Link only to a heading actually present in this revision.
+            if (section.tag !== language && !source.sectionURL) {
+              const headingId=heading.id || heading.querySelector('[id]')?.id;
+              if (headingId && headingId.replace(/_/g,' ') === languageName) {
+                const fragment='#'+encodeURIComponent(headingId);
+                source.url+=fragment;
+                source.sectionURL=source.pageUrl+fragment;
+              }
+            }
+          }
           definitions = false; current = null; pos = ''; sectionId = '';
           continue;
         }
@@ -199,6 +260,7 @@
   }
   async function lookup(word, language, options = {}) {
     const selected = validate(word, language);
+    const section = sectionFor(language,options);
     const controller = new AbortController();
     let timedOut = false;
     const cancel = () => controller.abort();
@@ -214,7 +276,7 @@
     }
     try {
       let result = await request(selected);
-      if (result.status === 'missing' && selected.toLocaleLowerCase(language) !== selected) {
+      if (section.tag === language && result.status === 'missing' && selected.toLocaleLowerCase(language) !== selected) {
         result = await request(selected.toLocaleLowerCase(language));
         result.transformations.unshift('lowercase');
       }
@@ -232,7 +294,7 @@
       options.signal?.removeEventListener('abort', cancel);
     }
   }
-  const api = Object.freeze({ MAX_QUERY, MAX_BYTES, MAX_SENSES, tokenize, lookup, parseResponse, validate });
+  const api = Object.freeze({ MAX_QUERY, MAX_BYTES, MAX_SENSES, tokenize, lookup, parseResponse, validate, languageTag, sectionName });
   root.BeforewordDictionary = api;
   if (typeof module === 'object' && module.exports) module.exports = api;
 })(globalThis);

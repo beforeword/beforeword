@@ -161,13 +161,19 @@ test('the four offline examples switch locally in either language, including the
     const f=await fixture(lang);
     f.click('open');
     assert.equal(f.dialog.open,true);
-    assert.equal(f.get('editor').hidden,true);
-    assert.equal(f.document.activeElement,f.get('close'));
+    assert.equal(f.get('editor').hidden,false);
+    assert.equal(f.document.activeElement,f.get('a'));
+    assert.deepEqual(f.edit(),['','']);
+    assert.equal(f.get('examples').hidden,true);
+    f.click('examples-toggle');
+    assert.equal(f.get('examples-toggle').getAttribute('aria-expanded'),'true');
+    assert.equal(f.get('examples').hidden,false);
     assert.equal(f.get('examples').children.length,4);
     for(const [i,[label,a,b,note]] of examples[lang].entries()){
       const buttons=[...f.get('examples').children];
       assert.equal(buttons[i].textContent,label);
       f.click(buttons[i]);
+      assert.equal(f.get('editor').hidden,true);
       assert.equal(buttons.filter(b=>b.getAttribute('aria-pressed')==='true').length,1);
       assert.equal(buttons[i].getAttribute('aria-pressed'),'true');
       assert.deepEqual(f.view(),[a,b]);

@@ -1,0 +1,11 @@
+{
+  "extensionName": {
+    "message": "beforeword — BETA"
+  },
+  "extensionDescription": {
+    "message": "Das wörtliche Zitat steht neben der ergänzten Erklärung. Ein Wort wird nicht zu dem, was es benennt."
+  },
+  "actionTitle": {
+    "message": "Ausgewählten Text in beforeword öffnen"
+  }
+}

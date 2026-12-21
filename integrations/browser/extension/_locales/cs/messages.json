@@ -1,0 +1,11 @@
+{
+  "extensionName": {
+    "message": "beforeword — BETA"
+  },
+  "extensionDescription": {
+    "message": "Doslovná citace vedle doplněného vysvětlení. Slovo se nestává tím, co pojmenovává."
+  },
+  "actionTitle": {
+    "message": "Otevřít vybraný text v beforeword"
+  }
+}

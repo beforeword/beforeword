@@ -30,3 +30,34 @@
 
 /* Match the current site palette inside the optional, collapsed help. */
 .site-reader .bw-guide{--bw-guide-paper:var(--white);--bw-guide-ink:var(--ink);--bw-guide-muted:var(--muted);--bw-guide-line:var(--line);--bw-guide-soft:var(--soft);font-family:inherit}.site-reader .bw-guide-phrase{font-family:Georgia,"Times New Roman",serif}.site-reader .bw-guide-title{font-weight:500}
+
+/* Append after reading-guide.css. Keep each translated guide in its own direction. */
+.bw-guide[lang] {overflow-wrap:anywhere}
+.bw-guide[lang] :is(.bw-guide-phrase,.bw-guide-quote,.bw-guide-panel-phrase) {
+  min-inline-size:0;max-inline-size:100%;overflow-wrap:anywhere;
+  word-break:normal;letter-spacing:normal;hyphens:none;white-space:pre-wrap;
+}
+.bw-guide[lang] .bw-guide-quote {quotes:auto}
+.bw-guide[lang] :is(.bw-guide-path-item,.bw-guide-control,.bw-guide-analyze){
+  overflow-wrap:anywhere;max-inline-size:100%;white-space:normal;
+}
+.bw-guide[lang] .bw-guide-control {min-inline-size:min(44px,100%)}
+.bw-guide:is([lang=ar],[lang=he],[lang=hi],[lang=th]) :is(.bw-guide-phrase,.bw-guide-quote) {
+  font-family:inherit;line-height:1.65;
+}
+.bw-guide[dir=rtl] .bw-guide-cursor {
+  left:auto;right:18%;transform:translateY(4px) scaleX(-1);
+  transition:right .65s ease,transform .35s ease,opacity .15s;
+}
+.bw-guide[dir=rtl].bw-guide--selecting .bw-guide-phrase {background-position:right center}
+.bw-guide[dir=rtl].bw-guide--selecting .bw-guide-cursor {animation-name:bw-guide-drag-rtl}
+.bw-guide[dir=rtl].bw-guide--playing.bw-guide--at-button .bw-guide-cursor {
+  right:calc(100% - 28px);transform:translateY(0) scaleX(-1);
+}
+@keyframes bw-guide-drag-rtl {from{right:8%}to{right:70%}}
+@media(prefers-reduced-motion:reduce){
+  .bw-guide[dir=rtl] .bw-guide-cursor {transition:none;animation:none}
+}
+
+.bw-guide .bw-guide-open{width:44px;height:44px;min-width:44px;padding:0;border-radius:8px;overflow:hidden}
+.bw-guide .bw-guide-open .bw-guide-brand{display:block;width:42px;height:42px;max-width:100%;object-fit:contain;filter:none!important}

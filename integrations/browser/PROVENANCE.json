@@ -1,7 +1,7 @@
 {
   "kind": "verified recovered extension source",
   "sourceVersion": "0.5.5",
-  "intendedVersion": "0.5.9",
+  "intendedVersion": "0.6.0",
   "source": "Browser source recovered from the 0.5.5 release, matched to its reconstructed Chrome ZIP, then revised for 0.5.6. This file records the baseline rather than certifying final release content.",
   "chromeZipSHA256": "560d56e1b59c92602d1ada8a92ee6fdccf0f6338aabfa5c3872e53de9018c096",
   "canonicalGitRepositoryConfirmed": true,
@@ -185,17 +185,27 @@
   "repository": "https://github.com/beforeword/beforeword",
   "location": "integrations/browser",
   "currentRelease": {
-    "version": "0.5.9",
-    "coreVersion": "1.4.2",
-    "coreSha256": "a4d09af033be6f272b1c05a09fdb29fc412ebf59433466518c2cc2409e818249",
-    "chromeZipSha256": "63a2bf61a2b76d7ce2e32d650b32cdd49d0103c8458048c12e77d3f06efbea91",
-    "runtimeFileCount": 33,
-    "basis": "Selected instruction 1.4.2, one recorded Russian dictionary fallback-label correction, and deterministic local Chrome build. Earlier runtime provenance and 0.5.8 release retained; no deployment, native installation or store submission recorded.",
-    "nativeInstallationVerified": false,
+    "version": "0.6.0",
+    "coreVersion": "1.5.0",
+    "coreSha256": "e0e0bc7fea64c6d6a0c78aec296359fd067060d54a2ea50214e5bad028dc7186",
+    "chromeZipSha256": "fa2d3dea73837f51c385bf15ca53f612e8aa249ee5a2e12e79c166bbc9cbec19",
+    "chromeZipPath": "downloads/beforeword-0.6.0-chrome.zip",
+    "runtimeFileCount": 82,
+    "basis": "Text Mode 1.5.0, localized Chrome runtime, local comparison, selection control and side panel. Built twice from the explicit allowlist and checked member by member.",
     "storeSubmissionVerified": false
   },
   "baselineIntendedVersion": "0.5.6",
   "previousReleases": [
+    {
+      "version": "0.5.9",
+      "coreVersion": "1.4.2",
+      "coreSha256": "a4d09af033be6f272b1c05a09fdb29fc412ebf59433466518c2cc2409e818249",
+      "chromeZipSha256": "63a2bf61a2b76d7ce2e32d650b32cdd49d0103c8458048c12e77d3f06efbea91",
+      "runtimeFileCount": 33,
+      "basis": "Selected instruction 1.4.2, one recorded Russian dictionary fallback-label correction, and deterministic local Chrome build. Earlier runtime provenance and 0.5.8 release retained; no deployment, native installation or store submission recorded.",
+      "nativeInstallationVerified": false,
+      "storeSubmissionVerified": false
+    },
     {
       "version": "0.5.8",
       "coreVersion": "1.4.1",

@@ -22,7 +22,7 @@ function fixture({extension=true,mode='service',session={},local={},events=false
   const listeners=[];
   let respond=url=>url===sessionEndpoint?json(sessionReply()):json(reportReply());
   const storage=(area)=>({
-    get:async key=>{if(state.readFailure)throw Error('private storage diagnostic');return key ? {[key]:state[area][key]} : state[area];},
+    get:async key=>{if(state.readFailure)throw Error('private storage diagnostic');return key ? (Object.hasOwn(state[area],key) ? {[key]:state[area][key]} : {}) : state[area];},
     set:async value=>{if(state.writeFailure || (area==='local'&&state.localWriteFailure))throw Error('private storage diagnostic');if(state.blockWrite)await state.blockWrite;if(state.blockTrialWrite&&Object.values(value).some(item=>item?.trial?.remaining===5)){state.waitingTrialWrite=true;await state.blockTrialWrite;}const changes={};for(const [key,item]of Object.entries(value)){changes[key]={oldValue:state[area][key],newValue:structuredClone(item)};state[area][key]=structuredClone(item);}if(events)for(const listener of listeners)listener(changes,area);},
     remove:async key=>{if(state.removeFailure)throw Error('private storage diagnostic');const oldValue=state[area][key];delete state[area][key];if(events)for(const listener of listeners)listener({[key]:{oldValue}},area);},
     setAccessLevel:async value=>{if(state.accessFailure)throw Error('private access failure');state.accessLevels.push({area,...value});}
@@ -127,6 +127,21 @@ const installationKeys=f=>Object.keys(f.state.local).filter(key=>key.startsWith(
   await test('Service mode preserves advanced settings without making provider calls',async()=>{const f=fixture();await f.review({...settings(),apiKey:fixtureKey});await f.review({mode:'service'});const prefs=await f.run('BeforewordAnalysisModel.getPreferences()');assert.equal(prefs.mode,'service');assert.equal(prefs.endpoint,settings().endpoint);assert.equal(prefs.hasKey,true);assert.equal(f.state.requests.length,0);});
   await test('Compact service reports validate with no added legacy fields',async()=>{const f=fixture();const compact={language:'en',items:[{quote:{text:'same',occurrence:1},reading:'The written form **remains writing**.'}]};f.response(url=>url===sessionEndpoint?json(sessionReply(8,8)):json({...reportReply(7,8),report:compact}));const result=await f.analyze();assert.deepEqual(Object.keys(result.report.items[0]),['quote','reading']);assert.equal(result.report.items[0].reading,compact.items[0].reading);assert.equal(JSON.parse(f.state.requests[1].options.body).reportVersion,3);});
   await test('Own-provider adapters accept the same compact contract for all three supported formats',async()=>{for(const protocol of ['openai','anthropic','gemini']){const f=fixture();await f.review({...settings(protocol),apiKey:fixtureKey});const compact={language:'en',items:[{quote:{text:'same',occurrence:1},reading:'One **complete note**.'}]};f.response(()=>json(providerReply(protocol,JSON.stringify(compact))));const result=await f.analyze();assert.deepEqual(Object.keys(result.report.items[0]),['quote','reading']);assert.equal(result.report.items[0].reading,compact.items[0].reading);assert.equal(f.state.requests.length,1);}});
+  await test('Direct providers can use another reading language without changing the source or contacting the hosted service',async()=>{
+    const f=fixture();
+    await f.review({mode:'custom',provider:'openrouter',model:'fixture/model',apiKey:fixtureKey});
+    const input={text:'  Бутылка.\r\nТекст.',language:'de'};
+    const reply={language:'de',items:[{quote:{text:'Бутылка.',occurrence:0},reading:'Hier steht das Wort „Бутылка“.'}]};
+    f.response(()=>json(providerReply('openai',JSON.stringify(reply))));
+    const result=await f.analyze(input);
+    assert.equal(result.report.language,'de');
+    assert.equal(f.state.requests.length,1);
+    const {url,options}=f.state.requests[0];
+    assert.equal(new URL(url).origin,'https://openrouter.ai');
+    const body=JSON.parse(options.body);
+    assert.deepEqual(JSON.parse(body.messages.at(-1).content),input);
+    assert.deepEqual(body.response_format.json_schema.schema.properties.language.enum,['de']);
+  });
   await test('Previously saved custom settings require explicit privacy review before any text request',async()=>{
     const saved=settings(),f=fixture({local:{[prefsKey]:saved},session:{[keyKey]:{...saved,apiKey:fixtureKey}}});
     const status=await f.run('BeforewordAnalysisModel.getStatus()');assert.equal(status.configured,false);assert.equal(status.privacyCode,'PRIVACY_REVIEW_REQUIRED');
@@ -176,6 +191,19 @@ const installationKeys=f=>Object.keys(f.state.local).filter(key=>key.startsWith(
     const f=fixture(),value={mode:'custom',provider:'openrouter',model:'fixture/model'};await f.review({...value,apiKey:fixtureKey});assert.equal((await f.run('BeforewordAnalysisModel.getStatus()')).configured,true);
     f.run(`globalThis.BeforewordProviderAuth={available:()=>true,authorize:async()=>({apiKey:${JSON.stringify(fixtureKey)}}),cancel(){}}`);
     await f.run(`BeforewordAnalysisModel.connectOpenRouter({model:'fixture/model'})`);assert.equal((await f.run('BeforewordAnalysisModel.getStatus()')).privacyEligible,false);await assert.rejects(f.analyze(),code('PRIVACY_REVIEW_REQUIRED'));assert.equal(f.state.requests.length,0);
+  });
+  await test('A session reset verifies removal, including a failed write and an unreadable store',async()=>{
+    const f=fixture({session:{[publicKey]:{token}}});
+    f.state.removeFailure=true;
+    await assert.rejects(f.run('BeforewordAnalysisModel.clearSession()'),code('STORAGE_UNAVAILABLE'));
+    assert.equal(f.state.session[publicKey].token,token);
+    f.state.removeFailure=false;
+    f.state.readFailure=true;
+    await assert.rejects(f.run('BeforewordAnalysisModel.clearSession()'),code('STORAGE_UNAVAILABLE'));
+    f.state.readFailure=false;
+    await f.run('BeforewordAnalysisModel.clearSession()');
+    assert.equal(Object.hasOwn(f.state.session,publicKey),false);
+    assert.equal(f.state.requests.length,0);
   });
   process.stdout.write(JSON.stringify({result:'passed',checks:passed.length,passed},null,2)+'\n');
 })().catch(error=>{console.error(error);process.exitCode=1;});

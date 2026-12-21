@@ -1,0 +1,11 @@
+{
+  "extensionName": {
+    "message": "beforeword — BETA"
+  },
+  "extensionDescription": {
+    "message": "Birebir alıntı ve eklenen açıklama yan yana. Bir sözcük, adını verdiği şeye dönüşmez."
+  },
+  "actionTitle": {
+    "message": "Seçili metni beforeword ile aç"
+  }
+}

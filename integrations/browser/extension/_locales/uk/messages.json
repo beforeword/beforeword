@@ -1,0 +1,11 @@
+{
+  "extensionName": {
+    "message": "beforeword — БЕТА"
+  },
+  "extensionDescription": {
+    "message": "Точна цитата й додане пояснення поруч. Слово не стає тим, що називає."
+  },
+  "actionTitle": {
+    "message": "Відкрити виділений текст у beforeword"
+  }
+}

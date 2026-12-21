@@ -1,0 +1,11 @@
+{
+  "extensionName": {
+    "message": "beforeword — ベータ版"
+  },
+  "extensionDescription": {
+    "message": "原文からの正確な引用と、あとから加えた説明を並べて表示。言葉が、その言葉の指すものになることはない。"
+  },
+  "actionTitle": {
+    "message": "選択したテキストを beforeword で開く"
+  }
+}

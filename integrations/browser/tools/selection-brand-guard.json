@@ -1,6 +1,6 @@
 {
   "baselineSha256": "b4760bbe9cabbeea4f1ee940c2c39566042cb68fe2af46efe72573f531a331cd",
-  "candidateSha256": "29f90bb1cd0a6ee8b64a752a37bf6254e3b05224f0124eeefcb4c754e7400c49",
+  "candidateSha256": "fe72d324568195ce0e4244d91d1aadad14ef7439caf8d6cec2d6aa72687f1bfb",
   "changes": [
     {
       "before": "  function position(snapshot) {",
@@ -31,5 +31,233 @@
       "after": "    button.append(createBrandWordmark());"
     }
   ],
-  "reversalVerified": true
+  "reversalVerified": true,
+  "wordmarkSha256": "29f90bb1cd0a6ee8b64a752a37bf6254e3b05224f0124eeefcb4c754e7400c49",
+  "interactionChanges": [
+    {
+      "line": 18,
+      "before": "  let button;\n",
+      "after": "  let button,actionMark;\n"
+    },
+    {
+      "line": 22,
+      "before": "",
+      "after": "  let positionFrame = null;\n  let pendingCapture = null;\n"
+    },
+    {
+      "line": 30,
+      "before": "  let language = 'en';\n",
+      "after": "  // Local UI strings never enter a quote, an excerpt or a model request.\n  // Order: open, description, reading links, remove, note, title, close, details.\n  const widgetCopy = {\n    \"en\": [\"Open writing in beforeword\", \"Bring the exact text into the panel. Sending it to a model is a separate action.\", \"Reading links\", \"Remove beforeword highlight\", \"Open beforeword note {n}\", \"AI note\", \"Close note\", \"Details in panel\"],\n    \"ru\": [\"Открыть запись в beforeword\", \"Перенести точный текст в панель. Отправка модели — отдельной кнопкой.\", \"Пункты разбора\", \"Снять подсветку beforeword\", \"Открыть пометку {n} beforeword\", \"Пометка ИИ\", \"Закрыть пометку\", \"Подробнее в панели\"],\n    \"es\": [\"Abrir el texto en beforeword\", \"Copiar el texto exacto al panel. Enviarlo a un modelo es una acción aparte.\", \"Enlaces del análisis\", \"Quitar el resaltado de beforeword\", \"Abrir la nota {n} de beforeword\", \"Nota de IA\", \"Cerrar nota\", \"Ver detalles en el panel\"],\n    \"fr\": [\"Ouvrir le texte dans beforeword\", \"Copier le texte à l’identique dans le panneau. L’envoi à un modèle se fait séparément.\", \"Liens de l’analyse\", \"Retirer le surlignage de beforeword\", \"Ouvrir la note {n} de beforeword\", \"Note de l’IA\", \"Fermer la note\", \"Détails dans le panneau\"],\n    \"de\": [\"Text in beforeword öffnen\", \"Den Text unverändert in die Seitenleiste übernehmen. Das Senden an ein Modell ist ein eigener Schritt.\", \"Links zur Analyse\", \"Markierung von beforeword entfernen\", \"Notiz {n} von beforeword öffnen\", \"KI-Notiz\", \"Notiz schließen\", \"Details in der Seitenleiste\"],\n    \"it\": [\"Apri il testo in beforeword\", \"Copia il testo originale nel pannello. L’invio a un modello è un’azione separata.\", \"Collegamenti all’analisi\", \"Rimuovi l’evidenziazione di beforeword\", \"Apri la nota {n} di beforeword\", \"Nota dell’IA\", \"Chiudi la nota\", \"Dettagli nel pannello\"],\n    \"pt\": [\"Abrir o texto no beforeword\", \"Copiar o texto sem alterações para o painel. O envio a um modelo é uma ação separada.\", \"Links da análise\", \"Remover o destaque do beforeword\", \"Abrir a nota {n} do beforeword\", \"Nota da IA\", \"Fechar nota\", \"Ver detalhes no painel\"],\n    \"uk\": [\"Відкрити текст у beforeword\", \"Перенести текст на панель без змін. Надсилання моделі є окремою дією.\", \"Пункти розбору\", \"Прибрати підсвічування beforeword\", \"Відкрити примітку {n} у beforeword\", \"Примітка ШІ\", \"Закрити примітку\", \"Докладніше на панелі\"],\n    \"pl\": [\"Otwórz tekst w beforeword\", \"Przenieś tekst bez zmian do panelu. Wysłanie go do modelu to osobna czynność.\", \"Odnośniki do analizy\", \"Usuń wyróżnienie beforeword\", \"Otwórz uwagę {n} w beforeword\", \"Uwaga AI\", \"Zamknij uwagę\", \"Szczegóły w panelu\"],\n    \"tr\": [\"Metni beforeword ile aç\", \"Metni değiştirmeden panele aktar. Bir modele göndermek ayrı bir işlemdir.\", \"İnceleme bağlantıları\", \"beforeword vurgusunu kaldır\", \"{n} numaralı beforeword notunu aç\", \"Yapay zekâ notu\", \"Notu kapat\", \"Ayrıntıları panelde göster\"],\n    \"th\": [\"เปิดข้อความใน beforeword\", \"นำข้อความต้นฉบับไปไว้ในแผง การส่งให้โมเดลเป็นอีกขั้นตอนหนึ่ง\", \"ลิงก์ไปยังบทวิเคราะห์\", \"นำไฮไลต์ของ beforeword ออก\", \"เปิดหมายเหตุที่ {n} ของ beforeword\", \"หมายเหตุจาก AI\", \"ปิดหมายเหตุ\", \"ดูรายละเอียดในแผง\"],\n    \"ar\": [\"فتح النص في beforeword\", \"نقل النص كما هو إلى اللوحة. إرساله إلى نموذج خطوة منفصلة.\", \"روابط التحليل\", \"إزالة تمييز beforeword\", \"فتح ملاحظة beforeword رقم {n}\", \"ملاحظة من الذكاء الاصطناعي\", \"إغلاق الملاحظة\", \"التفاصيل في اللوحة\"],\n    \"he\": [\"פתיחת הטקסט ב־beforeword\", \"העברת הטקסט ללוח הצד ללא שינויים. השליחה למודל היא פעולה נפרדת.\", \"קישורים לניתוח\", \"הסרת ההדגשה של beforeword\", \"פתיחת הערה {n} של beforeword\", \"הערת בינה מלאכותית\", \"סגירת ההערה\", \"פרטים בלוח הצד\"],\n    \"zh-Hans\": [\"在 beforeword 中打开文本\", \"将原文复制到侧边栏。发送给模型需要另行操作。\", \"分析链接\", \"移除 beforeword 高亮标记\", \"打开 beforeword 的第 {n} 条批注\", \"AI 批注\", \"关闭批注\", \"在侧边栏查看详情\"],\n    \"zh-Hant\": [\"在 beforeword 中開啟文字\", \"將原文複製到側邊欄。傳送給模型需要另行操作。\", \"分析連結\", \"移除 beforeword 的醒目標示\", \"開啟 beforeword 的第 {n} 則註解\", \"AI 註解\", \"關閉註解\", \"在側邊欄查看詳細資訊\"],\n    \"ja\": [\"beforeword でテキストを開く\", \"原文をそのままパネルにコピーします。モデルへの送信には別の操作が必要です。\", \"分析へのリンク\", \"beforeword のハイライトを解除\", \"beforeword の注釈 {n} を開く\", \"AI による注釈\", \"注釈を閉じる\", \"パネルで詳細を表示\"],\n    \"ko\": [\"beforeword에서 텍스트 열기\", \"원문을 그대로 패널로 복사합니다. 모델에 보내려면 별도의 작업이 필요합니다.\", \"분석 링크\", \"beforeword 강조 표시 삭제\", \"beforeword 메모 {n} 열기\", \"AI 메모\", \"메모 닫기\", \"패널에서 자세히 보기\"],\n    \"hi\": [\"टेक्स्ट को beforeword में खोलें\", \"मूल टेक्स्ट को बिना बदलाव के पैनल में लाएँ। इसे मॉडल को भेजना एक अलग चरण है।\", \"विश्लेषण के लिंक\", \"beforeword का हाइलाइट हटाएँ\", \"beforeword का नोट {n} खोलें\", \"एआई का नोट\", \"नोट बंद करें\", \"पैनल में विवरण देखें\"],\n  };\n  function languageTag(value) {\n    if (typeof value !== 'string' || !value || value.length > 128) return null;\n    try {\n      const [tag] = Intl.getCanonicalLocales(value);\n      return tag && tag !== 'auto' ? tag : null;\n    } catch { return null; }\n  }\n  function widgetLanguage(value) {\n    const locale = new Intl.Locale(languageTag(value) || 'en');\n    if (locale.language === 'zh') {\n      const traditional = locale.script ? locale.script === 'Hant' : ['TW','HK','MO'].includes(locale.region);\n      return traditional ? 'zh-Hant' : 'zh-Hans';\n    }\n    return Object.hasOwn(widgetCopy,locale.language) ? locale.language : 'en';\n  }\n  let language = 'en', description;\n  const label = key => widgetCopy[language][key];\n  const uiDirection = () => language === 'ar' || language === 'he' ? 'rtl' : 'ltr';\n  function updateLabels() {\n    if (button && description) {\n      button.lang = description.lang = language;\n      button.dir = description.dir = uiDirection();\n      button.title = label(0);\n      button.setAttribute('aria-label',label(0));\n      description.textContent = label(1);\n    }\n    if (anchorNotes) {\n      anchorNotes.lang = language;\n      anchorNotes.dir = uiDirection();\n      anchorNotes.setAttribute('aria-label','beforeword · ' + label(2));\n    }\n    if (anchorPopup && popupTitle && popupText && popupClose && popupDetails) {\n      anchorPopup.lang = language;\n      anchorPopup.dir = uiDirection();\n      popupTitle.textContent = 'beforeword · ' + label(5);\n      popupText.lang = sourceAnchor?.language || language;\n      popupText.setAttribute('dir','auto');\n      popupClose.title = label(6);\n      popupClose.setAttribute('aria-label',label(6));\n      popupDetails.textContent = label(7);\n    }\n  }\n  let refreshId = 0;\n  async function refreshWidgetLanguage(event) {\n    if (!event.isTrusted || stopped) return;\n    const id = ++refreshId;\n    try {\n      const reply = await chrome.runtime.sendMessage({type:'bw:widget-ready'});\n      if (id !== refreshId || stopped || !reply?.ok) return;\n      const next = widgetLanguage(reply.language);\n      if (next === language) return;\n      language = next;\n      updateLabels();\n      if (sourceAnchor) scheduleAnchorRender();\n    } catch {}\n  }\n"
+    },
+    {
+      "line": 133,
+      "before": "",
+      "after": "    actionMark?.hide();\n"
+    },
+    {
+      "line": 140,
+      "before": "",
+      "after": "    actionMark?.dispose();actionMark=null;\n"
+    },
+    {
+      "line": 142,
+      "before": "",
+      "after": "    if (positionFrame !== null) cancelAnimationFrame(positionFrame);\n    positionFrame = pendingCapture = null;\n"
+    },
+    {
+      "line": 154,
+      "before": "",
+      "after": "    if (message?.type === 'bw:anchor-release') {\n      if (sender?.id !== chrome.runtime.id || sender?.tab) return;\n      if (sourceAnchor && sourceAnchor.id === message.id) clearAnchor();\n      respond?.({ok:true});\n      return;\n    }\n"
+    },
+    {
+      "line": 211,
+      "before": "    if (!anchor || !focus || !visible(anchor) || !visible(focus)) return null;\n",
+      "after": "    const styles = new Map();\n    if (!anchor || !focus || !visible(anchor, styles) || !visible(focus, styles)) return null;\n"
+    },
+    {
+      "line": 234,
+      "before": "          if (excluded(element) || (node.nodeType === Node.TEXT_NODE && !visible(element))) return null;\n",
+      "after": "          if (excluded(element) || (node.nodeType === Node.TEXT_NODE && !visible(element, styles))) return null;\n"
+    },
+    {
+      "line": 241,
+      "before": "    const rects = selection.getRangeAt(selection.rangeCount - 1).getClientRects();\n    const rect = rects[rects.length - 1];\n    if (!rect || rect.width <= 0 || rect.height <= 0) return null;\n    return { kind: 'selection', text, rect, anchor: selection.anchorNode, focus: selection.focusNode,\n",
+      "after": "    // DOM order stays the same when the user drags backwards. Start at the\n    // moving end and skip empty line breaks and fragments outside the viewport.\n    const first = selection.getRangeAt(0);\n    const backwards = selection.focusNode === first.startContainer && selection.focusOffset === first.startOffset;\n    const range = backwards ? first : selection.getRangeAt(selection.rangeCount - 1);\n    const rects = range.getClientRects();\n    let rect;\n    for (let i = 0; i < rects.length; i++) {\n      const part = rects[backwards ? i : rects.length - 1 - i];\n      if (part.width > 0 && part.height > 0 && part.bottom > 0 && part.top < innerHeight &&\n          part.right > 0 && part.left < innerWidth) { rect = part; break; }\n    }\n    if (!rect) return null;\n    return { kind: 'selection', text, rect, backwards, direction: styles.get(focus)?.direction, anchor: selection.anchorNode, focus: selection.focusNode,\n"
+    },
+    {
+      "line": 269,
+      "before": "    if (!candidate?.isConnected || excluded(candidate) || !visible(candidate) || focusedEditor()) return null;\n",
+      "after": "    const styles = new Map();\n    if (!candidate?.isConnected || excluded(candidate) || !visible(candidate, styles) || focusedEditor()) return null;\n"
+    },
+    {
+      "line": 281,
+      "before": "          (excluded(node) || node.matches('button,summary,[role=\"button\"],[role=\"menuitem\"]') || !visible(node) || node.shadowRoot)) return null;\n",
+      "after": "          (excluded(node) || node.matches('button,summary,[role=\"button\"],[role=\"menuitem\"]') || !visible(node, styles) || node.shadowRoot)) return null;\n"
+    },
+    {
+      "line": 288,
+      "before": "    return { kind: 'hover', text, rect, candidate };\n",
+      "after": "    return { kind: 'hover', text, rect, candidate, direction:styles.get(candidate)?.direction };\n"
+    },
+    {
+      "line": 290,
+      "before": "  function createBrandWordmark() {\n    const tree = [\"svg\",{\"viewBox\":\"0 -94 525.000000 113\",\"aria-hidden\":\"true\",\"focusable\":\"false\"},[[\"g\",{},[[\"g\",{\"transform\":\"translate(0 -88.25) scale(1.875)\"},[[\"g\",{\"fill\":\"none\",\"stroke\":\"currentColor\",\"stroke-linecap\":\"round\",\"stroke-linejoin\":\"round\",\"stroke-width\":\"1.9\"},[[\"path\",{\"d\":\"M10 7 L12 18 L9 31 L11 45 M11 30 L18 24 L25 26 L30 33 L27 41 L19 46 L12 42\"},[]],[\"path\",{\"d\":\"M38 34 L48 33 L55 29 L51 23 L44 25 L37 32 L37 39 L43 45 L51 44 L58 39\"},[]],[\"path\",{\"d\":\"M64 51 L67 39 L65 28 L70 13 L76 7 L81 11 M60 29 L69 26 L78 28\"},[]],[\"path\",{\"d\":\"M89 23 L81 25 L78 33 L81 42 L90 47 L98 40 L101 31 L96 24 L91 23\"},[]],[\"path\",{\"d\":\"M109 45 L112 35 L110 25 M112 34 L119 25 L124 25 L129 29\"},[]],[\"path\",{\"d\":\"M134 35 L143 34 L151 29 L147 23 L140 25 L134 31 L132 39 L140 45 L149 43 L155 38\"},[]]]]]],[\"g\",{\"fill\":\"currentColor\",\"stroke\":\"none\"},[[\"path\",{\"d\":\"M171.50106805004577 0 25.001525785779677 530H153.9973680631838L245.62405595278915 159.9937061773126L360.1264971751136 530H470.8730069881617L592.0008391996403 159.9937061773126L686.0017928070218 530H804.9982835346516L658.4987412703855 0H537.2523840359154L413.24982837092665 380.0032422511281L292.74742528451594 0Z\",\"transform\":\"translate(296.500000 0.000000) scale(0.100000000 -0.100000000)\"},[]],[\"path\",{\"d\":\"M300 -11.374876032088089Q227.24998091458164 -11.374876032088089 167.56269547711557 18.500305157155935Q107.87541003964948 48.37548634639996 72.7505912288935 109.062924362444Q37.62577241813752 169.75036237848803 37.62577241813752 260V280Q37.62577241813752 365.24963762151197 72.7505912288935 423.687151926845Q107.87541003964948 482.124666232178 167.56269547711557 511.74977113213305Q227.24998091458164 541.3748760320881 300 541.3748760320881Q373.25017166399635 541.3748760320881 432.68738081217344 511.74977113213305Q492.12458996035053 482.124666232178 527.2494087711065 423.687151926845Q562.3742275818624 365.24963762151197 562.3742275818624 280V260Q562.3742275818624 170.7500572213321 527.2494087711065 110.06261920528806Q492.12458996035053 49.375181189244024 432.68738081217344 19.000152578577968Q373.25017166399635 -11.374876032088089 300 -11.374876032088089ZM300 92.62253016700946Q337.8750667465798 92.62253016700946 369.5633057914274 110.4350921509654Q401.25154483627506 128.24765413492136 420.43963130254474 165.43558802261305Q439.62771776881436 202.62352191030476 439.62771776881436 260V280Q439.62771776881436 332.8763255111173 420.43963130254474 367.75184999343094Q401.25154483627506 402.62737447574466 369.5633057914274 420.0024221543676Q337.8750667465798 437.3774698329905 300 437.3774698329905Q262.24990464275413 437.3774698329905 230.49917990323954 420.0024221543676Q198.74845516372494 402.62737447574466 179.5603686974553 367.75184999343094Q160.37228223118564 332.8763255111173 160.37228223118564 280V260Q160.37228223118564 202.12367448888273 179.5603686974553 165.18566431190203Q198.74845516372494 128.24765413492136 230.49917990323954 110.4350921509654Q262.24990464275413 92.62253016700946 300 92.62253016700946Z\",\"transform\":\"translate(373.500000 0.000000) scale(0.100000000 -0.100000000)\"},[]],[\"path\",{\"d\":\"M65.25154483627504 0V530H176.74845516372494V445.748150006569Q187.37357913163686 471.2489510353726 206.81111250492677 492.49935154977436Q226.24864587821665 513.7497520641762 254.4987412354625 527.5623140481321Q282.74883659270836 541.3748760320881 317.49923710711016 541.3748760320881Q339.3751430533303 541.3748760320881 352.37499047475234 539.3748760320881Q365.37483789617437 537.3748760320881 370 535.7497520641762V427.00259380090245Q356.498970085868 431.5027463794804 341.68673232702486 434.44010810623547Q326.87449456818166 437.3774698329905 304.1253146824036 437.3774698329905Q262.4999236932495 437.3774698329905 236.2493515323129 419.1895740812126Q209.99877937137626 401.00167832943464 197.99841701034973 371.87623013640996Q185.99805464932317 342.7507819433852 185.99805464932317 309.50015257857797V0Z\",\"transform\":\"translate(428.500000 0.000000) scale(0.100000000 -0.100000000)\"},[]],[\"path\",{\"d\":\"M262.1255817036458 -11.374876032088089Q193.8759822180476 -11.374876032088089 143.43846791271457 18.62512396791191Q93.00095360738155 48.62512396791191 65.31336301275954 109.06263827324494Q37.62577241813752 169.50015257857797 37.62577241813752 260V280Q37.62577241813752 365.3748760320881 65.18841069138246 423.3748760320881Q92.7510489646274 481.3748760320881 143.6259249967155 511.3748760320881Q194.50080102880358 541.3748760320881 261.25055309297977 541.3748760320881Q318.7513541217833 541.3748760320881 361.25169741485297 516.2492943284423Q403.7520407079227 491.12371262479644 429.00194535067686 450.748150006569V700H549.748455163725V0H437.251849993431V83.37682138276493Q418.50205979334106 45.25116340729163 372.81368723787233 16.93814368760177Q327.1253146824036 -11.374876032088089 262.1255817036458 -11.374876032088089ZM289.9996567069303 92.37258738834157Q329.62455178951376 92.37258738834157 360.81263825578344 108.12285439212226Q392.0007247220531 123.87312139590296 410.501335036365 156.49841701034973Q429.00194535067686 189.12371262479647 429.00194535067686 237.37422758186247V303.0009536073816Q429.00194535067686 348.1261920179577 410.251411325654 377.6265353110274Q391.5008773006311 407.12687860409704 359.62535281831737 422.37714560787776Q327.74982833600365 437.62741261165843 289.9996567069303 437.62741261165843Q231.37331211039466 437.62741261165843 195.9977494921672 398.50192628272Q160.62218687393977 359.3764399537815 160.62218687393977 280V260Q160.62218687393977 175.24895103537258 197.1227018135443 133.81076921185706Q233.62321675314882 92.37258738834157 289.9996567069303 92.37258738834157Z\",\"transform\":\"translate(461.500000 0.000000) scale(0.100000000 -0.100000000)\"},[]]]]]]]];\n",
+      "after": "  function createBrandIcon() {\n    // beforeword. Ы from the handwritten b and the right stroke of w. Keep SVG local to the closed shadow tree.\n    const tree = [\"svg\",{\"viewBox\":\"0 0 144 144\",\"width\":\"48\",\"height\":\"48\",\"aria-hidden\":\"true\",\"focusable\":\"false\"},[[\"rect\",{\"x\":\".7\",\"y\":\".7\",\"width\":\"142.6\",\"height\":\"142.6\",\"rx\":\"24\",\"fill\":\"#f9f7f0\",\"stroke\":\"#413a29\",\"stroke-opacity\":\".14\",\"stroke-width\":\"1.4\"},[]],[\"g\",{\"transform\":\"translate(13 17)\"},[[\"path\",{\"class\":\"bw-before\",\"pathLength\":\"1\",\"d\":\"M4 4.1 C4.8 9.8 6 16.4 6.3 22.1 C6.6 28.6 8.3 37.8 8.8 43.7 C9.6 53.9 11.7 58.4 11.7 64.2 C11.9 71.8 14.3 75.1 12.6 84.7 C11.8 91.1 13 98.4 13.4 100.9 C12.6 93.7 13.1 81.3 15.3 74.3 C17.5 64.7 26.7 54.1 38.5 56 C50.8 57.2 60.8 67.6 55.5 81 C51.1 91.4 40.7 101.1 32.2 103.7 C25.6 105.6 18 104.1 14.4 98.6\",\"stroke\":\"#253b8a\",\"stroke-width\":\"8.4\",\"stroke-linecap\":\"round\",\"stroke-linejoin\":\"round\",\"fill\":\"none\"},[]],[\"path\",{\"class\":\"bw-word\",\"d\":\"M93.891 36H111.212L91.944 105H76Z\",\"fill\":\"#25241f\"},[]]]]]];\n"
+    },
+    {
+      "line": 301,
+      "before": "",
+      "after": "  // MARK_START\n// Reveal once per appearance, never while tracking a moving selection.\n// The static drawing is the default. No timers, idle loops or input delays.\nfunction buttonMark(svg) {\n  const pen=svg.querySelector('.bw-before'),type=svg.querySelector('.bw-word');\n  const reduce=globalThis.matchMedia?.('(prefers-reduced-motion: reduce)');\n  let shown=false,disposed=false,last=-Infinity,active=[];\n  function finish(){ for (const anim of active) anim.cancel();active=[]; }\n  function visibility(){ if(document.hidden)finish(); }\n  function hide(){ shown=false;finish(); }\n  document.addEventListener('visibilitychange',visibility);\n  reduce?.addEventListener?.('change',finish);\n  function show(){\n    if(disposed||shown)return;\n    shown=true;\n    if(document.hidden||reduce?.matches||!pen?.animate||!type?.animate)return;\n    const now=performance.now();\n    if(now-last<4000)return;\n    last=now;\n    try {\n      active.push(pen.animate([\n        {strokeDasharray:'1 1',strokeDashoffset:'0.94',offset:0},\n        {strokeDasharray:'1 1',strokeDashoffset:'0.59',offset:.33},\n        {strokeDasharray:'1 1',strokeDashoffset:'0.52',offset:.48},\n        {strokeDasharray:'1 1',strokeDashoffset:'0',offset:1}\n      ],{duration:245,easing:'cubic-bezier(.23,.04,.24,1)'}));\n      active.push(type.animate([\n        {clipPath:'inset(100% 0 0 0) fill-box',opacity:0},\n        {clipPath:'inset(0 0 0 0) fill-box',opacity:1}\n      ],{delay:245,duration:105,easing:'cubic-bezier(.22,.62,.34,1)',fill:'backwards'}));\n    } catch {finish();}\n  }\n  return {show,hide,dispose(){\n    hide();disposed=true;\n    document.removeEventListener('visibilitychange',visibility);\n    reduce?.removeEventListener?.('change',finish);\n  }};\n}\n  // MARK_END\n  function placeAction(rect,width,height,rtl,backwards=false,selection=false) {\n    const preferLeft=Boolean(rtl)!==backwards;\n    const {left,right,top,bottom}=rect;\n    const edge=8,size=44,gap=8;\n    const fit=(v,limit)=>Math.max(edge,Math.min(limit-size-edge,v));\n    const onRight=right+gap+size<=width-edge,onLeft=left-gap-size>=edge;\n    const midX=(Math.max(0,left)+Math.min(width,right))/2;\n    const midY=(Math.max(0,top)+Math.min(height,bottom))/2;\n    let x,y;\n    if (onLeft||onRight) {\n      x=onLeft&&(!onRight||preferLeft)?left-size-gap:right+gap;\n      y=fit(Math.min(midY,top+22)-size/2,height);\n    } else {\n      x=fit((selection?(preferLeft?left:right):midX)-size/2,width);\n      const below=bottom+gap+size<=height-edge;\n      y=fit(below?bottom+gap:top-gap-size,height);\n    }\n    return {x,y};\n  }\n"
+    },
+    {
+      "line": 360,
+      "before": "    if (snapshot.rect.bottom < 0 || snapshot.rect.top > innerHeight) { hide(); return; }\n    const padding = 8;\n    const x = Math.max(padding, Math.min(innerWidth - 94 - padding, snapshot.rect.right + 8));\n    const y = Math.max(padding, Math.min(innerHeight - 44 - padding, snapshot.rect.top - 4));\n    button.style.left = `${x}px`;\n    button.style.top = `${y}px`;\n",
+      "after": "    const rect=snapshot.rect;\n    if (rect.bottom<=0||rect.top>=innerHeight||rect.right<=0||rect.left>=innerWidth) {hide();return}\n    const {x,y}=placeAction(rect,innerWidth,innerHeight,(snapshot.direction||uiDirection())==='rtl',snapshot.backwards,snapshot.kind==='selection');\n    button.style.left=x+'px';button.style.top=y+'px';\n    actionMark?.show();\n"
+    },
+    {
+      "line": 430,
+      "before": "    if (event.composedPath().includes(host) || event.composedPath().includes(anchorHost)) { clearTimeout(leaveTimer); return; }\n",
+      "after": "    if (event.composedPath().includes(host)) {\n      // The gap may have disconnected the observer, or another paragraph may\n      // be waiting to replace the action under the pointer.\n      clearTimers();\n      if (current?.kind === 'hover' && pendingCandidate !== current.candidate) {\n        pendingCandidate = current.candidate;\n        observeCandidate(pendingCandidate);\n      }\n      return;\n    }\n"
+    },
+    {
+      "line": 441,
+      "before": "    if (event.buttons || hasSelection()) { clearTimeout(hoverTimer); return; }\n",
+      "after": "    if (event.buttons || hasSelection()) {\n      clearTimers();\n      candidateObserver?.disconnect();\n      pendingCandidate = null;\n      if (current?.kind === 'hover') hide();\n      return;\n    }\n"
+    },
+    {
+      "line": 449,
+      "before": "    if (candidate === pendingCandidate) return;\n",
+      "after": "    if (candidate && candidate === pendingCandidate) return;\n    if (!candidate && !pendingCandidate && !dismissedCandidate && (!current || leaveTimer !== undefined)) return;\n"
+    },
+    {
+      "line": 456,
+      "before": "",
+      "after": "      if (current?.kind !== 'hover') return;\n"
+    },
+    {
+      "line": 458,
+      "before": "      else leaveTimer = setTimeout(() => { if (document.activeElement !== host) hide(); }, HOVER_MS);\n",
+      "after": "      else leaveTimer = setTimeout(() => {\n        leaveTimer = undefined;\n        if (current?.kind === 'hover' && document.activeElement !== host) hide();\n      }, HOVER_MS);\n"
+    },
+    {
+      "line": 465,
+      "before": "    if (current?.candidate === candidate) return;\n",
+      "after": ""
+    },
+    {
+      "line": 466,
+      "before": "    scheduleProposal(candidate);\n",
+      "after": "    if (current?.candidate !== candidate) scheduleProposal(candidate);\n  }\n  function pointerOut(event) {\n    if (!event.isTrusted || event.relatedTarget !== null) return;\n    pointerPosition = pendingCandidate = dismissedCandidate = null;\n    clearTimers();\n    candidateObserver?.disconnect();\n    if (current?.kind === 'hover' && document.activeElement !== host) hide();\n"
+    },
+    {
+      "line": 486,
+      "before": "",
+      "after": "    pendingCapture = null;\n"
+    },
+    {
+      "line": 495,
+      "before": "",
+      "after": "    if (positionFrame !== null || stopped) return;\n    positionFrame = requestAnimationFrame(updatePosition);\n  }\n  function updatePosition() {\n    positionFrame = null;\n    if (stopped) return;\n"
+    },
+    {
+      "line": 703,
+      "before": "    const ru = (sourceAnchor.language || language) === 'ru';\n    popupTitle.textContent = ru ? 'beforeword · пометка ИИ' : 'beforeword · AI note';\n",
+      "after": "    updateLabels();\n"
+    },
+    {
+      "line": 712,
+      "before": "    popupClose.setAttribute('aria-label',ru ? 'Закрыть пометку' : 'Close note');\n    popupDetails.textContent = ru ? 'Подробнее в панели' : 'Details in panel';\n    anchorPopup.lang = ru ? 'ru' : 'en';\n",
+      "after": ""
+    },
+    {
+      "line": 786,
+      "before": "      const label = item.index < 0 ? (language === 'ru' ? 'Снять подсветку beforeword' : 'Remove beforeword highlight') :\n        (a.language || language) === 'ru' ? `Открыть пометку ${item.index + 1} beforeword` : `Open beforeword note ${item.index + 1}`;\n      note.setAttribute('aria-label',label); note.title = label;\n",
+      "after": "      const noteLabel = item.index < 0 ? label(3) : label(4).replace('{n}', String(item.index + 1));\n      note.setAttribute('aria-label',noteLabel); note.title = noteLabel;\n"
+    },
+    {
+      "line": 880,
+      "before": "      anchorNotes.setAttribute('aria-label',language === 'ru' ? 'beforeword · пункты разбора' : 'beforeword · reading links');\n",
+      "after": ""
+    },
+    {
+      "line": 882,
+      "before": "      popupStyle.textContent = '.popup{position:fixed;z-index:1;box-sizing:border-box;overflow:auto;overscroll-behavior:contain;padding:14px 16px 10px;border:1px solid #948b75;border-radius:12px;background:#f5f1e8;color:#181815;box-shadow:0 5px 24px #0003;pointer-events:auto;font:16px/1.5 system-ui,sans-serif;text-align:start;overflow-wrap:anywhere}.popup[hidden]{display:none}.popup-head{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:-6px -8px 2px 0}.popup-title{font-size:12px;font-weight:600;color:#655a45}.popup-close,.popup-details{all:initial;box-sizing:border-box;font:14px/1.4 system-ui,sans-serif;color:inherit;cursor:pointer;touch-action:manipulation;min-height:44px}.popup-close{display:flex;align-items:center;justify-content:center;min-width:44px;border-radius:8px;font-size:22px}.popup-details{display:block;margin-top:6px;text-decoration:underline;text-underline-offset:3px}.popup-close:hover,.popup-details:hover{background:#e6dcc5}.popup-close:focus-visible,.popup-details:focus-visible{outline:3px solid #73664c;outline-offset:1px}.popup-text{margin:0;white-space:pre-wrap}@media(prefers-color-scheme:dark){.popup{background:#20211d;color:#f2f1e9;border-color:#827b68}.popup-title{color:#c9c1ad}.popup-close:hover,.popup-details:hover{background:#34352e}}@media(forced-colors:active){.popup{background:Canvas;color:CanvasText;border-color:CanvasText;box-shadow:none}.popup-title{color:CanvasText}.popup-close:focus-visible,.popup-details:focus-visible{outline-color:Highlight}}';\n",
+      "after": "      popupStyle.textContent = '.popup{position:fixed;z-index:1;box-sizing:border-box;overflow:auto;overscroll-behavior:contain;padding:14px 16px 10px;border:1px solid #948b75;border-radius:12px;background:#f5f1e8;color:#181815;box-shadow:0 5px 24px #0003;pointer-events:auto;font:16px/1.5 system-ui,sans-serif;text-align:start;overflow-wrap:anywhere}.popup[hidden]{display:none}.popup-head{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-block:-6px 2px;margin-inline:0 -8px}.popup-title{font-size:12px;font-weight:600;color:#655a45}.popup-close,.popup-details{all:initial;box-sizing:border-box;font:14px/1.4 system-ui,sans-serif;color:inherit;cursor:pointer;touch-action:manipulation;min-height:44px}.popup-close{display:flex;align-items:center;justify-content:center;min-width:44px;border-radius:8px;font-size:22px}.popup-details{display:block;max-width:100%;overflow-wrap:anywhere;text-align:start;margin-top:6px;text-decoration:underline;text-underline-offset:3px}.popup-close:hover,.popup-details:hover{background:#e6dcc5}.popup-close:focus-visible,.popup-details:focus-visible{outline:3px solid #73664c;outline-offset:1px}.popup-text{margin:0;white-space:pre-wrap}@media(prefers-color-scheme:dark){.popup{background:#20211d;color:#f2f1e9;border-color:#827b68}.popup-title{color:#c9c1ad}.popup-close:hover,.popup-details:hover{background:#34352e}}@media(forced-colors:active){.popup{background:Canvas;color:CanvasText;border-color:CanvasText;box-shadow:none}.popup-title{color:CanvasText}.popup-close:focus-visible,.popup-details:focus-visible{outline-color:Highlight}}';\n"
+    },
+    {
+      "line": 897,
+      "before": "",
+      "after": "      updateLabels();\n"
+    },
+    {
+      "line": 923,
+      "before": "    if (!a || message.anchor?.id !== a.id || message.anchor?.origin !== location.origin || message.text !== a.text) return {ok:true,state:'unavailable'};\n",
+      "after": "    // A top-document marker is minted once per exact capture. The background\n    // checks all quoted text against its copy. Check the live range against\n    // our local copy without sending the original text back across navigation.\n    if (!a || message.id !== a.id) return {ok:true,state:'unavailable'};\n"
+    },
+    {
+      "line": 931,
+      "before": "      if (message.language !== undefined && !['ru','en'].includes(message.language)) return {ok:true,state:'unavailable'};\n",
+      "after": "      if (message.language !== undefined && !languageTag(message.language)) return {ok:true,state:'unavailable'};\n"
+    },
+    {
+      "line": 938,
+      "before": "      const items = message.items.map((item,index) => ({...item,range:item.index === index ? excerptRange(item.start,item.end,item.quote) : null}));\n",
+      "after": "      const items = message.items.map((item,index) => ({...item,range:item.index === index ? excerptRange(item.start,item.end,a.text.slice(item.start,item.end)) : null}));\n"
+    },
+    {
+      "line": 940,
+      "before": "      closePopup(false); a.language = message.language || language;\n",
+      "after": "      closePopup(false); a.language = languageTag(message.language) || language;\n"
+    },
+    {
+      "line": 946,
+      "before": "        range = excerptRange(message.start,message.end,message.quote);\n",
+      "after": "        range = excerptRange(message.start,message.end,a.text.slice(message.start,message.end));\n"
+    },
+    {
+      "line": 970,
+      "before": "",
+      "after": "    pendingCapture = snapshot;\n    if (snapshot.kind === 'selection') dismissedSelection = snapshot;\n    else dismissedCandidate = snapshot.candidate;\n    clearTimers();\n    candidateObserver?.disconnect();\n    hide();\n    function complete(result) {\n      if (stopped) return;\n      if (result?.error === 'SITE_ACCESS_REQUIRED') { stop(); return; }\n      if (!result?.ok && anchor && sourceAnchor?.id === anchor.id) clearAnchor();\n      if (pendingCapture !== snapshot) return;\n      pendingCapture = null;\n      if (result?.ok || current) return;\n      // Allow an explicit retry only while this exact preview is still\n      // relevant. A later selection, Escape or another click takes priority.\n      if (snapshot.kind === 'selection') {\n        if (dismissedSelection !== snapshot) return;\n        const retry = ordinarySelection();\n        if (!sameSelection(snapshot, retry)) return;\n        dismissedSelection = null;\n        show(retry);\n      } else {\n        if (dismissedCandidate !== snapshot.candidate || hasSelection()) return;\n        const retry = blockSnapshot(snapshot.candidate);\n        if (!retry || retry.text !== snapshot.text) return;\n        dismissedCandidate = null;\n        pendingCandidate = retry.candidate;\n        observeCandidate(pendingCandidate);\n        show(retry);\n      }\n    }\n    function failed() {\n      if (chrome.runtime?.id) complete(null);\n      else stop();\n    }\n"
+    },
+    {
+      "line": 1007,
+      "before": "      Promise.resolve(delivery).then(result => {\n        if (!result?.ok && sourceAnchor?.id === anchor?.id) clearAnchor();\n        if (result?.error === 'SITE_ACCESS_REQUIRED') stop();\n      }, stop);\n    } catch { stop(); return; }\n    if (snapshot.kind === 'selection') dismissedSelection = snapshot;\n    else dismissedCandidate = snapshot.candidate;\n    candidateObserver?.disconnect();\n    hide();\n",
+      "after": "      Promise.resolve(delivery).then(complete, failed);\n    } catch { failed(); }\n"
+    },
+    {
+      "line": 1016,
+      "before": "    style.textContent = ':host{color-scheme:light}*{box-sizing:border-box}.outline{position:fixed;pointer-events:none;border:1.5px solid #736e60;border-radius:5px;background:transparent;display:none}.action{all:initial;box-sizing:border-box;position:fixed;width:94px;height:44px;display:flex;align-items:center;justify-content:center;border:1px solid #bdb7aa;border-radius:14px;background:#f5f1e8;color:#181815;box-shadow:0 3px 14px #18181521;cursor:pointer;pointer-events:auto;touch-action:manipulation}.action:hover{background:#ebe5d8}.action:focus-visible{outline:3px solid #181815;outline-offset:3px}.action svg{width:78px;height:auto;pointer-events:none}@media(forced-colors:active){.action{border:1px solid ButtonText;background:ButtonFace;color:ButtonText;box-shadow:none}.outline{border-color:Highlight}.action:focus-visible{outline-color:Highlight}}@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}';\n",
+      "after": "    style.textContent = ':host{color-scheme:light}*{box-sizing:border-box}.outline{position:fixed;pointer-events:none;border:1.5px solid #736e60;border-radius:5px;background:transparent;display:none}.action{all:initial;box-sizing:border-box;position:fixed;width:44px;height:44px;display:flex;align-items:center;justify-content:center;border:1px solid #716e63;border-radius:9px;background:#f9f7f0;color:#242521;box-shadow:0 2px 6px #24252123;cursor:pointer;pointer-events:auto;touch-action:manipulation}.action:hover{border-color:#233e85;box-shadow:0 0 0 1px #233e85,0 2px 8px #24252129}.action:focus-visible{outline:3px solid #233e85;outline-offset:3px}.action svg{display:block;width:42px;height:42px;pointer-events:none;forced-color-adjust:none}@media(forced-colors:active){.action{border:1px solid ButtonText;background:ButtonFace;color:ButtonText;box-shadow:none}.outline{border-color:Highlight}.action:focus-visible{outline-color:Highlight}}@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}';\n"
+    },
+    {
+      "line": 1023,
+      "before": "    const label = language === 'ru' ? 'Открыть запись в beforeword' : 'Open writing in beforeword';\n    button.setAttribute('aria-label', label);\n    button.title = label;\n    const description = document.createElement('span');\n",
+      "after": "    description = document.createElement('span');\n"
+    },
+    {
+      "line": 1026,
+      "before": "    description.textContent = language === 'ru' ? 'Перенести точный текст в панель. Отправка модели — отдельной кнопкой.' : 'Bring the exact text into the panel. Sending it to a model is a separate action.';\n",
+      "after": "    updateLabels();\n"
+    },
+    {
+      "line": 1028,
+      "before": "    button.append(createBrandWordmark());\n",
+      "after": "    const svg=createBrandIcon();button.append(svg);\n    actionMark=buttonMark(svg);\n"
+    },
+    {
+      "line": 1037,
+      "before": "",
+      "after": "    listen(document, 'pointerout', pointerOut, { passive: true });\n"
+    },
+    {
+      "line": 1044,
+      "before": "    listen(window, 'pagehide', () => { staleAnchor(); clearAnchor(); });\n",
+      "after": "    listen(window, 'focus', refreshWidgetLanguage);\n    listen(window, 'pagehide', () => { staleAnchor('unavailable'); clearAnchor(); });\n"
+    },
+    {
+      "line": 1054,
+      "before": "      language = result.language === 'ru' ? 'ru' : 'en';\n",
+      "after": "      language = widgetLanguage(result.language);\n"
+    }
+  ]
 }

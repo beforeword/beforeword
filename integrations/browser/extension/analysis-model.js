@@ -237,7 +237,17 @@
   }
   async function removePublicSession() {
     memory = null; sessionReadable = false;
-    if (extension) await queued(async () => { try { await sessionStorage.remove(SESSION_KEY); } catch { fail('STORAGE_UNAVAILABLE'); } });
+    if (extension) await queued(async () => {
+      try {
+        // Verify the local token independently. Never remove a second time:
+        // a different context may have created a new session in the meantime.
+        try { await sessionStorage.remove(SESSION_KEY); } catch { /* read back */ }
+        let checked;
+        try { checked=await sessionStorage.get(SESSION_KEY); }
+        catch { checked=await sessionStorage.get(SESSION_KEY); }
+        if (Object.hasOwn(checked,SESSION_KEY)) fail('STORAGE_UNAVAILABLE');
+      } catch { fail('STORAGE_UNAVAILABLE'); }
+    });
   }
   async function clearSession() { invalidate(); await removePublicSession(); }
   async function getStatus() {
@@ -263,7 +273,7 @@
     } finally { try { await reader.cancel(); } catch {} reader.releaseLock(); }
   }
   const ERROR_CODES = Object.freeze({
-    INVALID_SESSION:'SESSION_EXPIRED',SESSION_EXPIRED:'SESSION_EXPIRED',UNAUTHORIZED:'AUTH',ORIGIN_NOT_ALLOWED:'AUTH',TRIAL_EXHAUSTED:'TRIAL_EXHAUSTED',
+    INVALID_LANGUAGE:'UNSUPPORTED_LANGUAGE',INVALID_SESSION:'SESSION_EXPIRED',SESSION_EXPIRED:'SESSION_EXPIRED',UNAUTHORIZED:'AUTH',ORIGIN_NOT_ALLOWED:'AUTH',TRIAL_EXHAUSTED:'TRIAL_EXHAUSTED',
     SERVICE_NOT_CONFIGURED:'SERVER_NOT_CONFIGURED',STORE_UNAVAILABLE:'UNAVAILABLE',SERVICE_BUSY:'SERVICE_BUSY',
     SESSION_LIMIT:'SESSION_LIMIT',NETWORK_LIMIT:'NETWORK_LIMIT',SESSION_ISSUANCE_LIMIT:'SESSION_ISSUANCE_LIMIT',
     DAILY_LIMIT:'DAILY_LIMIT',MONTHLY_LIMIT:'MONTHLY_LIMIT',RATE_LIMITED:'RATE_LIMIT',UPSTREAM_RATE_LIMITED:'RATE_LIMIT',
@@ -397,6 +407,9 @@
       if (settings.mode === 'custom' && !settings.model) fail('INVALID_CONFIG');
       if (expectedDestination !== undefined && (!expectedDestination || expectedDestination.mode !== settings.mode ||
           (settings.mode === 'custom' && ['provider','protocol','endpoint','model','workspace'].some(key => expectedDestination[key] !== settings[key])))) fail('SETTINGS_CHANGED');
+      // Check the actual destination before opening a session or sending text.
+      if (settings.mode !== 'custom' && root.BeforewordServiceConfig?.allReadingLanguages !== true &&
+          !['en','ru'].includes(input.language)) fail('UNSUPPORTED_LANGUAGE');
       const result = settings.mode === 'custom' ? await customAnalysis(settings,input,controller.signal,current) : await serviceAnalysis(config,input,controller.signal,current);
       assertActive(controller.signal,current); return result;
     } catch (error) {
@@ -406,11 +419,15 @@
       fail('OFFLINE');
     } finally { clearTimeout(timer); signal?.removeEventListener('abort',abort); controllers.delete(controller); }
   }
-  if (extension && browserAPI.storage.onChanged?.addListener) browserAPI.storage.onChanged.addListener((changes,area) => {
-    if ((area === 'local' && changes[PREFERENCES_KEY]) || (area === 'session' && changes[CUSTOM_KEY])) {
-      invalidate(); if (area === 'session') { personalKey = null; keyReadable = true; }
-    }
-  });
+  if (extension) {
+    browserAPI.storage.local?.onChanged?.addListener(changes => {
+      if (Object.hasOwn(changes,PREFERENCES_KEY)) invalidate();
+    });
+    browserAPI.runtime.onMessage?.addListener((message,sender) => {
+      if (sender.id !== browserAPI.runtime.id || sender.tab || message?.type !== 'bw:custom-key-changed') return;
+      invalidate(); personalKey = null; keyReadable = true;
+    });
+  }
   async function listModels(candidate,{signal} = {}) {
     if (!extension) fail('PERMISSION_REQUIRED');
     if (!root.BeforewordProviders) fail('INVALID_CONFIG');

@@ -1,0 +1,11 @@
+{
+  "extensionName": {
+    "message": "beforeword — Δοκιμαστική έκδοση"
+  },
+  "extensionDescription": {
+    "message": "Το ακριβές απόσπασμα δίπλα στην επεξήγηση που προστέθηκε. Μια λέξη δεν γίνεται αυτό που ονομάζει."
+  },
+  "actionTitle": {
+    "message": "Άνοιγμα του επιλεγμένου κειμένου στο beforeword"
+  }
+}

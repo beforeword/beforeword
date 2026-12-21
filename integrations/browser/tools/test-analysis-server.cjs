@@ -152,6 +152,16 @@ test('analysis uses fixed model/schema, exact input and raw validated report wit
     assert.deepEqual(upstream.body.response_format, { type: 'json_schema', json_schema: { name: 'beforeword_analysis', strict: true, schema: Core.legacySchema } });
   } finally { await app.stop(); }
 });
+test('hosted analysis rejects unsupported languages before making a provider request', async () => {
+  const app = await fixture();
+  try {
+    const token = (await (await app.session()).json()).token;
+    for (const language of ['fr', 'zh-TW', 'auto', 'en-US']) {
+      await errorResponse(await app.request({ token, input: { ...INPUT, language, reportVersion: 3 } }), 400, 'INVALID_LANGUAGE');
+    }
+    assert.equal(app.calls.length, 0);
+  } finally { await app.stop(); }
+});
 test('versioned requests preserve legacy clients and deliver compact v3 without fabricated grounds', async () => {
   for (const version of [2, 3]) {
     const compact = { language: 'ru', items: [{ quote: { text: 'Жизнь', occurrence: 1 }, reading: 'Написанное «Жизнь» остаётся написанным.' }] };
@@ -188,11 +198,19 @@ test('provider response for a different report version is rejected without charg
   }
 });
 test('disconnect aborts upstream and retains the spent request in durable accounting', async () => {
-  let arrived; const arrival = new Promise(resolve => { arrived = resolve; }); let providerClosed = false;
-  const app = await fixture({ providerHandler(_request, response) { response.once('close', () => { providerClosed = true; }); arrived(); } });
+  let arrived, closed;
+  const arrival = new Promise(resolve => { arrived = resolve; });
+  const providerClosed = new Promise(resolve => { closed = resolve; });
+  const app = await fixture({ providerHandler(_request, response) { response.once('close', () => closed(true)); arrived(); } });
   try {
     const controller = new AbortController(); const pending = app.request({ signal: controller.signal }).catch(error => error.name);
-    await arrival; controller.abort(); assert.equal(await pending, 'AbortError'); await pause(35); assert.equal(providerClosed, true);
+    await arrival; controller.abort(); assert.equal(await pending, 'AbortError');
+    // Wait for the actual upstream close event, even on a busy CI worker.
+    let timer;
+    try {
+      const timeout = new Promise(resolve => { timer = setTimeout(() => resolve(false), 2000); });
+      assert.equal(await Promise.race([providerClosed, timeout]), true);
+    } finally { clearTimeout(timer); }
     const { DatabaseSync } = require('node:sqlite'); const db = new DatabaseSync(app.values.BEFOREWORD_DATABASE_PATH);
     assert.equal(db.prepare('SELECT used FROM sessions').get().used, 1); assert.equal(db.prepare('SELECT count(*) AS n FROM leases').get().n, 0); db.close();
     assert.equal(app.trialRows()[0].completed, 0);

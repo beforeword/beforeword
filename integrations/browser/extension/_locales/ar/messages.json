@@ -1,0 +1,11 @@
+{
+  "extensionName": {
+    "message": "beforeword — نسخة تجريبية"
+  },
+  "extensionDescription": {
+    "message": "اقتباس حرفي بجانب الشرح المضاف. الكلمة لا تصبح ما تسمّيه."
+  },
+  "actionTitle": {
+    "message": "فتح النص المحدد في beforeword"
+  }
+}
