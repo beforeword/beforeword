@@ -52,13 +52,47 @@ The word `согласился` appears only in the summary. The writer of the s
 
 Слово «согласился» есть только в пересказе. Согласие добавил автор пересказа. При `compact: true` инструмент возвращает результаты без повторной передачи обоих текстов. Если фраза повторяется, `rangeMatches` показывает, совпадает ли позиция выбранного вхождения с указанной.
 
-## Chrome 0.6.2 · Preview / Предварительная сборка
+## Chrome 0.6.3 · Preview / Предварительная сборка
 
-[beforeword-0.6.2-chrome.zip](downloads/beforeword-0.6.2-chrome.zip?raw=true) · SHA-256 `f9750f00256c26e4fbf36cf197c2df31ae58bb3de06dec4412e8dc47863b9154`
+[beforeword-0.6.3-chrome.zip](downloads/beforeword-0.6.3-chrome.zip?raw=true) · Chrome 116+ · [Previous 0.6.2](downloads/beforeword-0.6.2-chrome.zip?raw=true)
 
-Select a passage and open **For an agent**. Choose a task, review the two texts for comparison, then copy with **⌘ Enter** or **Ctrl Enter**. The extension never contacts an agent. To try it without your own text, open **Try the example** with an empty panel.
+SHA-256 `0e9d45a44c996300870d8f8fd983f8db8999d471583bf07af0082406a065abdc`
 
-Выделите фрагмент и откройте **Для агента**. Выберите задание, проверьте оба текста при сравнении и нажмите **⌘ Enter** или **Ctrl Enter**. Расширение само ничего не отправляет агенту. Если панель пуста, нажмите **Открыть пример**.
+### Did I say “I agreed”?
+
+Open **For an agent** in an empty panel. Choose **Try the example** → **Check the agent’s quotes** → **Try a sample response**. No model or account is needed.
+
+| Quote in the sample | Where it appears |
+| --- | --- |
+| I read it. | Original |
+| He agreed. | Summary |
+| I agreed. | Neither passage |
+
+The summary introduces agreement. Putting “I agreed” in quotation marks would also put that claim in the speaker’s mouth. A match confirms the wording alone. No letter in “agreed” becomes consent.
+
+To check your own material, select a passage, open **For an agent**, choose a task and review **Preview JSON**. Copy the task with **⌘ Enter** or **Ctrl Enter** in a source field. Paste it into your chosen agent. Bring its JSON reply back to **Check the agent’s quotes**. Select a source under a quote to highlight the first match. Editing a source reruns the check.
+
+### Где написано «Я согласился»?
+
+В пустой панели откройте **Для агента** → **Открыть пример** → **Проверить цитаты агента** → **Попробовать на примере**. Для этого не нужны модель и аккаунт.
+
+| Цитата в примере | Где она есть |
+| --- | --- |
+| Я прочитал. | В исходнике |
+| Он согласился. | В пересказе |
+| Я согласился. | Ни в одном тексте |
+
+Согласие добавил автор пересказа. Если записать «Я согласился» как прямую речь, чужой вывод станет ещё и цитатой от имени самого человека. Совпадение подтверждает только дословность цитаты. Ни одна буква в слове «согласился» не становится согласием.
+
+Для своего примера выделите текст, откройте **Для агента**, выберите задание и нажмите **Посмотреть JSON**. В поле с исходным текстом нажмите **⌘ Enter** или **Ctrl Enter**. Вставьте скопированное задание в выбранный чат. Верните ответ в формате JSON в раздел **Проверить цитаты агента**. Нажатие на название текста под цитатой выделит первое совпадение. При изменении исходника цитаты проверяются заново.
+
+```json
+{"quotes":["Я прочитал.","Он согласился.","Я согласился."]}
+```
+
+**Privacy.** The extension checks 1–32 quoted passages locally, preserving case, whitespace, line breaks and Unicode. It never sends your pasted reply or includes it in the copied task. Closing the dialog clears its fields. What you choose to paste into another service is subject to that service’s terms.
+
+**Данные.** Расширение сверяет от 1 до 32 цитат на устройстве с учётом регистра, пробелов, переносов и Unicode. Вставленный ответ не отправляется и не входит в копию задания. При закрытии окна поля очищаются. Текст, который вы сами вставили в другой сервис, обрабатывается по его правилам.
 
 **The Chrome Web Store and this preview are distributed separately.** The following build instructions apply to the earlier 0.6.0 source snapshot in this directory.
 

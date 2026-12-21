@@ -26,7 +26,9 @@ The extension stores your theme choice locally. Switching back to the system the
 
 ## For an agent and the clipboard
 
-Available from version 0.6.2. Inside “For an agent”, Ctrl/Cmd+Enter copies the task. In the main panel editor the same shortcut starts an analysis.
+Available from version 0.6.2. In the source fields under “For an agent”, Ctrl/Cmd+Enter copies the task. In the main panel editor the same shortcut starts an analysis.
+
+Starting with 0.6.3, choose “Check the agent’s quotes” and paste the response into the separate field. The extension checks quotes against the current texts on your device. It never sends the pasted response or includes it in the copied task. Closing the dialog clears the response. In the response field, Ctrl/Cmd+Enter neither copies the task nor starts an analysis.
 
 Opening “For an agent” copies the entire source text from the panel into the first field, even if you selected a single section for analysis. You can edit this copy and add a second text for comparison. Choose “Preview JSON” to review the contents before copying.
 
