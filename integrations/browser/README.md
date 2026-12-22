@@ -52,11 +52,11 @@ The word `согласился` appears only in the summary. The writer of the s
 
 Слово «согласился» есть только в пересказе. Согласие добавил автор пересказа. При `compact: true` инструмент возвращает результаты без повторной передачи обоих текстов. Если фраза повторяется, `rangeMatches` показывает, совпадает ли позиция выбранного вхождения с указанной.
 
-## Chrome 0.6.3 · Preview / Предварительная сборка
+## Chrome 0.6.4 · Preview / Предварительная сборка
 
-[beforeword-0.6.3-chrome.zip](downloads/beforeword-0.6.3-chrome.zip?raw=true) · Chrome 116+ · [Previous 0.6.2](downloads/beforeword-0.6.2-chrome.zip?raw=true)
+[beforeword-0.6.4-chrome.zip](downloads/beforeword-0.6.4-chrome.zip?raw=true) · Chrome 116+ · [Previous 0.6.3](downloads/beforeword-0.6.3-chrome.zip?raw=true)
 
-SHA-256 `0e9d45a44c996300870d8f8fd983f8db8999d471583bf07af0082406a065abdc`
+SHA-256 `3b1eaab63613f4b4f0b33e61a0153f1171f2c33e716afc299fa2723845f4d205`
 
 ### Did I say “I agreed”?
 
@@ -70,7 +70,7 @@ Open **For an agent** in an empty panel. Choose **Try the example** → **Check 
 
 The summary introduces agreement. Putting “I agreed” in quotation marks would also put that claim in the speaker’s mouth. A match confirms the wording alone. No letter in “agreed” becomes consent.
 
-To check your own material, select a passage, open **For an agent**, choose a task and review **Preview JSON**. Copy the task with **⌘ Enter** or **Ctrl Enter** in a source field. Paste it into your chosen agent. Bring its JSON reply back to **Check the agent’s quotes**. Select a source under a quote to highlight the first match. Editing a source reruns the check.
+To check your own material, select a passage, open **For an agent**, choose a task and review **Preview JSON**. Copy the task with **⌘ Enter** or **Ctrl Enter** in a source field. Paste it into your chosen agent. Bring its JSON reply back to **Check the agent’s quotes**. Choose a source under a quote to see it in context. Use the arrows to move between matches, including overlapping ones. Escape takes you back to the quote. Editing a source reruns the check. Identical quotes in the reply share one result. The sample response is available only for the example pair.
 
 ### Где написано «Я согласился»?
 
@@ -84,7 +84,7 @@ To check your own material, select a passage, open **For an agent**, choose a ta
 
 Согласие добавил автор пересказа. Если записать «Я согласился» как прямую речь, чужой вывод станет ещё и цитатой от имени самого человека. Совпадение подтверждает только дословность цитаты. Ни одна буква в слове «согласился» не становится согласием.
 
-Для своего примера выделите текст, откройте **Для агента**, выберите задание и нажмите **Посмотреть JSON**. В поле с исходным текстом нажмите **⌘ Enter** или **Ctrl Enter**. Вставьте скопированное задание в выбранный чат. Верните ответ в формате JSON в раздел **Проверить цитаты агента**. Нажатие на название текста под цитатой выделит первое совпадение. При изменении исходника цитаты проверяются заново.
+Для своего примера выделите текст, откройте **Для агента**, выберите задание и нажмите **Посмотреть JSON**. В поле с исходным текстом нажмите **⌘ Enter** или **Ctrl Enter**. Вставьте скопированное задание в выбранный чат. Верните ответ в формате JSON в раздел **Проверить цитаты агента**. Нажмите название текста под цитатой, чтобы увидеть её в контексте. Стрелки переключают совпадения, включая пересекающиеся. Escape возвращает к цитате. При изменении исходника цитаты проверяются заново. Одинаковые цитаты из ответа собраны в одной строке. Пример ответа доступен только для демонстрационной пары.
 
 ```json
 {"quotes":["Я прочитал.","Он согласился.","Я согласился."]}
