@@ -4,7 +4,7 @@
 
 beforeword works with text you select or paste. Hovering, selecting, opening the panel, comparing texts and preparing JSON for an agent do not send text to a model. To send the displayed passage for analysis, choose “Examine writing” or press Ctrl/Cmd+Enter in the main text field. A separate dictionary lookup sends the chosen word or phrase to Wiktionary.
 
-Chrome extension · Update for version 0.6.4 · Updated 22 December 2026. This policy covers the extension, including local preparation of agent requests and quote checks, optional AI analysis and dictionary lookups. The main website has a separate data policy.
+Chrome extension · Update for version 0.6.5 · Updated 22 December 2026. This policy covers the extension, including local preparation of agent requests and quote checks, optional AI analysis and dictionary lookups. The main website has a separate data policy.
 
 Compare two texts works on this device. Closing the comparison clears its two fields. The original source stays in the panel. The comparison never requests a model response.
 

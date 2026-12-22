@@ -8,11 +8,11 @@ In a report, a message or an AI response, someone else’s conclusion can pass f
 
 В переписке, документах и ответах ИИ чужой вывод легко принять за слова самого человека. beforeword сохраняет перед глазами исходную фразу. Можно показать, где кончается цитата и что к ней добавили.
 
-[**Check three quotes offline**](downloads/Beforeword-Quotes-0.6.4.html?raw=true) · [**Проверить три цитаты без сети**](downloads/Beforeword-Quotes-0.6.4.html?raw=true)
+[**Check three quotes offline**](downloads/Beforeword-Quotes-0.6.5.html?raw=true) · [**Проверить три цитаты без сети**](downloads/Beforeword-Quotes-0.6.5.html?raw=true)
 
-Download the HTML file and open it in your browser. Choose **Check three quotes** to see which words came from the message, which came from the minutes and which appear in neither. The same quote checker runs in the Chrome 0.6.4 preview. No installation or account required.
+Download the HTML file and open it in your browser. Choose **Check three quotes** to see which words came from the message, which came from the minutes and which appear in neither. The same quote checker runs in the Chrome 0.6.5 preview. No installation or account required.
 
-Скачайте HTML и откройте его в браузере. Нажмите **Проверить три цитаты**. Сразу видно, что взято из сообщения, что добавили в протокол и какой фразы нет ни в одном тексте. Сверка работает так же, как в предварительной сборке Chrome 0.6.4. Установка и аккаунт не нужны.
+Скачайте HTML и откройте его в браузере. Нажмите **Проверить три цитаты**. Сразу видно, что взято из сообщения, что добавили в протокол и какой фразы нет ни в одном тексте. Сверка работает так же, как в предварительной сборке Chrome 0.6.5. Установка и аккаунт не нужны.
 
 [Chrome Web Store · English](https://chromewebstore.google.com/detail/eibheffcpnimpjfdabhoamffbmoijnpi?hl=en) · [Интернет-магазин Chrome · Русский](https://chromewebstore.google.com/detail/eibheffcpnimpjfdabhoamffbmoijnpi?hl=ru) · [Data and permissions](PRIVACY.en.md) · [Данные и разрешения](PRIVACY.ru.md)
 
@@ -58,15 +58,15 @@ The word `согласился` appears only in the summary. The writer of the s
 
 Слово «согласился» есть только в пересказе. Согласие добавил автор пересказа. При `compact: true` инструмент возвращает результаты без повторной передачи обоих текстов. Если фраза повторяется, `rangeMatches` показывает, совпадает ли позиция выбранного вхождения с указанной.
 
-## Chrome 0.6.4 · Preview / Предварительная сборка
+## Chrome 0.6.5 · Preview / Предварительная сборка
 
-[beforeword-0.6.4-chrome.zip](downloads/beforeword-0.6.4-chrome.zip?raw=true) · Chrome 116+ · [Previous 0.6.3](downloads/beforeword-0.6.3-chrome.zip?raw=true)
+[beforeword-0.6.5-chrome.zip](downloads/beforeword-0.6.5-chrome.zip?raw=true) · Chrome 116+ · [Previous 0.6.4](downloads/beforeword-0.6.4-chrome.zip?raw=true)
 
-SHA-256 `3b1eaab63613f4b4f0b33e61a0153f1171f2c33e716afc299fa2723845f4d205`
+SHA-256 `89294dd8ca3d1fc90ae09a0d0fc5354b7b247be047c1211853caa19c98fad7ac`
 
 ### Did I say “I agreed”?
 
-Open **For an agent** in an empty panel. Choose **Try the example** → **Check the agent’s quotes** → **Try a sample response**. No model or account is needed.
+In an empty panel, select **Check three quotes**. The sources and all three results open together. Choose **Use your own text** to clear the example. No model or account is needed.
 
 | Quote in the sample | Where it appears |
 | --- | --- |
@@ -80,7 +80,7 @@ To check your own material, select a passage, open **For an agent**, choose a ta
 
 ### Где написано «Я согласился»?
 
-В пустой панели откройте **Для агента** → **Открыть пример** → **Проверить цитаты агента** → **Попробовать на примере**. Для этого не нужны модель и аккаунт.
+В пустой панели нажмите **Проверить три цитаты**. В одном окне откроются обе записи и три результата. Кнопка **Свой текст** убирает пример и переводит курсор в пустое поле. Для проверки не нужны модель и аккаунт.
 
 | Цитата в примере | Где она есть |
 | --- | --- |
