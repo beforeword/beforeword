@@ -10,9 +10,9 @@ In a report, a message or an AI response, someone else’s conclusion can pass f
 
 [**Check three quotes offline**](downloads/Beforeword-Quotes-0.6.5.html?raw=true) · [**Проверить три цитаты без сети**](downloads/Beforeword-Quotes-0.6.5.html?raw=true)
 
-Download the HTML file and open it in your browser. Choose **Check three quotes** to see which words came from the message, which came from the minutes and which appear in neither. The same quote checker runs in the Chrome 0.6.5 preview. No installation or account required.
+Download the HTML file and open it in your browser. Choose **Check three quotes** to see which words came from the message, which came from the minutes and which appear in neither. The same quote checker runs in the Chrome 0.6.6 preview. No installation or account required.
 
-Скачайте HTML и откройте его в браузере. Нажмите **Проверить три цитаты**. Сразу видно, что взято из сообщения, что добавили в протокол и какой фразы нет ни в одном тексте. Сверка работает так же, как в предварительной сборке Chrome 0.6.5. Установка и аккаунт не нужны.
+Скачайте HTML и откройте его в браузере. Нажмите **Проверить три цитаты**. Сразу видно, что взято из сообщения, что добавили в протокол и какой фразы нет ни в одном тексте. Сверка работает так же, как в предварительной сборке Chrome 0.6.6. Установка и аккаунт не нужны.
 
 [Chrome Web Store · English](https://chromewebstore.google.com/detail/eibheffcpnimpjfdabhoamffbmoijnpi?hl=en) · [Интернет-магазин Chrome · Русский](https://chromewebstore.google.com/detail/eibheffcpnimpjfdabhoamffbmoijnpi?hl=ru) · [Data and permissions](PRIVACY.en.md) · [Данные и разрешения](PRIVACY.ru.md)
 
@@ -58,11 +58,15 @@ The word `согласился` appears only in the summary. The writer of the s
 
 Слово «согласился» есть только в пересказе. Согласие добавил автор пересказа. При `compact: true` инструмент возвращает результаты без повторной передачи обоих текстов. Если фраза повторяется, `rangeMatches` показывает, совпадает ли позиция выбранного вхождения с указанной.
 
-## Chrome 0.6.5 · Preview / Предварительная сборка
+## Chrome 0.6.6 · Preview / Предварительная сборка
 
-[beforeword-0.6.5-chrome.zip](downloads/beforeword-0.6.5-chrome.zip?raw=true) · Chrome 116+ · [Previous 0.6.4](downloads/beforeword-0.6.4-chrome.zip?raw=true)
+[beforeword-0.6.6-chrome.zip](downloads/beforeword-0.6.6-chrome.zip?raw=true) · Chrome 116+ · [Previous 0.6.5](downloads/beforeword-0.6.5-chrome.zip?raw=true)
 
-SHA-256 `89294dd8ca3d1fc90ae09a0d0fc5354b7b247be047c1211853caa19c98fad7ac`
+SHA-256 `b9f9c79c303f4c68c1492b30f8734fbe1d72a00fd505fa8f5a0de4866be81d1c`
+
+Enable **Ы** for a site in Settings. Select a word or a passage. The button looks for space in the margin beside the paragraph. Press **Tab** to focus it or **Escape** to hide it. The toolbar icon works without enabling the button for the site.
+
+Включите **Ы** в настройках для нужного сайта. Выделите слово или несколько строк. Кнопка ищет свободное место на полях рядом с абзацем. **Tab** переводит фокус на кнопку, **Escape** скрывает её. Значок на панели Chrome работает и при выключенной «Ы».
 
 ### Did I say “I agreed”?
 
