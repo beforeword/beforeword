@@ -8,6 +8,12 @@ In a report, a message or an AI response, someone else’s conclusion can pass f
 
 В переписке, документах и ответах ИИ чужой вывод легко принять за слова самого человека. beforeword сохраняет перед глазами исходную фразу. Можно показать, где кончается цитата и что к ней добавили.
 
+[**Check three quotes offline**](downloads/Beforeword-Quotes-0.6.4.html?raw=true) · [**Проверить три цитаты без сети**](downloads/Beforeword-Quotes-0.6.4.html?raw=true)
+
+Download the HTML file and open it in your browser. Choose **Check three quotes** to see which words came from the message, which came from the minutes and which appear in neither. The same quote checker runs in the Chrome 0.6.4 preview. No installation or account required.
+
+Скачайте HTML и откройте его в браузере. Нажмите **Проверить три цитаты**. Сразу видно, что взято из сообщения, что добавили в протокол и какой фразы нет ни в одном тексте. Сверка работает так же, как в предварительной сборке Chrome 0.6.4. Установка и аккаунт не нужны.
+
 [Chrome Web Store · English](https://chromewebstore.google.com/detail/eibheffcpnimpjfdabhoamffbmoijnpi?hl=en) · [Интернет-магазин Chrome · Русский](https://chromewebstore.google.com/detail/eibheffcpnimpjfdabhoamffbmoijnpi?hl=ru) · [Data and permissions](PRIVACY.en.md) · [Данные и разрешения](PRIVACY.ru.md)
 
 ## Kirill Shebetov · Кирилл Шебетов
