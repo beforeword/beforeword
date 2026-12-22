@@ -8,11 +8,19 @@ In a report, a message or an AI response, someone else’s conclusion can pass f
 
 В переписке, документах и ответах ИИ чужой вывод легко принять за слова самого человека. beforeword сохраняет перед глазами исходную фразу. Можно показать, где кончается цитата и что к ней добавили.
 
+[**Alphabetic Humanity · 0.6.7**](downloads/beforeword-0.6.7-chrome.zip?raw=true) · [Chrome Web Store](https://chromewebstore.google.com/detail/eibheffcpnimpjfdabhoamffbmoijnpi) · [English](#english-views) · [Русский](#russian-views)
+
+The ZIP above is the latest preview. The store lists its own version under **Details**.
+
+В архиве выше доступна новая сборка. В магазине номер опубликованной версии указан в разделе **Подробности**.
+
+![“I read it.” The minutes say “He agreed.” The panel shows which words were added.](gallery/0.6.7/en/01-message.png)
+
 [**Check three quotes offline**](downloads/Beforeword-Quotes-0.6.5.html?raw=true) · [**Проверить три цитаты без сети**](downloads/Beforeword-Quotes-0.6.5.html?raw=true)
 
-Download the HTML file and open it in your browser. Choose **Check three quotes** to see which words came from the message, which came from the minutes and which appear in neither. The same quote checker runs in the Chrome 0.6.6 preview. No installation or account required.
+Download the HTML file and open it in your browser. Choose **Check three quotes** to see which words came from the message, which came from the minutes and which appear in neither. The same quote checker runs in the Chrome 0.6.7 preview. No installation or account required.
 
-Скачайте HTML и откройте его в браузере. Нажмите **Проверить три цитаты**. Сразу видно, что взято из сообщения, что добавили в протокол и какой фразы нет ни в одном тексте. Сверка работает так же, как в предварительной сборке Chrome 0.6.6. Установка и аккаунт не нужны.
+Скачайте HTML и откройте его в браузере. Нажмите **Проверить три цитаты**. Сразу видно, что взято из сообщения, что добавили в протокол и какой фразы нет ни в одном тексте. Сверка работает так же, как в предварительной сборке Chrome 0.6.7. Установка и аккаунт не нужны.
 
 [Chrome Web Store · English](https://chromewebstore.google.com/detail/eibheffcpnimpjfdabhoamffbmoijnpi?hl=en) · [Интернет-магазин Chrome · Русский](https://chromewebstore.google.com/detail/eibheffcpnimpjfdabhoamffbmoijnpi?hl=ru) · [Data and permissions](PRIVACY.en.md) · [Данные и разрешения](PRIVACY.ru.md)
 
@@ -23,6 +31,36 @@ Language is a convention we learn. No word becomes what it names. We learned the
 Язык — выученная условность. Ни одно слово не становится тем, что называет. «Называет» и «исключение» — тоже выученные слова из условных букв алфавита. Каждая буква — начертание. Исключений нет, включая beforeword и этот вывод.
 
 [beforeword.xyz](https://beforeword.xyz/) · [Русская версия](https://beforeword.xyz/ru/)
+
+<a id="english-views"></a>
+## Three words cut. A different claim.
+
+**“I reject this description of myself.”** Remove three words and you get **“I reject myself.”** Every word that remains is mine. Whose conclusion is it?
+
+<details>
+<summary>Compare the two texts and trace the agent’s quotes</summary>
+
+![The panel highlights the removal of “this description of” and keeps both versions visible.](gallery/0.6.7/en/02-comparison.png)
+
+![Two of three quotes match. “I agreed.” does not appear in the message or in the minutes.](gallery/0.6.7/en/03-quotes.png)
+
+</details>
+
+<a id="russian-views"></a>
+## Убрали два слова. Вывод изменился.
+
+**«Я не принимаю это описание себя».** Убрали «это описание». Осталось **«Я не принимаю себя».** Все оставшиеся слова мои. А вывод чей?
+
+<details>
+<summary>Открыть три снимка панели на русском</summary>
+
+![В сообщении «Я прочитал». В протоколе «Он согласился». Согласие добавил автор пересказа.](gallery/0.6.7/ru/01-message.png)
+
+![Панель выделяет два пропущенных слова и показывает обе фразы рядом.](gallery/0.6.7/ru/02-comparison.png)
+
+![Две цитаты из трёх найдены. Фразы «Я согласился» нет ни в одной записи.](gallery/0.6.7/ru/03-quotes.png)
+
+</details>
 
 ## Local agent · Локальный агент
 
@@ -58,11 +96,11 @@ The word `согласился` appears only in the summary. The writer of the s
 
 Слово «согласился» есть только в пересказе. Согласие добавил автор пересказа. При `compact: true` инструмент возвращает результаты без повторной передачи обоих текстов. Если фраза повторяется, `rangeMatches` показывает, совпадает ли позиция выбранного вхождения с указанной.
 
-## Chrome 0.6.6 · Preview / Предварительная сборка
+## Alphabetic Humanity · Chrome 0.6.7
 
-[beforeword-0.6.6-chrome.zip](downloads/beforeword-0.6.6-chrome.zip?raw=true) · Chrome 116+ · [Previous 0.6.5](downloads/beforeword-0.6.5-chrome.zip?raw=true)
+[beforeword-0.6.7-chrome.zip](downloads/beforeword-0.6.7-chrome.zip?raw=true) · Chrome 116+ · [Previous 0.6.6](downloads/beforeword-0.6.6-chrome.zip?raw=true)
 
-SHA-256 `b9f9c79c303f4c68c1492b30f8734fbe1d72a00fd505fa8f5a0de4866be81d1c`
+SHA-256 `e3bc36b5945bf67254e3c15e96e7fd1e191f56d4ff9d6c4676f1b10970a553af`
 
 Enable **Ы** for a site in Settings. Select a word or a passage. The button looks for space in the margin beside the paragraph. Press **Tab** to focus it or **Escape** to hide it. The toolbar icon works without enabling the button for the site.
 
